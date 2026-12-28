@@ -1,347 +1,793 @@
-.s0{position:relative;width:100%;height:100%}
-.s1{position:absolute;display:block;inset:0;width:100%;height:100%}
-.s2{background-color:#feb838;position:relative;width:100%;height:100%}
-.s3{position:absolute;display:flex;align-items:center;justify-content:space-between;left:calc(80 * var(--u));overflow:clip;color:#0a0a0a;top:calc(72 * var(--u));width:calc(1280 * var(--u))}
-.s4{font-weight:700;line-height:1;position:relative;flex-shrink:0;font-size:calc(52 * var(--u));letter-spacing:calc(-1.04 * var(--u));white-space:nowrap}
-.s5{cursor:pointer;display:flex;font-weight:600;gap:calc(40 * var(--u));align-items:flex-start;line-height:0;overflow:clip;position:relative;flex-shrink:0;font-size:calc(24 * var(--u));text-align:right;letter-spacing:calc(-0.48 * var(--u))}
-.s6{display:flex;flex-direction:column;height:calc(30 * var(--u));justify-content:center;position:relative;flex-shrink:0;width:calc(114 * var(--u))}
-.s7{line-height:calc(28 * var(--u))}
-.s8{display:flex;flex-direction:column;height:calc(30 * var(--u));justify-content:center;position:relative;flex-shrink:0;width:calc(102 * var(--u))}
-.s9{display:flex;flex-direction:column;height:calc(30 * var(--u));justify-content:center;position:relative;flex-shrink:0;width:calc(92 * var(--u))}
-.s10{display:flex;flex-direction:column;height:calc(30 * var(--u));justify-content:center;position:relative;flex-shrink:0;width:calc(132 * var(--u))}
-.s11{position:absolute;background-color:#0a0a0a;height:calc(3 * var(--u));left:calc(80 * var(--u));top:calc(149 * var(--u));width:calc(1280 * var(--u))}
-.s12{position:absolute;display:flex;flex-direction:column;align-items:flex-start;left:calc(64 * var(--u));overflow:clip;top:calc(183 * var(--u))}
-.s13{font-weight:800;line-height:0.8;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(288 * var(--u));letter-spacing:calc(-5.76 * var(--u));white-space:nowrap}
-.s14{position:absolute;display:flex;flex-direction:column;font-weight:800;align-items:flex-start;line-height:0.88;left:calc(74 * var(--u));overflow:clip;color:#0a0a0a;font-size:calc(104 * var(--u));top:calc(422 * var(--u));letter-spacing:calc(-2.08 * var(--u));white-space:nowrap}
-.s15{position:relative;flex-shrink:0}
-.s16{position:absolute;height:calc(830 * var(--u));left:calc(371 * var(--u));top:calc(312 * var(--u));width:calc(1107 * var(--u))}
-.s17{position:absolute;inset:0;object-fit:cover;pointer-events:none;width:100%;height:100%}
-.s18{position:absolute;background-color:#0a0a0a;display:flex;flex-direction:column;align-items:flex-start;left:calc(1124 * var(--u));overflow:clip;border-radius:calc(8 * var(--u));top:calc(680 * var(--u));width:calc(236 * var(--u))}
-.s19{display:flex;align-items:center;justify-content:space-between;line-height:1;overflow:clip;padding-inline:calc(12 * var(--u));padding-block:calc(10 * var(--u));position:relative;flex-shrink:0;width:100%;white-space:nowrap}
-.s20{font-weight:800;font-style:italic;position:relative;flex-shrink:0;color:#feb838;font-size:calc(15 * var(--u));letter-spacing:calc(-0.3 * var(--u))}
-.s21{font-weight:600;position:relative;flex-shrink:0;font-size:calc(13 * var(--u));color:white;letter-spacing:calc(-0.26 * var(--u))}
-.s22{background-color:rgba(255,255,255,0.07);display:flex;gap:calc(8 * var(--u));align-items:center;overflow:clip;padding-inline:calc(12 * var(--u));padding-block:calc(7 * var(--u));position:relative;flex-shrink:0;width:100%}
-.s23{background:white;display:flex;align-items:center;justify-content:center;overflow:clip;padding-block:calc(2 * var(--u));position:relative;border-radius:calc(3 * var(--u));flex-shrink:0;width:calc(22 * var(--u))}
-.s24{font-weight:700;line-height:1;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(12 * var(--u));white-space:nowrap}
-.s25{background-color:#feb838;height:calc(16 * var(--u));position:relative;flex-shrink:0;width:calc(3 * var(--u))}
-.s26{font-weight:700;line-height:1;position:relative;flex-shrink:0;font-size:calc(14 * var(--u));color:white;white-space:nowrap}
-.s27{flex:1 0 0;font-weight:500;line-height:1;min-width:1px;position:relative;color:#b2b2ad;font-size:calc(12 * var(--u));text-align:right}
-.s28{display:flex;gap:calc(8 * var(--u));align-items:center;overflow:clip;padding-inline:calc(12 * var(--u));padding-block:calc(7 * var(--u));position:relative;flex-shrink:0;width:100%}
-.s29{position:absolute;background-color:#0a0a0a;display:flex;align-items:center;left:calc(1102 * var(--u));overflow:clip;border-radius:calc(6 * var(--u));top:calc(990 * var(--u))}
-.s30{background:white;display:flex;height:calc(64 * var(--u));align-items:center;justify-content:center;overflow:clip;position:relative;flex-shrink:0;width:calc(48 * var(--u))}
-.s31{font-weight:800;line-height:1;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(28 * var(--u));white-space:nowrap}
-.s32{background-color:#feb838;height:calc(64 * var(--u));position:relative;flex-shrink:0;width:calc(6 * var(--u))}
-.s33{display:flex;flex-direction:column;gap:calc(4 * var(--u));align-items:flex-start;line-height:1;overflow:clip;padding-left:calc(16 * var(--u));padding-right:calc(24 * var(--u));position:relative;flex-shrink:0;white-space:nowrap}
-.s34{font-weight:800;position:relative;flex-shrink:0;font-size:calc(20 * var(--u));color:white}
-.s35{font-weight:600;position:relative;flex-shrink:0;color:#b2b2ad;font-size:calc(11 * var(--u));letter-spacing:calc(0.44 * var(--u))}
-.s36{position:absolute;display:flex;flex-direction:column;align-items:flex-start;left:calc(80 * var(--u));overflow:clip;top:calc(854 * var(--u));width:calc(380 * var(--u))}
-.s37{font-weight:500;line-height:calc(28 * var(--u));position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(22 * var(--u));letter-spacing:calc(-0.44 * var(--u));width:calc(380 * var(--u))}
-.s38{position:absolute;border-width:2px;border-color:#0a0a0a;border-style:solid;cursor:pointer;display:flex;height:calc(52 * var(--u));align-items:center;justify-content:center;left:calc(80 * var(--u));padding-inline:calc(32 * var(--u));padding-block:calc(16 * var(--u));border-radius:calc(100 * var(--u));top:calc(995 * var(--u))}
-.s39{font-weight:700;line-height:1;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(18 * var(--u));text-align:left;letter-spacing:calc(-0.36 * var(--u));white-space:nowrap}
-.s40{background-color:#0a0a0a;position:relative;width:100%;height:100%}
-.s41{position:absolute;display:flex;gap:calc(32 * var(--u));align-items:center;left:calc(-812 * var(--u));overflow:clip;padding-block:calc(18 * var(--u));top:0}
-.s42{font-weight:700;line-height:1;position:relative;flex-shrink:0;color:#feb838;font-size:calc(20 * var(--u));letter-spacing:calc(-0.4 * var(--u));white-space:nowrap}
-.s43{position:relative;flex-shrink:0;width:calc(16 * var(--u));height:calc(16 * var(--u))}
-.s44{background:white;display:flex;flex-direction:column;gap:calc(32 * var(--u));align-items:flex-start;padding-inline:calc(80 * var(--u));padding-block:calc(88 * var(--u));position:relative;width:100%;height:100%}
-.s45{display:flex;align-items:flex-end;justify-content:space-between;overflow:clip;position:relative;flex-shrink:0;width:100%}
-.s46{font-weight:800;line-height:0.95;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(72 * var(--u));letter-spacing:calc(-1.44 * var(--u));white-space:nowrap}
-.s47{display:flex;gap:calc(10 * var(--u));align-items:center;overflow:clip;position:relative;flex-shrink:0}
-.s48{font-weight:800;line-height:1;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(16 * var(--u));letter-spacing:calc(-0.32 * var(--u));white-space:nowrap}
-.s49{display:flex;gap:calc(4 * var(--u));align-items:flex-start;position:relative;flex-shrink:0}
-.s50{background-color:#0a0a0a;height:calc(6 * var(--u));position:relative;border-radius:calc(3 * var(--u));flex-shrink:0;width:calc(32 * var(--u))}
-.s51{background-color:#0a0a0a;height:calc(6 * var(--u));opacity:.22;position:relative;border-radius:calc(3 * var(--u));flex-shrink:0;width:calc(32 * var(--u))}
-.s52{background-color:#0a0a0a;height:calc(3 * var(--u));position:relative;flex-shrink:0;width:100%}
-.s53{display:flex;gap:calc(24 * var(--u));align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:100%}
-.s54{background-color:#f1f1f0;cursor:pointer;display:flex;flex:1 0 0;flex-direction:column;gap:calc(16 * var(--u));align-items:flex-start;min-width:1px;padding-bottom:calc(20 * var(--u));padding-top:calc(16 * var(--u));padding-inline:calc(16 * var(--u));position:relative;border-radius:calc(24 * var(--u))}
-.s55{height:calc(340 * var(--u));overflow:clip;position:relative;border-radius:calc(14 * var(--u));flex-shrink:0;width:100%}
-.s56{position:absolute;inset:0;object-fit:cover;pointer-events:none;border-radius:calc(14 * var(--u));width:100%;height:100%}
-.s57{position:absolute;background-color:#0a0a0a;display:flex;align-items:flex-start;left:calc(12 * var(--u));overflow:clip;padding-inline:calc(10 * var(--u));padding-block:calc(6 * var(--u));border-radius:calc(8 * var(--u));top:calc(12 * var(--u))}
-.s58{font-weight:700;line-height:1;position:relative;flex-shrink:0;color:#feb838;font-size:calc(16 * var(--u));text-align:left;letter-spacing:calc(-0.32 * var(--u));white-space:nowrap}
-.s59{font-weight:400;line-height:1;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(30 * var(--u));text-align:left;letter-spacing:calc(-0.6 * var(--u));white-space:nowrap}
-.s60{display:flex;gap:calc(8 * var(--u));align-items:flex-start;overflow:clip;position:relative;flex-shrink:0}
-.s61{background-color:#feb838;display:flex;align-items:center;justify-content:center;padding-inline:calc(12 * var(--u));padding-block:calc(6 * var(--u));position:relative;border-radius:calc(8 * var(--u));flex-shrink:0}
-.s62{font-weight:500;line-height:1;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(14 * var(--u));text-align:left;letter-spacing:calc(-0.28 * var(--u));white-space:nowrap}
-.s63{background-color:#f1f1f0;display:flex;flex:1 0 0;flex-direction:column;gap:calc(16 * var(--u));align-items:flex-start;min-width:1px;padding-bottom:calc(20 * var(--u));padding-top:calc(16 * var(--u));padding-inline:calc(16 * var(--u));position:relative;border-radius:calc(24 * var(--u))}
-.s64{font-weight:700;line-height:1;position:relative;flex-shrink:0;color:#feb838;font-size:calc(16 * var(--u));letter-spacing:calc(-0.32 * var(--u));white-space:nowrap}
-.s65{font-weight:400;line-height:1;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(30 * var(--u));letter-spacing:calc(-0.6 * var(--u));white-space:nowrap}
-.s66{font-weight:500;line-height:1;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(14 * var(--u));letter-spacing:calc(-0.28 * var(--u));white-space:nowrap}
-.s67{display:flex;align-items:flex-start;justify-content:center;overflow:clip;position:relative;flex-shrink:0;width:100%}
-.s68{background-color:#0a0a0a;cursor:pointer;display:flex;height:calc(52 * var(--u));align-items:center;justify-content:center;padding-inline:calc(32 * var(--u));padding-block:calc(16 * var(--u));position:relative;border-radius:calc(100 * var(--u));flex-shrink:0}
-.s69{font-weight:700;line-height:1;position:relative;flex-shrink:0;color:#feb838;font-size:calc(18 * var(--u));text-align:left;letter-spacing:calc(-0.36 * var(--u));white-space:nowrap}
-.s70{background-color:#f1f1f0;display:flex;flex-direction:column;gap:calc(16 * var(--u));align-items:flex-start;padding-bottom:calc(20 * var(--u));padding-top:calc(16 * var(--u));padding-inline:calc(16 * var(--u));position:relative;border-radius:calc(24 * var(--u));width:calc(411 * var(--u))}
-.s71{position:absolute;background-color:#feb838;display:flex;align-items:center;justify-content:center;left:calc(319 * var(--u));overflow:clip;border-radius:calc(100 * var(--u));width:calc(48 * var(--u));height:calc(48 * var(--u));top:calc(280 * var(--u))}
-.s72{font-weight:500;line-height:1;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(24 * var(--u));letter-spacing:calc(-0.48 * var(--u));white-space:nowrap}
-.s73{background-color:#0a0a0a;display:flex;flex-direction:column;gap:calc(48 * var(--u));align-items:flex-start;padding-bottom:calc(88 * var(--u));padding-top:calc(96 * var(--u));padding-inline:calc(80 * var(--u));position:relative;width:100%;height:100%}
-.s74{display:flex;flex-direction:column;gap:calc(20 * var(--u));align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:calc(410 * var(--u))}
-.s75{font-weight:800;line-height:0.95;position:relative;flex-shrink:0;color:#feb838;font-size:calc(72 * var(--u));letter-spacing:calc(-1.44 * var(--u));white-space:nowrap}
-.s76{font-weight:800;line-height:1;position:relative;flex-shrink:0;font-size:calc(16 * var(--u));color:white;letter-spacing:calc(-0.32 * var(--u));white-space:nowrap}
-.s77{background:white;height:calc(6 * var(--u));opacity:.22;position:relative;border-radius:calc(3 * var(--u));flex-shrink:0;width:calc(32 * var(--u))}
-.s78{background:white;height:calc(6 * var(--u));position:relative;border-radius:calc(3 * var(--u));flex-shrink:0;width:calc(32 * var(--u))}
-.s79{display:flex;flex:1 0 0;flex-direction:column;align-items:flex-start;min-width:1px;overflow:clip;position:relative}
-.s80{font-weight:700;line-height:1.13;position:relative;flex-shrink:0;font-size:calc(48 * var(--u));color:white;letter-spacing:calc(-0.96 * var(--u));width:100%}
-.s81{height:calc(505 * var(--u));position:relative;flex-shrink:0;width:100%}
-.s82{position:absolute;height:calc(300 * var(--u));left:calc(250 * var(--u));top:calc(140 * var(--u));width:calc(820 * var(--u))}
-.s83{position:absolute;background-color:#feb838;display:flex;align-items:center;justify-content:center;left:calc(259.9 * var(--u));overflow:clip;border-radius:calc(100 * var(--u));width:calc(36 * var(--u));height:calc(36 * var(--u));top:calc(266.3 * var(--u))}
-.s84{font-weight:800;line-height:1;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(18 * var(--u));letter-spacing:calc(-0.36 * var(--u));white-space:nowrap}
-.s85{position:absolute;background:white;display:flex;align-items:center;justify-content:center;left:calc(630.3 * var(--u));overflow:clip;border-radius:calc(100 * var(--u));width:calc(36 * var(--u));height:calc(36 * var(--u));top:calc(186.7 * var(--u))}
-.s86{position:absolute;background-color:#8a8a8a;display:flex;align-items:center;justify-content:center;left:calc(1007.7 * var(--u));overflow:clip;border-radius:calc(100 * var(--u));width:calc(36 * var(--u));height:calc(36 * var(--u));top:calc(284 * var(--u))}
-.s87{position:absolute;display:flex;flex-direction:column;gap:calc(10 * var(--u));align-items:flex-start;left:0;overflow:clip;top:calc(232.3 * var(--u));width:calc(240 * var(--u))}
-.s88{background-color:#feb838;display:flex;align-items:flex-start;overflow:clip;padding-inline:calc(10 * var(--u));padding-block:calc(4 * var(--u));position:relative;border-radius:calc(8 * var(--u));flex-shrink:0}
-.s89{font-weight:800;line-height:1;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(14 * var(--u));letter-spacing:calc(-0.28 * var(--u));white-space:nowrap}
-.s90{font-weight:800;line-height:1;position:relative;flex-shrink:0;font-size:calc(24 * var(--u));color:white;letter-spacing:calc(-0.48 * var(--u));white-space:nowrap}
-.s91{font-weight:500;line-height:1.2;min-width:100%;position:relative;flex-shrink:0;color:#b2b2ad;font-size:calc(16 * var(--u));letter-spacing:calc(-0.32 * var(--u));width:min-content}
-.s92{position:absolute;display:flex;flex-direction:column;gap:calc(10 * var(--u));align-items:flex-start;left:calc(664 * var(--u));overflow:clip;top:calc(10 * var(--u));width:calc(340 * var(--u))}
-.s93{background:white;display:flex;align-items:flex-start;overflow:clip;padding-inline:calc(10 * var(--u));padding-block:calc(4 * var(--u));position:relative;border-radius:calc(8 * var(--u));flex-shrink:0}
-.s94{font-weight:500;line-height:1.2;position:relative;flex-shrink:0;color:#b2b2ad;font-size:calc(16 * var(--u));letter-spacing:calc(-0.32 * var(--u));width:calc(152 * var(--u))}
-.s95{position:absolute;display:flex;flex-direction:column;gap:calc(10 * var(--u));align-items:flex-start;left:calc(1060 * var(--u));overflow:clip;top:calc(240.5 * var(--u));width:calc(220 * var(--u))}
-.s96{background-color:#8a8a8a;display:flex;align-items:flex-start;overflow:clip;padding-inline:calc(10 * var(--u));padding-block:calc(4 * var(--u));position:relative;border-radius:calc(8 * var(--u));flex-shrink:0}
-.s97{position:absolute;background:white;height:calc(2 * var(--u));left:calc(240 * var(--u));opacity:.4;top:calc(283.3 * var(--u));width:calc(20 * var(--u))}
-.s98{position:absolute;background:white;height:calc(176.7 * var(--u));left:calc(647.3 * var(--u));opacity:.4;top:calc(10 * var(--u));width:calc(2 * var(--u))}
-.s99{position:absolute;background:white;height:calc(2 * var(--u));left:calc(1044 * var(--u));opacity:.4;top:calc(301 * var(--u));width:calc(16 * var(--u))}
-.s100{position:absolute;height:calc(36 * var(--u));left:calc(633.6 * var(--u));top:calc(373.1 * var(--u));width:calc(12 * var(--u))}
-.s101{position:absolute;font-weight:600;line-height:1;left:calc(585.6 * var(--u));color:#9e9e99;font-size:calc(13 * var(--u));top:calc(417 * var(--u));white-space:nowrap}
-.s102{transform:translateX(-50%);position:absolute;font-weight:700;height:calc(23 * var(--u));line-height:1.15;left:calc(640 * var(--u));font-size:calc(20 * var(--u));text-align:center;color:white;top:calc(486 * var(--u));letter-spacing:calc(-0.4 * var(--u));width:calc(460 * var(--u))}
-.s103{background:white;height:calc(2 * var(--u));position:relative;flex-shrink:0;width:100%}
-.s104{display:flex;flex-direction:column;align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:calc(410 * var(--u))}
-.s105{font-weight:600;line-height:1;position:relative;flex-shrink:0;color:#feb838;font-size:calc(22 * var(--u));letter-spacing:calc(-0.44 * var(--u));white-space:nowrap}
-.s106{display:flex;flex-wrap:wrap;gap:calc(10 * var(--u));align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:100%}
-.s107{font-weight:600;line-height:1;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(14 * var(--u));letter-spacing:calc(-0.28 * var(--u));white-space:nowrap}
-.s108{background:white;display:flex;align-items:center;justify-content:center;padding-inline:calc(12 * var(--u));padding-block:calc(6 * var(--u));position:relative;border-radius:calc(8 * var(--u));flex-shrink:0}
-.s109{background:white;display:flex;gap:calc(24 * var(--u));align-items:flex-start;padding-inline:calc(80 * var(--u));padding-block:calc(96 * var(--u));position:relative;width:100%;height:100%}
-.s110{display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;overflow:clip;position:relative;align-self:stretch;flex-shrink:0;width:calc(410 * var(--u))}
-.s111{display:flex;flex-direction:column;gap:calc(20 * var(--u));align-items:flex-start;overflow:clip;position:relative;flex-shrink:0}
-.s112{background-color:#feb838;display:flex;flex:1 0 0;flex-direction:column;align-items:flex-start;min-width:1px;overflow:clip;padding-inline:calc(28 * var(--u));padding-block:calc(12 * var(--u));position:relative;border-radius:calc(24 * var(--u))}
-.s113{display:flex;align-items:center;justify-content:space-between;line-height:1;overflow:clip;padding-block:calc(12 * var(--u));position:relative;flex-shrink:0;color:#0a0a0a;width:100%;white-space:nowrap}
-.s114{font-weight:700;position:relative;flex-shrink:0;font-size:calc(30 * var(--u));letter-spacing:calc(-0.6 * var(--u))}
-.s115{font-weight:600;position:relative;flex-shrink:0;font-size:calc(18 * var(--u));letter-spacing:calc(-0.36 * var(--u))}
-.s116{background-color:#0a0a0a;height:calc(2 * var(--u));position:relative;flex-shrink:0;width:100%}
-.s117{background-color:#feb838;display:flex;flex-direction:column;gap:calc(32 * var(--u));align-items:flex-start;padding-bottom:calc(88 * var(--u));padding-top:calc(72 * var(--u));padding-inline:calc(80 * var(--u));position:relative;width:100%;height:100%}
-.s118{display:flex;align-items:center;justify-content:space-between;overflow:clip;position:relative;flex-shrink:0;width:100%}
-.s119{background-color:#0a0a0a;display:flex;gap:calc(10 * var(--u));align-items:flex-start;justify-content:center;overflow:clip;padding-inline:calc(16 * var(--u));padding-block:calc(12 * var(--u));position:relative;border-radius:calc(10 * var(--u));flex-shrink:0;width:calc(225 * var(--u))}
-.s120{height:calc(50 * var(--u));position:relative;flex-shrink:0;width:calc(22 * var(--u))}
-.s121{font-weight:800;line-height:0;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(128 * var(--u));letter-spacing:calc(-3.84 * var(--u));white-space:nowrap}
-.s122{line-height:0.98}
-.s123{background-color:#0a0a0a;display:flex;flex-direction:column;gap:calc(14 * var(--u));align-items:flex-start;overflow:clip;padding-bottom:calc(18 * var(--u));padding-top:calc(16 * var(--u));padding-inline:calc(18 * var(--u));position:relative;border-radius:calc(8 * var(--u));flex-shrink:0;width:calc(227 * var(--u))}
-.s124{display:flex;gap:calc(8 * var(--u));align-items:center;line-height:1;overflow:clip;position:relative;flex-shrink:0;font-size:calc(18 * var(--u));width:100%;white-space:nowrap}
-.s125{font-weight:800;position:relative;flex-shrink:0;color:white}
-.s126{font-weight:400;position:relative;flex-shrink:0;color:#feb838}
-.s127{display:flex;gap:calc(3 * var(--u));align-items:center;overflow:clip;position:relative;flex-shrink:0}
-.s128{background-color:#feb838;height:calc(6 * var(--u));position:relative;border-radius:calc(2 * var(--u));flex-shrink:0;width:calc(4 * var(--u))}
-.s129{background-color:#feb838;height:calc(12 * var(--u));position:relative;border-radius:calc(2 * var(--u));flex-shrink:0;width:calc(4 * var(--u))}
-.s130{background-color:#feb838;height:calc(20 * var(--u));position:relative;border-radius:calc(2 * var(--u));flex-shrink:0;width:calc(4 * var(--u))}
-.s131{background-color:#feb838;height:calc(10 * var(--u));position:relative;border-radius:calc(2 * var(--u));flex-shrink:0;width:calc(4 * var(--u))}
-.s132{background-color:#feb838;height:calc(26 * var(--u));position:relative;border-radius:calc(2 * var(--u));flex-shrink:0;width:calc(4 * var(--u))}
-.s133{background-color:#feb838;height:calc(16 * var(--u));position:relative;border-radius:calc(2 * var(--u));flex-shrink:0;width:calc(4 * var(--u))}
-.s134{background-color:#feb838;height:calc(8 * var(--u));position:relative;border-radius:calc(2 * var(--u));flex-shrink:0;width:calc(4 * var(--u))}
-.s135{background-color:#feb838;height:calc(22 * var(--u));position:relative;border-radius:calc(2 * var(--u));flex-shrink:0;width:calc(4 * var(--u))}
-.s136{background-color:#feb838;height:calc(30 * var(--u));position:relative;border-radius:calc(2 * var(--u));flex-shrink:0;width:calc(4 * var(--u))}
-.s137{background-color:#feb838;height:calc(14 * var(--u));position:relative;border-radius:calc(2 * var(--u));flex-shrink:0;width:calc(4 * var(--u))}
-.s138{background-color:#feb838;height:calc(24 * var(--u));position:relative;border-radius:calc(2 * var(--u));flex-shrink:0;width:calc(4 * var(--u))}
-.s139{background-color:#feb838;height:calc(9 * var(--u));position:relative;border-radius:calc(2 * var(--u));flex-shrink:0;width:calc(4 * var(--u))}
-.s140{background-color:#feb838;height:calc(18 * var(--u));position:relative;border-radius:calc(2 * var(--u));flex-shrink:0;width:calc(4 * var(--u))}
-.s141{background-color:#feb838;height:calc(28 * var(--u));position:relative;border-radius:calc(2 * var(--u));flex-shrink:0;width:calc(4 * var(--u))}
-.s142{font-weight:400;font-style:italic;line-height:1.25;position:relative;flex-shrink:0;font-size:calc(17 * var(--u));color:white;letter-spacing:calc(-0.17 * var(--u));width:calc(182 * var(--u))}
-.s143{display:flex;flex-direction:column;gap:calc(12 * var(--u));align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;color:#0a0a0a;white-space:nowrap}
-.s144{font-weight:600;line-height:1;position:relative;flex-shrink:0;font-size:calc(18 * var(--u));letter-spacing:calc(-0.36 * var(--u))}
-.s145{display:block;font-weight:800;line-height:0;position:relative;flex-shrink:0;font-size:calc(44 * var(--u));letter-spacing:calc(-0.88 * var(--u))}
-.s146{cursor:pointer;line-height:1}
-.s147{cursor:pointer;display:flex;gap:calc(24 * var(--u));align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:100%}
-.s148{border-width:2px;border-color:#0a0a0a;border-style:solid;display:flex;flex:1 0 0;flex-direction:column;gap:calc(36 * var(--u));align-items:flex-start;min-width:1px;overflow:clip;padding-bottom:calc(24 * var(--u));padding-top:calc(20 * var(--u));padding-inline:calc(24 * var(--u));position:relative;border-radius:calc(16 * var(--u))}
-.s149{font-weight:600;line-height:1;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(16 * var(--u));text-align:left;letter-spacing:calc(-0.32 * var(--u));white-space:nowrap}
-.s150{display:flex;flex-direction:column;gap:calc(8 * var(--u));align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;text-align:left;white-space:nowrap}
-.s151{font-weight:800;line-height:0;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(28 * var(--u));letter-spacing:calc(-0.56 * var(--u))}
-.s152{font-weight:500;line-height:1;position:relative;flex-shrink:0;color:#4d380d;font-size:calc(16 * var(--u));letter-spacing:calc(-0.32 * var(--u))}
-.s153{background-color:#0a0a0a;display:flex;flex-direction:column;gap:calc(36 * var(--u));align-items:flex-start;padding-bottom:calc(32 * var(--u));padding-top:calc(56 * var(--u));padding-inline:calc(80 * var(--u));position:relative;width:100%;height:100%}
-.s154{display:flex;align-items:flex-start;justify-content:space-between;overflow:clip;position:relative;flex-shrink:0;width:100%;white-space:nowrap}
-.s155{font-weight:800;line-height:0;position:relative;flex-shrink:0;font-size:calc(64 * var(--u));color:white;letter-spacing:calc(-1.28 * var(--u))}
-.s156{line-height:0.9}
-.s157{display:flex;flex-direction:column;font-weight:600;gap:calc(16 * var(--u));align-items:flex-start;overflow:clip;position:relative;flex-shrink:0}
-.s158{line-height:1;position:relative;flex-shrink:0;color:#9e9e99;font-size:calc(16 * var(--u));letter-spacing:calc(-0.32 * var(--u))}
-.s159{display:block;cursor:pointer;line-height:0;position:relative;flex-shrink:0;font-size:calc(22 * var(--u));text-align:left;color:white;letter-spacing:calc(-0.44 * var(--u))}
-.s160{line-height:1}
-.s161{display:block;line-height:0;position:relative;flex-shrink:0;font-size:calc(22 * var(--u));color:white;letter-spacing:calc(-0.44 * var(--u))}
-.s162{display:flex;font-weight:500;align-items:flex-start;justify-content:space-between;line-height:1;overflow:clip;position:relative;flex-shrink:0;color:#b2b2ad;font-size:calc(16 * var(--u));letter-spacing:calc(-0.32 * var(--u));width:100%;white-space:nowrap}
-.s163{position:absolute;display:flex;align-items:center;justify-content:space-between;line-height:1;left:calc(80 * var(--u));overflow:clip;color:#0a0a0a;top:calc(72 * var(--u));width:calc(1280 * var(--u));white-space:nowrap}
-.s164{font-weight:700;position:relative;flex-shrink:0;font-size:calc(22 * var(--u));letter-spacing:calc(-0.44 * var(--u))}
-.s165{display:flex;font-weight:600;gap:calc(40 * var(--u));align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;font-size:calc(19 * var(--u));letter-spacing:calc(-0.38 * var(--u))}
-.s166{position:absolute;background-color:#0a0a0a;height:calc(3 * var(--u));left:calc(80 * var(--u));top:calc(134 * var(--u));width:calc(1280 * var(--u))}
-.s167{position:absolute;display:flex;gap:calc(48 * var(--u));align-items:center;left:calc(80 * var(--u));top:calc(177 * var(--u))}
-.s168{display:flex;flex-direction:column;gap:calc(30 * var(--u));align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:calc(604 * var(--u))}
-.s169{font-weight:700;line-height:1;min-width:100%;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(30 * var(--u));letter-spacing:calc(-0.6 * var(--u));width:min-content}
-.s170{background-color:#0a0a0a;display:flex;gap:calc(24 * var(--u));align-items:center;overflow:clip;padding-left:calc(20 * var(--u));padding-right:calc(36 * var(--u));padding-block:calc(18 * var(--u));position:relative;border-radius:calc(12 * var(--u));flex-shrink:0}
-.s171{display:flex;flex-direction:row;align-items:center;align-self:stretch}
-.s172{background-color:#d75220;height:100%;position:relative;border-radius:calc(2 * var(--u));flex-shrink:0;width:calc(16 * var(--u))}
-.s173{font-weight:800;line-height:1;position:relative;flex-shrink:0;font-size:calc(60 * var(--u));color:white;letter-spacing:calc(-3 * var(--u));white-space:nowrap}
-.s174{background-color:#0a0a0a;display:flex;align-items:flex-start;overflow:clip;padding-inline:calc(18 * var(--u));padding-block:calc(9 * var(--u));position:relative;border-radius:calc(12 * var(--u));flex-shrink:0}
-.s175{font-weight:600;line-height:1;position:relative;flex-shrink:0;color:#feb838;font-size:calc(17 * var(--u));letter-spacing:calc(-0.34 * var(--u));white-space:nowrap}
-.s176{font-weight:500;line-height:1.4;min-width:100%;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(19 * var(--u));letter-spacing:calc(-0.19 * var(--u));width:min-content}
-.s177{border-width:2px;border-color:#0a0a0a;border-style:solid;display:flex;align-items:center;overflow:clip;padding-inline:calc(20 * var(--u));padding-block:calc(10 * var(--u));position:relative;border-radius:calc(100 * var(--u));flex-shrink:0}
-.s178{font-weight:600;line-height:1;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(15 * var(--u));white-space:nowrap}
-.s179{height:calc(549 * var(--u));position:relative;border-radius:calc(24 * var(--u));flex-shrink:0;width:calc(628 * var(--u))}
-.s180{position:absolute;inset:0;object-fit:cover;pointer-events:none;border-radius:calc(24 * var(--u));width:100%;height:100%}
-.s181{background:white;display:flex;flex-direction:column;gap:calc(41 * var(--u));align-items:flex-start;padding-inline:calc(80 * var(--u));padding-block:calc(120 * var(--u));position:relative;width:100%;height:100%}
-.s182{display:flex;align-items:flex-end;overflow:clip;position:relative;flex-shrink:0;width:100%}
-.s183{display:flex;flex:1 0 0;flex-direction:column;gap:calc(20 * var(--u));align-items:flex-start;min-width:1px;overflow:clip;position:relative}
-.s184{background-color:#0a0a0a;display:flex;align-items:center;overflow:clip;padding-inline:calc(14 * var(--u));padding-block:calc(8 * var(--u));position:relative;border-radius:calc(8 * var(--u));flex-shrink:0}
-.s185{font-weight:800;font-style:italic;line-height:normal;position:relative;flex-shrink:0;color:#feb838;font-size:calc(14 * var(--u));letter-spacing:calc(0.28 * var(--u));white-space:nowrap}
-.s186{display:flex;gap:calc(48 * var(--u));align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:100%}
-.s187{position:relative;border-radius:calc(24 * var(--u));align-self:stretch;flex-shrink:0;width:calc(628 * var(--u))}
-.s188{position:absolute;inset:0;overflow:hidden;pointer-events:none;border-radius:calc(24 * var(--u))}
-.s189{position:absolute;height:100%;left:-76.02%;top:-0.01%;width:267.63%}
-.s190{display:flex;flex:1 0 0;flex-direction:column;gap:calc(40 * var(--u));align-items:flex-start;min-width:1px;overflow:clip;position:relative}
-.s191{font-weight:800;line-height:1.03;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(56 * var(--u));letter-spacing:calc(-1.12 * var(--u));width:100%}
-.s192{font-weight:400;line-height:1.45;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(20 * var(--u));letter-spacing:calc(-0.4 * var(--u));width:100%}
-.s193{background-color:#0a0a0a;display:flex;flex-direction:column;gap:calc(16 * var(--u));align-items:flex-start;overflow:clip;padding-top:calc(22 * var(--u));padding-inline:calc(24 * var(--u));position:relative;border-radius:calc(16 * var(--u));flex-shrink:0;width:100%}
-.s194{display:flex;gap:calc(12 * var(--u));align-items:center;overflow:clip;position:relative;flex-shrink:0;width:100%}
-.s195{font-weight:800;font-style:italic;line-height:normal;position:relative;flex-shrink:0;font-size:calc(14 * var(--u));color:white;letter-spacing:calc(0.56 * var(--u));white-space:nowrap}
-.s196{flex:1 0 0;font-weight:700;line-height:normal;min-width:1px;position:relative;color:#d75220;font-size:calc(13 * var(--u));letter-spacing:calc(0.52 * var(--u))}
-.s197{background-color:#d75220;height:calc(6 * var(--u));position:relative;border-radius:calc(1.5 * var(--u));flex-shrink:0;width:calc(3 * var(--u))}
-.s198{background-color:#d75220;height:calc(12 * var(--u));position:relative;border-radius:calc(1.5 * var(--u));flex-shrink:0;width:calc(3 * var(--u))}
-.s199{background-color:#d75220;height:calc(18 * var(--u));position:relative;border-radius:calc(1.5 * var(--u));flex-shrink:0;width:calc(3 * var(--u))}
-.s200{background-color:#d75220;height:calc(9 * var(--u));position:relative;border-radius:calc(1.5 * var(--u));flex-shrink:0;width:calc(3 * var(--u))}
-.s201{background-color:#d75220;height:calc(22 * var(--u));position:relative;border-radius:calc(1.5 * var(--u));flex-shrink:0;width:calc(3 * var(--u))}
-.s202{background-color:#d75220;height:calc(14 * var(--u));position:relative;border-radius:calc(1.5 * var(--u));flex-shrink:0;width:calc(3 * var(--u))}
-.s203{background-color:#d75220;height:calc(8 * var(--u));position:relative;border-radius:calc(1.5 * var(--u));flex-shrink:0;width:calc(3 * var(--u))}
-.s204{background-color:#d75220;height:calc(16 * var(--u));position:relative;border-radius:calc(1.5 * var(--u));flex-shrink:0;width:calc(3 * var(--u))}
-.s205{background-color:#d75220;height:calc(20 * var(--u));position:relative;border-radius:calc(1.5 * var(--u));flex-shrink:0;width:calc(3 * var(--u))}
-.s206{background-color:#d75220;height:calc(10 * var(--u));position:relative;border-radius:calc(1.5 * var(--u));flex-shrink:0;width:calc(3 * var(--u))}
-.s207{background-color:#d75220;height:calc(13 * var(--u));position:relative;border-radius:calc(1.5 * var(--u));flex-shrink:0;width:calc(3 * var(--u))}
-.s208{background-color:#d75220;height:calc(5 * var(--u));position:relative;border-radius:calc(1.5 * var(--u));flex-shrink:0;width:calc(3 * var(--u))}
-.s209{font-weight:800;line-height:normal;position:relative;flex-shrink:0;font-size:calc(28 * var(--u));color:white;letter-spacing:calc(-0.56 * var(--u));white-space:nowrap}
-.s210{font-weight:500;line-height:1.45;min-width:100%;position:relative;flex-shrink:0;font-size:calc(20 * var(--u));color:white;letter-spacing:calc(-0.4 * var(--u));width:min-content}
-.s211{background-color:#d75220;height:calc(6 * var(--u));position:relative;flex-shrink:0;width:100%}
-.s212{display:flex;flex-direction:column;align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:100%}
-.s213{font-weight:800;font-style:italic;line-height:normal;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(14 * var(--u));letter-spacing:calc(0.56 * var(--u));white-space:nowrap}
-.s214{display:flex;gap:calc(16 * var(--u));align-items:center;overflow:clip;padding-block:calc(14 * var(--u));position:relative;flex-shrink:0;width:100%}
-.s215{background-color:#0a0a0a;display:flex;align-items:center;justify-content:center;overflow:clip;position:relative;border-radius:calc(6 * var(--u));flex-shrink:0;width:calc(36 * var(--u));height:calc(36 * var(--u))}
-.s216{font-weight:800;line-height:normal;position:relative;flex-shrink:0;color:#feb838;font-size:calc(14 * var(--u));letter-spacing:calc(-0.28 * var(--u));white-space:nowrap}
-.s217{font-weight:600;line-height:normal;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(20 * var(--u));letter-spacing:calc(-0.4 * var(--u));white-space:nowrap}
-.s218{background-color:#0a0a0a;display:flex;flex-direction:column;gap:calc(56 * var(--u));align-items:flex-start;padding-inline:calc(80 * var(--u));padding-block:calc(120 * var(--u));position:relative;width:100%;height:100%}
-.s219{background-color:#feb838;display:flex;align-items:center;overflow:clip;padding-inline:calc(14 * var(--u));padding-block:calc(8 * var(--u));position:relative;border-radius:calc(8 * var(--u));flex-shrink:0}
-.s220{font-weight:800;font-style:italic;line-height:normal;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(14 * var(--u));letter-spacing:calc(0.28 * var(--u));white-space:nowrap}
-.s221{font-weight:800;line-height:0.95;position:relative;flex-shrink:0;font-size:calc(72 * var(--u));color:white;letter-spacing:calc(-1.44 * var(--u));white-space:nowrap}
-.s222{background:white;height:calc(3 * var(--u));position:relative;flex-shrink:0;width:100%}
-.s223{display:flex;flex:1 0 0;flex-direction:column;gap:calc(32 * var(--u));align-items:flex-start;min-width:1px;overflow:clip;position:relative}
-.s224{font-weight:800;line-height:1.03;position:relative;flex-shrink:0;font-size:calc(56 * var(--u));color:white;letter-spacing:calc(-1.12 * var(--u));width:100%}
-.s225{font-weight:400;line-height:1.45;position:relative;flex-shrink:0;font-size:calc(20 * var(--u));color:white;letter-spacing:calc(-0.4 * var(--u));width:100%}
-.s226{font-weight:400;line-height:0;position:relative;flex-shrink:0;color:#a8a8a8;font-size:calc(20 * var(--u));letter-spacing:calc(-0.4 * var(--u));width:100%;white-space:pre-wrap}
-.s227{line-height:1.45}
-.s228{height:calc(760 * var(--u));position:relative;border-radius:calc(24 * var(--u));flex-shrink:0;width:calc(628 * var(--u))}
-.s229{display:flex;flex-direction:column;gap:calc(32 * var(--u));align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:100%}
-.s230{display:flex;gap:calc(24 * var(--u));align-items:center;overflow:clip;position:relative;flex-shrink:0;width:100%}
-.s231{font-weight:800;font-style:italic;line-height:normal;position:relative;flex-shrink:0;color:#feb838;font-size:calc(14 * var(--u));letter-spacing:calc(0.56 * var(--u));white-space:nowrap}
-.s232{background-color:rgba(255,255,255,0.2);flex:1 0 0;height:calc(2 * var(--u));min-width:1px;position:relative}
-.s233{display:flex;align-items:flex-start;justify-content:space-between;overflow:clip;position:relative;flex-shrink:0;width:100%}
-.s234{display:flex;flex-direction:column;gap:calc(20 * var(--u));align-items:center;overflow:clip;position:relative;flex-shrink:0}
-.s235{position:relative;flex-shrink:0;width:calc(232 * var(--u));height:calc(232 * var(--u))}
-.s236{background:white;display:flex;align-items:flex-start;overflow:clip;padding-inline:calc(8 * var(--u));padding-block:calc(3 * var(--u));position:relative;border-radius:calc(5 * var(--u));flex-shrink:0}
-.s237{font-weight:800;line-height:normal;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(13 * var(--u));letter-spacing:calc(-0.26 * var(--u));white-space:nowrap}
-.s238{font-weight:700;line-height:normal;position:relative;flex-shrink:0;font-size:calc(18 * var(--u));color:white;letter-spacing:calc(-0.36 * var(--u));white-space:nowrap}
-.s239{font-weight:400;line-height:normal;position:relative;flex-shrink:0;color:#a8a8a8;font-size:calc(14 * var(--u));letter-spacing:calc(0.56 * var(--u));white-space:nowrap}
-.s240{background-color:rgba(255,255,255,0.25);height:calc(2 * var(--u));position:relative;flex-shrink:0;width:100%}
-.s241{display:flex;align-items:center;overflow:clip;position:relative;flex-shrink:0;width:100%}
-.s242{flex:1 0 0;font-weight:700;line-height:normal;min-width:1px;position:relative;font-size:calc(32 * var(--u));color:white;letter-spacing:calc(-0.64 * var(--u))}
-.s243{background-color:#171717;display:flex;flex:1 0 0;flex-direction:column;gap:calc(20 * var(--u));align-items:flex-start;min-width:1px;overflow:clip;padding:calc(32 * var(--u));position:relative;border-radius:calc(24 * var(--u));align-self:stretch}
-.s244{background-color:#feb838;display:flex;align-items:flex-start;overflow:clip;padding-inline:calc(12 * var(--u));padding-block:calc(6 * var(--u));position:relative;border-radius:calc(6 * var(--u));flex-shrink:0}
-.s245{font-weight:800;line-height:normal;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(16 * var(--u));letter-spacing:calc(-0.32 * var(--u));white-space:nowrap}
-.s246{font-weight:700;line-height:1.1;position:relative;flex-shrink:0;font-size:calc(28 * var(--u));color:white;letter-spacing:calc(-0.56 * var(--u));width:100%}
-.s247{font-weight:400;line-height:1.45;position:relative;flex-shrink:0;color:#a8a8a8;font-size:calc(18 * var(--u));letter-spacing:calc(-0.36 * var(--u));width:100%}
-.s248{background:white;display:flex;flex-direction:column;gap:calc(56 * var(--u));align-items:flex-start;padding-inline:calc(80 * var(--u));padding-block:calc(120 * var(--u));position:relative;width:100%;height:100%}
-.s249{font-weight:500;line-height:1.35;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(24 * var(--u));letter-spacing:calc(-0.48 * var(--u));width:calc(845 * var(--u))}
-.s250{display:flex;flex-direction:column;gap:calc(104 * var(--u));align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:100%}
-.s251{display:flex;align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:100%}
-.s252{display:flex;flex-direction:column;gap:calc(20 * var(--u));align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:calc(1280 * var(--u))}
-.s253{border-width:1px;border-color:rgba(10,10,10,0.08);border-style:solid;height:calc(620 * var(--u));position:relative;border-radius:calc(24 * var(--u));flex-shrink:0;width:calc(1280 * var(--u))}
-.s254{display:flex;gap:calc(16 * var(--u));align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:100%}
-.s255{background-color:#0a0a0a;display:flex;align-items:center;justify-content:center;overflow:clip;position:relative;border-radius:calc(8 * var(--u));flex-shrink:0;width:calc(40 * var(--u));height:calc(40 * var(--u))}
-.s256{font-weight:800;line-height:normal;position:relative;flex-shrink:0;color:#feb838;font-size:calc(15 * var(--u));letter-spacing:calc(-0.3 * var(--u));white-space:nowrap}
-.s257{display:flex;flex:1 0 0;flex-direction:column;gap:calc(6 * var(--u));align-items:flex-start;min-width:1px;overflow:clip;position:relative}
-.s258{font-weight:700;line-height:normal;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(22 * var(--u));letter-spacing:calc(-0.44 * var(--u));width:100%}
-.s259{font-weight:400;line-height:0;position:relative;flex-shrink:0;color:#5c5c5c;font-size:calc(17 * var(--u));letter-spacing:calc(-0.34 * var(--u));width:100%}
-.s260{line-height:1.4}
-.s261{font-style:italic;line-height:1.4}
-.s262{display:flex;gap:calc(40 * var(--u));align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:100%}
-.s263{display:flex;flex-direction:column;gap:calc(20 * var(--u));align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:calc(834.24 * var(--u))}
-.s264{height:calc(660 * var(--u));position:relative;border-radius:calc(24 * var(--u));flex-shrink:0;width:calc(834.24 * var(--u))}
-.s265{font-weight:400;line-height:1.4;position:relative;flex-shrink:0;color:#5c5c5c;font-size:calc(17 * var(--u));letter-spacing:calc(-0.34 * var(--u));width:100%}
-.s266{background-color:#feb838;display:flex;flex-direction:column;height:calc(660 * var(--u));align-items:flex-start;justify-content:space-between;overflow:clip;padding:calc(36 * var(--u));position:relative;border-radius:calc(24 * var(--u));flex-shrink:0;width:calc(405.76 * var(--u))}
-.s267{display:flex;font-weight:800;gap:calc(12 * var(--u));align-items:center;line-height:normal;overflow:clip;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(14 * var(--u));width:100%}
-.s268{flex:1 0 0;font-style:italic;min-width:1px;position:relative;letter-spacing:calc(0.56 * var(--u))}
-.s269{position:relative;flex-shrink:0;letter-spacing:calc(-0.28 * var(--u));white-space:nowrap}
-.s270{font-weight:700;line-height:1.15;min-width:100%;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(32 * var(--u));letter-spacing:calc(-0.64 * var(--u));width:min-content}
-.s271{height:calc(24 * var(--u));overflow:clip;position:relative;flex-shrink:0;width:calc(333.76 * var(--u))}
-.s272{position:absolute;inset:0 0.88% 0 0}
-.s273{display:flex;flex-direction:column;gap:calc(20 * var(--u));align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:calc(405.76 * var(--u))}
-.s274{height:calc(600 * var(--u));position:relative;border-radius:calc(24 * var(--u));flex-shrink:0;width:calc(405.76 * var(--u))}
-.s275{height:calc(600 * var(--u));position:relative;border-radius:calc(24 * var(--u));flex-shrink:0;width:calc(834.24 * var(--u))}
-.s276{display:flex;flex-direction:column;gap:calc(20 * var(--u));align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:calc(620 * var(--u))}
-.s277{height:calc(560 * var(--u));position:relative;border-radius:calc(24 * var(--u));flex-shrink:0;width:calc(620 * var(--u))}
-.s278{height:calc(352 * var(--u));position:relative;border-radius:calc(24 * var(--u));flex-shrink:0;width:calc(620 * var(--u))}
-.s279{height:calc(520 * var(--u));position:relative;border-radius:calc(24 * var(--u));flex-shrink:0;width:calc(405.76 * var(--u))}
-.s280{height:calc(520 * var(--u));position:relative;border-radius:calc(24 * var(--u));flex-shrink:0;width:calc(834.24 * var(--u))}
-.s281{display:flex;flex-direction:column;gap:calc(32 * var(--u));align-items:flex-start;justify-content:flex-end;padding-bottom:calc(120 * var(--u));padding-top:calc(200 * var(--u));padding-inline:calc(80 * var(--u));position:relative;width:100%;height:100%}
-.s282{position:absolute;inset:0;pointer-events:none}
-.s283{position:absolute;object-fit:cover;width:100%;height:100%}
-.s284{position:absolute;inset:0}
-.s285{background-color:#feb838;display:flex;align-items:flex-start;overflow:clip;padding-inline:calc(14 * var(--u));padding-block:calc(8 * var(--u));position:relative;border-radius:calc(8 * var(--u));flex-shrink:0}
-.s286{font-weight:800;line-height:0;position:relative;flex-shrink:0;font-size:calc(80 * var(--u));color:white;letter-spacing:calc(-1.6 * var(--u));width:calc(1180 * var(--u))}
-.s287{line-height:1.02}
-.s288{font-weight:400;line-height:1.5;position:relative;flex-shrink:0;font-size:calc(20 * var(--u));color:white;letter-spacing:calc(-0.4 * var(--u));width:calc(736 * var(--u))}
-.s289{background:white;position:relative;width:100%;height:100%}
-.s290{background-color:#feb838;display:flex;flex-direction:column;gap:calc(32 * var(--u));align-items:flex-start;padding-inline:calc(80 * var(--u));padding-block:calc(112 * var(--u));position:relative;width:100%;height:100%}
-.s291{background-color:#0a0a0a;display:flex;align-items:flex-start;overflow:clip;padding-inline:calc(14 * var(--u));padding-block:calc(8 * var(--u));position:relative;border-radius:calc(8 * var(--u));flex-shrink:0}
-.s292{flex:1 0 0;height:calc(10 * var(--u));min-width:1px;position:relative}
-.s293{border-width:2px;border-color:#0a0a0a;border-style:solid;display:flex;align-items:center;overflow:clip;padding-inline:calc(24 * var(--u));padding-block:calc(14 * var(--u));position:relative;border-radius:calc(999 * var(--u));flex-shrink:0}
-.s294{font-weight:700;line-height:normal;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(16 * var(--u));letter-spacing:calc(-0.32 * var(--u));white-space:nowrap}
-.s295{background-color:#0a0a0a;display:flex;align-items:flex-start;overflow:clip;position:relative;border-radius:calc(24 * var(--u));flex-shrink:0;width:100%}
-.s296{display:flex;flex:1 0 0;flex-direction:column;align-items:flex-start;justify-content:space-between;min-width:1px;overflow:clip;padding:calc(48 * var(--u));position:relative;align-self:stretch}
-.s297{display:flex;align-items:center;overflow:clip;position:relative;flex-shrink:0}
-.s298{font-weight:700;line-height:normal;position:relative;flex-shrink:0;color:#a8a8a8;font-size:calc(13 * var(--u));letter-spacing:calc(0.78 * var(--u));white-space:nowrap}
-.s299{display:flex;flex-direction:column;gap:calc(20 * var(--u));align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:100%}
-.s300{display:flex;gap:calc(20 * var(--u));align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:100%}
-.s301{background-color:#c7332e;position:relative;border-radius:calc(2 * var(--u));align-self:stretch;flex-shrink:0;width:calc(12 * var(--u))}
-.s302{font-weight:800;line-height:0;position:relative;flex-shrink:0;font-size:calc(72 * var(--u));color:white;letter-spacing:calc(-3.6 * var(--u));white-space:nowrap}
-.s303{line-height:0.95}
-.s304{background-color:rgba(255,255,255,0.1);display:flex;align-items:flex-start;overflow:clip;padding-inline:calc(16 * var(--u));padding-block:calc(8 * var(--u));position:relative;border-radius:calc(8 * var(--u));flex-shrink:0}
-.s305{font-weight:500;line-height:normal;position:relative;flex-shrink:0;font-size:calc(16 * var(--u));color:white;letter-spacing:calc(-0.32 * var(--u));white-space:nowrap}
-.s306{border-width:2px;border-color:#feb838;border-style:solid;display:flex;align-items:center;overflow:clip;padding-inline:calc(24 * var(--u));padding-block:calc(14 * var(--u));position:relative;border-radius:calc(999 * var(--u));flex-shrink:0}
-.s307{font-weight:700;line-height:normal;position:relative;flex-shrink:0;color:#feb838;font-size:calc(16 * var(--u));letter-spacing:calc(-0.32 * var(--u));white-space:nowrap}
-.s308{height:calc(440 * var(--u));position:relative;flex-shrink:0;width:calc(700 * var(--u))}
-.s309{background-color:#0a0a0a;display:flex;flex-direction:column;gap:calc(48 * var(--u));align-items:flex-start;padding-bottom:calc(40 * var(--u));padding-top:calc(72 * var(--u));padding-inline:calc(80 * var(--u));position:relative;width:100%;height:100%}
-.s310{display:flex;flex-direction:column;font-weight:600;gap:calc(14 * var(--u));align-items:flex-start;line-height:1;overflow:clip;position:relative;flex-shrink:0}
-.s311{position:relative;flex-shrink:0;color:#9e9e99;font-size:calc(16 * var(--u));letter-spacing:calc(-0.32 * var(--u))}
-.s312{position:relative;flex-shrink:0;font-size:calc(22 * var(--u));color:white;letter-spacing:calc(-0.44 * var(--u))}
-.s313{display:flex;flex-direction:column;font-weight:600;gap:calc(14 * var(--u));align-items:flex-start;overflow:clip;position:relative;flex-shrink:0}
-.s314{display:flex;font-weight:500;align-items:flex-start;justify-content:space-between;line-height:1;overflow:clip;position:relative;flex-shrink:0;color:#9e9e99;font-size:calc(16 * var(--u));letter-spacing:calc(-0.32 * var(--u));width:100%;white-space:nowrap}
-.s315{background-color:#bc3029;height:100%;position:relative;border-radius:calc(2 * var(--u));flex-shrink:0;width:calc(16 * var(--u))}
-.s316{font-weight:800;line-height:0;position:relative;flex-shrink:0;font-size:calc(60 * var(--u));color:white;letter-spacing:calc(-3 * var(--u));white-space:nowrap}
-.s317{font-weight:500;line-height:1.4;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(19 * var(--u));letter-spacing:calc(-0.19 * var(--u));width:calc(496 * var(--u))}
-.s318{position:absolute;height:100%;left:-116.96%;top:0.03%;width:250.51%}
-.s319{flex:1 0 0;font-weight:700;line-height:normal;min-width:1px;position:relative;color:#bc3029;font-size:calc(13 * var(--u));letter-spacing:calc(0.52 * var(--u))}
-.s320{background-color:#bc3029;height:calc(6 * var(--u));position:relative;border-radius:calc(1.5 * var(--u));flex-shrink:0;width:calc(3 * var(--u))}
-.s321{background-color:#bc3029;height:calc(12 * var(--u));position:relative;border-radius:calc(1.5 * var(--u));flex-shrink:0;width:calc(3 * var(--u))}
-.s322{background-color:#bc3029;height:calc(18 * var(--u));position:relative;border-radius:calc(1.5 * var(--u));flex-shrink:0;width:calc(3 * var(--u))}
-.s323{background-color:#bc3029;height:calc(9 * var(--u));position:relative;border-radius:calc(1.5 * var(--u));flex-shrink:0;width:calc(3 * var(--u))}
-.s324{background-color:#bc3029;height:calc(22 * var(--u));position:relative;border-radius:calc(1.5 * var(--u));flex-shrink:0;width:calc(3 * var(--u))}
-.s325{background-color:#bc3029;height:calc(14 * var(--u));position:relative;border-radius:calc(1.5 * var(--u));flex-shrink:0;width:calc(3 * var(--u))}
-.s326{background-color:#bc3029;height:calc(8 * var(--u));position:relative;border-radius:calc(1.5 * var(--u));flex-shrink:0;width:calc(3 * var(--u))}
-.s327{background-color:#bc3029;height:calc(16 * var(--u));position:relative;border-radius:calc(1.5 * var(--u));flex-shrink:0;width:calc(3 * var(--u))}
-.s328{background-color:#bc3029;height:calc(20 * var(--u));position:relative;border-radius:calc(1.5 * var(--u));flex-shrink:0;width:calc(3 * var(--u))}
-.s329{background-color:#bc3029;height:calc(10 * var(--u));position:relative;border-radius:calc(1.5 * var(--u));flex-shrink:0;width:calc(3 * var(--u))}
-.s330{background-color:#bc3029;height:calc(13 * var(--u));position:relative;border-radius:calc(1.5 * var(--u));flex-shrink:0;width:calc(3 * var(--u))}
-.s331{background-color:#bc3029;height:calc(5 * var(--u));position:relative;border-radius:calc(1.5 * var(--u));flex-shrink:0;width:calc(3 * var(--u))}
-.s332{background-color:#bc3029;height:calc(6 * var(--u));position:relative;flex-shrink:0;width:100%}
-.s333{display:flex;gap:calc(120 * var(--u));align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:100%}
-.s334{position:absolute;inset:0;pointer-events:none;border-radius:calc(24 * var(--u))}
-.s335{position:absolute;object-fit:cover;border-radius:calc(24 * var(--u));width:100%;height:100%}
-.s336{position:absolute;object-fit:contain;border-radius:calc(24 * var(--u));width:100%;height:100%}
-.s337{font-weight:700;line-height:1.15;position:relative;flex-shrink:0;color:#0a0a0a;font-size:calc(32 * var(--u));letter-spacing:calc(-0.64 * var(--u));width:calc(289 * var(--u))}
-.s338{font-weight:800;line-height:1.02;position:relative;flex-shrink:0;font-size:calc(80 * var(--u));color:white;letter-spacing:calc(-1.6 * var(--u));width:calc(1180 * var(--u))}
-.s339{background-color:#0a0a0a;cursor:pointer;display:flex;align-items:flex-start;overflow:clip;position:relative;border-radius:calc(24 * var(--u));flex-shrink:0;width:100%}
-.s340{font-weight:700;line-height:normal;position:relative;flex-shrink:0;color:#a8a8a8;font-size:calc(13 * var(--u));text-align:left;letter-spacing:calc(0.78 * var(--u));white-space:nowrap}
-.s341{display:flex;gap:calc(20 * var(--u));height:calc(87 * var(--u));align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:100%}
-.s342{background-color:#c7332e;height:100%;position:relative;border-radius:calc(2 * var(--u));flex-shrink:0;width:calc(12 * var(--u))}
-.s343{display:flex;flex-direction:column;font-weight:800;height:calc(80 * var(--u));justify-content:center;line-height:0;position:relative;flex-shrink:0;font-size:calc(72 * var(--u));text-align:left;color:white;letter-spacing:calc(-3.6 * var(--u));width:calc(229 * var(--u))}
-.s344{font-weight:500;line-height:normal;position:relative;flex-shrink:0;font-size:calc(16 * var(--u));text-align:left;color:white;letter-spacing:calc(-0.32 * var(--u));white-space:nowrap}
-.s345{cursor:pointer;font-weight:700;line-height:0;position:relative;flex-shrink:0;color:#feb838;font-size:calc(16 * var(--u));text-align:left;letter-spacing:calc(-0.32 * var(--u));white-space:nowrap}
-.s346{line-height:normal}
+.s0 { background:white; display:flex; flex-direction:column; align-items:flex-start; position:relative; width:100%; height:100% }
+.s1 { height:calc(24 * var(--u)); position:relative; flex-shrink:0; width:calc(1440 * var(--u)) }
+.s2 { position:absolute; display:block; inset:0; width:100%; height:100% }
+.s3 { background-color:#feb838; height:calc(1100 * var(--u)); overflow:clip; position:relative; flex-shrink:0; width:100% }
+.s4 { position:absolute; display:flex; align-items:center; justify-content:space-between; left:calc(80 * var(--u)); overflow:clip; color:#0a0a0a; top:calc(72 * var(--u)); letter-spacing:-0.02em; width:calc(1280 * var(--u)) }
+.s5 { font-weight:700; line-height:1; position:relative; flex-shrink:0; font-size:calc(52 * var(--u)); white-space:nowrap }
+.s6 { display:flex; font-weight:600; gap:calc(40 * var(--u)); align-items:flex-start; line-height:0; overflow:clip; position:relative; flex-shrink:0; font-size:calc(24 * var(--u)); text-align:right }
+.s7 { display:flex; flex-direction:column; height:calc(30 * var(--u)); justify-content:center; position:relative; flex-shrink:0; width:calc(114 * var(--u)) }
+.s8 { line-height:calc(28 * var(--u)) }
+.s9 { display:flex; flex-direction:column; height:calc(30 * var(--u)); justify-content:center; position:relative; flex-shrink:0; width:calc(102 * var(--u)) }
+.s10 { display:flex; flex-direction:column; height:calc(30 * var(--u)); justify-content:center; position:relative; flex-shrink:0; width:calc(92 * var(--u)) }
+.s11 { display:flex; flex-direction:column; height:calc(30 * var(--u)); justify-content:center; position:relative; flex-shrink:0; width:calc(132 * var(--u)) }
+.s12 { position:absolute; background-color:#0a0a0a; height:calc(3 * var(--u)); left:calc(80 * var(--u)); top:calc(149 * var(--u)); width:calc(1280 * var(--u)) }
+.s13 { position:absolute; display:flex; flex-direction:column; align-items:flex-start; left:calc(64 * var(--u)); overflow:clip; top:calc(183 * var(--u)) }
+.s14 { font-weight:800; line-height:0.8; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(288 * var(--u)); letter-spacing:-0.02em; white-space:nowrap }
+.s15 { position:absolute; display:flex; flex-direction:column; font-weight:800; align-items:flex-start; line-height:0.88; left:calc(74 * var(--u)); overflow:clip; color:#0a0a0a; font-size:calc(104 * var(--u)); top:calc(422 * var(--u)); letter-spacing:-0.02em; white-space:nowrap }
+.s16 { position:relative; flex-shrink:0 }
+.s17 { position:absolute; height:calc(830 * var(--u)); left:calc(371 * var(--u)); top:calc(312 * var(--u)); width:calc(1107 * var(--u)) }
+.s18 { position:absolute; inset:0; object-fit:cover; pointer-events:none; width:100%; height:100% }
+.s19 { position:absolute; background-color:#0a0a0a; display:flex; flex-direction:column; align-items:flex-start; left:calc(1124 * var(--u)); overflow:clip; border-radius:calc(8 * var(--u)); top:calc(680 * var(--u)); width:calc(236 * var(--u)) }
+.s20 { display:flex; align-items:center; justify-content:space-between; line-height:1; overflow:clip; padding-inline:calc(12 * var(--u)); padding-block:calc(10 * var(--u)); position:relative; flex-shrink:0; letter-spacing:-0.02em; width:100%; white-space:nowrap }
+.s21 { font-weight:800; font-style:italic; position:relative; flex-shrink:0; color:#feb838; font-size:calc(15 * var(--u)) }
+.s22 { font-weight:600; position:relative; flex-shrink:0; font-size:calc(13 * var(--u)); color:white }
+.s23 { background-color:#ffffff12; display:flex; gap:calc(8 * var(--u)); align-items:center; overflow:clip; padding-inline:calc(12 * var(--u)); padding-block:calc(7 * var(--u)); position:relative; flex-shrink:0; width:100% }
+.s24 { background:white; display:flex; align-items:center; justify-content:center; overflow:clip; padding-block:calc(2 * var(--u)); position:relative; border-radius:calc(3 * var(--u)); flex-shrink:0; width:calc(22 * var(--u)) }
+.s25 { font-weight:700; line-height:1; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(12 * var(--u)); white-space:nowrap }
+.s26 { background-color:#feb838; height:calc(16 * var(--u)); position:relative; flex-shrink:0; width:calc(3 * var(--u)) }
+.s27 { font-weight:700; line-height:1; position:relative; flex-shrink:0; font-size:calc(14 * var(--u)); color:white; white-space:nowrap }
+.s28 { flex:1 0 0; font-weight:500; line-height:1; min-width:1px; position:relative; color:#b2b2ad; font-size:calc(12 * var(--u)); text-align:right }
+.s29 { display:flex; gap:calc(8 * var(--u)); align-items:center; overflow:clip; padding-inline:calc(12 * var(--u)); padding-block:calc(7 * var(--u)); position:relative; flex-shrink:0; width:100% }
+.s30 { position:absolute; background-color:#0a0a0a; display:flex; align-items:center; left:calc(1102 * var(--u)); overflow:clip; border-radius:calc(6 * var(--u)); top:calc(990 * var(--u)) }
+.s31 { background:white; display:flex; height:calc(64 * var(--u)); align-items:center; justify-content:center; overflow:clip; position:relative; flex-shrink:0; width:calc(48 * var(--u)) }
+.s32 { font-weight:800; line-height:1; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(28 * var(--u)); white-space:nowrap }
+.s33 { background-color:#feb838; height:calc(64 * var(--u)); position:relative; flex-shrink:0; width:calc(6 * var(--u)) }
+.s34 { display:flex; flex-direction:column; gap:calc(4 * var(--u)); align-items:flex-start; line-height:1; overflow:clip; padding-left:calc(16 * var(--u)); padding-right:calc(24 * var(--u)); position:relative; flex-shrink:0; white-space:nowrap }
+.s35 { font-weight:800; position:relative; flex-shrink:0; font-size:calc(20 * var(--u)); color:white }
+.s36 { font-weight:600; position:relative; flex-shrink:0; color:#b2b2ad; font-size:calc(11 * var(--u)); letter-spacing:0.04em }
+.s37 { position:absolute; display:flex; flex-direction:column; align-items:flex-start; left:calc(80 * var(--u)); overflow:clip; top:calc(854 * var(--u)); width:calc(380 * var(--u)) }
+.s38 { font-weight:500; line-height:calc(28 * var(--u)); position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(22 * var(--u)); letter-spacing:-0.02em; width:calc(380 * var(--u)) }
+.s39 { position:absolute; border-width:2px; border-color:#0a0a0a; border-style:solid; display:flex; height:calc(52 * var(--u)); align-items:center; justify-content:center; left:calc(80 * var(--u)); padding-inline:calc(32 * var(--u)); padding-block:calc(16 * var(--u)); border-radius:calc(100 * var(--u)); top:calc(995 * var(--u)) }
+.s40 { font-weight:700; line-height:1; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(18 * var(--u)); text-align:left; letter-spacing:-0.02em; white-space:nowrap }
+.s41 { background-color:#0a0a0a; height:calc(56 * var(--u)); overflow:clip; position:relative; flex-shrink:0; width:100% }
+.s42 { position:absolute; display:flex; gap:calc(32 * var(--u)); align-items:center; left:calc(-812 * var(--u)); overflow:clip; padding-block:calc(18 * var(--u)); top:0 }
+.s43 { font-weight:700; line-height:1; position:relative; flex-shrink:0; color:#feb838; font-size:calc(20 * var(--u)); letter-spacing:-0.02em; white-space:nowrap }
+.s44 { position:relative; flex-shrink:0; width:calc(16 * var(--u)); height:calc(16 * var(--u)) }
+.s45 { background:white; display:flex; flex-direction:column; gap:calc(32 * var(--u)); align-items:flex-start; overflow:clip; padding-inline:calc(80 * var(--u)); padding-block:calc(88 * var(--u)); position:relative; flex-shrink:0; width:100% }
+.s46 { display:flex; align-items:flex-end; justify-content:space-between; overflow:clip; position:relative; flex-shrink:0; width:100% }
+.s47 { font-weight:800; line-height:0.95; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(72 * var(--u)); letter-spacing:-0.02em; white-space:nowrap }
+.s48 { display:flex; gap:calc(10 * var(--u)); align-items:center; overflow:clip; position:relative; flex-shrink:0 }
+.s49 { font-weight:800; line-height:1; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(16 * var(--u)); letter-spacing:-0.02em; white-space:nowrap }
+.s50 { display:flex; gap:calc(4 * var(--u)); align-items:flex-start; position:relative; flex-shrink:0 }
+.s51 { background-color:#0a0a0a; height:calc(6 * var(--u)); position:relative; border-radius:calc(3 * var(--u)); flex-shrink:0; width:calc(32 * var(--u)) }
+.s52 { background-color:#0a0a0a; height:calc(6 * var(--u)); opacity:0.22; position:relative; border-radius:calc(3 * var(--u)); flex-shrink:0; width:calc(32 * var(--u)) }
+.s53 { background-color:#0a0a0a; height:calc(6 * var(--u)); position:relative; border-radius:calc(3 * var(--u)); flex-shrink:0; width:calc(32 * var(--u)); opacity:0.22 }
+.s54 { background-color:#0a0a0a; height:calc(3 * var(--u)); position:relative; flex-shrink:0; width:100% }
+.s55 { display:flex; gap:calc(24 * var(--u)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; width:100% }
+.s56 { background-color:#f1f1f0; display:flex; flex:1 0 0; flex-direction:column; gap:calc(16 * var(--u)); align-items:flex-start; min-width:1px; padding-bottom:calc(20 * var(--u)); padding-top:calc(16 * var(--u)); padding-inline:calc(16 * var(--u)); position:relative; border-radius:calc(24 * var(--u)) }
+.s57 { height:calc(340 * var(--u)); overflow:clip; position:relative; border-radius:calc(14 * var(--u)); flex-shrink:0; width:100% }
+.s58 { position:absolute; inset:0; object-fit:cover; pointer-events:none; border-radius:calc(14 * var(--u)); width:100%; height:100% }
+.s59 { position:absolute; background-color:#0a0a0a; display:flex; align-items:flex-start; left:calc(12 * var(--u)); overflow:clip; padding-inline:calc(10 * var(--u)); padding-block:calc(6 * var(--u)); border-radius:calc(8 * var(--u)); top:calc(12 * var(--u)) }
+.s60 { font-weight:700; line-height:1; position:relative; flex-shrink:0; color:#feb838; font-size:calc(16 * var(--u)); text-align:left; letter-spacing:-0.02em; white-space:nowrap }
+.s61 { font-weight:400; line-height:1; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(30 * var(--u)); text-align:left; letter-spacing:-0.02em; white-space:nowrap }
+.s62 { display:flex; gap:calc(8 * var(--u)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0 }
+.s63 { background-color:#feb838; display:flex; align-items:center; justify-content:center; padding-inline:calc(12 * var(--u)); padding-block:calc(6 * var(--u)); position:relative; border-radius:calc(8 * var(--u)); flex-shrink:0 }
+.s64 { font-weight:500; line-height:1; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(14 * var(--u)); text-align:left; letter-spacing:-0.02em; white-space:nowrap }
+.s65 { display:flex; align-items:flex-start; justify-content:center; overflow:clip; position:relative; flex-shrink:0; width:100% }
+.s66 { background-color:#0a0a0a; display:flex; height:calc(52 * var(--u)); align-items:center; justify-content:center; padding-inline:calc(32 * var(--u)); padding-block:calc(16 * var(--u)); position:relative; border-radius:calc(100 * var(--u)); flex-shrink:0 }
+.s67 { font-weight:700; line-height:1; position:relative; flex-shrink:0; color:#feb838; font-size:calc(18 * var(--u)); text-align:left; letter-spacing:-0.02em; white-space:nowrap }
+.s68 { background-color:#0a0a0a; display:flex; flex-direction:column; gap:calc(48 * var(--u)); align-items:flex-start; overflow:clip; padding-bottom:calc(88 * var(--u)); padding-top:calc(96 * var(--u)); padding-inline:calc(80 * var(--u)); position:relative; flex-shrink:0; width:100% }
+.s69 { display:flex; flex-direction:column; gap:calc(20 * var(--u)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; width:calc(410 * var(--u)) }
+.s70 { font-weight:800; line-height:0.95; position:relative; flex-shrink:0; color:#feb838; font-size:calc(72 * var(--u)); letter-spacing:-0.02em; white-space:nowrap }
+.s71 { font-weight:800; line-height:1; position:relative; flex-shrink:0; font-size:calc(16 * var(--u)); color:white; letter-spacing:-0.02em; white-space:nowrap }
+.s72 { background:white; height:calc(6 * var(--u)); opacity:0.22; position:relative; border-radius:calc(3 * var(--u)); flex-shrink:0; width:calc(32 * var(--u)) }
+.s73 { background:white; height:calc(6 * var(--u)); position:relative; border-radius:calc(3 * var(--u)); flex-shrink:0; width:calc(32 * var(--u)) }
+.s74 { display:flex; flex:1 0 0; flex-direction:column; align-items:flex-start; min-width:1px; overflow:clip; position:relative }
+.s75 { font-weight:700; line-height:1.13; position:relative; flex-shrink:0; font-size:calc(48 * var(--u)); color:white; letter-spacing:-0.02em; width:100% }
+.s76 { height:calc(505 * var(--u)); position:relative; flex-shrink:0; width:100% }
+.s77 { position:absolute; height:calc(300 * var(--u)); left:calc(250 * var(--u)); top:calc(140 * var(--u)); width:calc(820 * var(--u)) }
+.s78 { position:absolute; background-color:#feb838; display:flex; align-items:center; justify-content:center; left:calc(259.9 * var(--u)); overflow:clip; border-radius:calc(100 * var(--u)); width:calc(36 * var(--u)); height:calc(36 * var(--u)); top:calc(266.3 * var(--u)) }
+.s79 { font-weight:800; line-height:1; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(18 * var(--u)); letter-spacing:-0.02em; white-space:nowrap }
+.s80 { position:absolute; background:white; display:flex; align-items:center; justify-content:center; left:calc(630.3 * var(--u)); overflow:clip; border-radius:calc(100 * var(--u)); width:calc(36 * var(--u)); height:calc(36 * var(--u)); top:calc(186.7 * var(--u)) }
+.s81 { position:absolute; background-color:#8a8a8a; display:flex; align-items:center; justify-content:center; left:calc(1007.7 * var(--u)); overflow:clip; border-radius:calc(100 * var(--u)); width:calc(36 * var(--u)); height:calc(36 * var(--u)); top:calc(284 * var(--u)) }
+.s82 { position:absolute; display:flex; flex-direction:column; gap:calc(10 * var(--u)); align-items:flex-start; left:0; overflow:clip; top:calc(232.3 * var(--u)); width:calc(240 * var(--u)) }
+.s83 { background-color:#feb838; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(10 * var(--u)); padding-block:calc(4 * var(--u)); position:relative; border-radius:calc(8 * var(--u)); flex-shrink:0 }
+.s84 { font-weight:800; line-height:1; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(14 * var(--u)); letter-spacing:-0.02em; white-space:nowrap }
+.s85 { font-weight:800; line-height:1; position:relative; flex-shrink:0; font-size:calc(24 * var(--u)); color:white; letter-spacing:-0.02em; white-space:nowrap }
+.s86 { font-weight:500; line-height:1.2; min-width:100%; position:relative; flex-shrink:0; color:#b2b2ad; font-size:calc(16 * var(--u)); letter-spacing:-0.02em; width:100% }
+.s87 { position:absolute; display:flex; flex-direction:column; gap:calc(10 * var(--u)); align-items:flex-start; left:calc(664 * var(--u)); overflow:clip; top:calc(10 * var(--u)); width:calc(340 * var(--u)) }
+.s88 { background:white; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(10 * var(--u)); padding-block:calc(4 * var(--u)); position:relative; border-radius:calc(8 * var(--u)); flex-shrink:0 }
+.s89 { font-weight:500; line-height:1.2; position:relative; flex-shrink:0; color:#b2b2ad; font-size:calc(16 * var(--u)); letter-spacing:-0.02em; width:calc(152 * var(--u)) }
+.s90 { position:absolute; display:flex; flex-direction:column; gap:calc(10 * var(--u)); align-items:flex-start; left:calc(1060 * var(--u)); overflow:clip; top:calc(240.5 * var(--u)); width:calc(220 * var(--u)) }
+.s91 { background-color:#8a8a8a; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(10 * var(--u)); padding-block:calc(4 * var(--u)); position:relative; border-radius:calc(8 * var(--u)); flex-shrink:0 }
+.s92 { position:absolute; background:white; height:calc(2 * var(--u)); left:calc(240 * var(--u)); opacity:0.4; top:calc(283.3 * var(--u)); width:calc(20 * var(--u)) }
+.s93 { position:absolute; background:white; height:calc(176.7 * var(--u)); left:calc(647.3 * var(--u)); opacity:0.4; top:calc(10 * var(--u)); width:calc(2 * var(--u)) }
+.s94 { position:absolute; background:white; height:calc(2 * var(--u)); left:calc(1044 * var(--u)); opacity:0.4; top:calc(301 * var(--u)); width:calc(16 * var(--u)) }
+.s95 { position:absolute; height:calc(36 * var(--u)); left:calc(633.6 * var(--u)); top:calc(373.1 * var(--u)); width:calc(12 * var(--u)) }
+.s96 { position:absolute; font-weight:600; line-height:1; left:calc(585.6 * var(--u)); color:#9e9e99; font-size:calc(13 * var(--u)); top:calc(417 * var(--u)); white-space:nowrap }
+.s97 { position:absolute; font-weight:700; height:calc(23 * var(--u)); line-height:1.15; left:calc(640 * var(--u)); font-size:calc(20 * var(--u)); text-align:center; color:white; top:calc(486 * var(--u)); letter-spacing:-0.02em; width:calc(460 * var(--u)); translate:-50% 0 }
+.s98 { background:white; height:calc(2 * var(--u)); position:relative; flex-shrink:0; width:100% }
+.s99 { display:flex; flex-direction:column; align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; width:calc(410 * var(--u)) }
+.s100 { font-weight:600; line-height:1; position:relative; flex-shrink:0; color:#feb838; font-size:calc(22 * var(--u)); letter-spacing:-0.02em; white-space:nowrap }
+.s101 { display:flex; flex-wrap:wrap; gap:calc(10 * var(--u)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; width:100% }
+.s102 { font-weight:600; line-height:1; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(14 * var(--u)); letter-spacing:-0.02em; white-space:nowrap }
+.s103 { background:white; display:flex; align-items:center; justify-content:center; padding-inline:calc(12 * var(--u)); padding-block:calc(6 * var(--u)); position:relative; border-radius:calc(8 * var(--u)); flex-shrink:0 }
+.s104 { background:white; display:flex; gap:calc(24 * var(--u)); align-items:flex-start; overflow:clip; padding-inline:calc(80 * var(--u)); padding-block:calc(96 * var(--u)); position:relative; flex-shrink:0; width:100% }
+.s105 { display:flex; flex-direction:column; align-items:flex-start; justify-content:space-between; overflow:clip; position:relative; align-self:stretch; flex-shrink:0; width:calc(410 * var(--u)) }
+.s106 { display:flex; flex-direction:column; gap:calc(20 * var(--u)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0 }
+.s107 { background-color:#feb838; display:flex; flex:1 0 0; flex-direction:column; align-items:flex-start; min-width:1px; overflow:clip; padding-inline:calc(28 * var(--u)); padding-block:calc(12 * var(--u)); position:relative; border-radius:calc(24 * var(--u)) }
+.s108 { display:flex; align-items:center; justify-content:space-between; line-height:1; overflow:clip; padding-block:calc(12 * var(--u)); position:relative; flex-shrink:0; color:#0a0a0a; letter-spacing:-0.02em; width:100%; white-space:nowrap }
+.s109 { font-weight:700; position:relative; flex-shrink:0; font-size:calc(30 * var(--u)) }
+.s110 { font-weight:600; position:relative; flex-shrink:0; font-size:calc(18 * var(--u)) }
+.s111 { background-color:#0a0a0a; height:calc(2 * var(--u)); position:relative; flex-shrink:0; width:100% }
+.s112 { height:calc(32 * var(--u)); position:relative; flex-shrink:0; width:calc(1440 * var(--u)) }
+.s113 { background-color:#feb838; display:flex; flex-direction:column; gap:calc(32 * var(--u)); align-items:flex-start; overflow:clip; padding-bottom:calc(88 * var(--u)); padding-top:calc(72 * var(--u)); padding-inline:calc(80 * var(--u)); position:relative; flex-shrink:0; width:100% }
+.s114 { display:flex; align-items:center; justify-content:space-between; overflow:clip; position:relative; flex-shrink:0; width:100% }
+.s115 { background-color:#0a0a0a; display:flex; gap:calc(10 * var(--u)); align-items:flex-start; justify-content:center; overflow:clip; padding-inline:calc(16 * var(--u)); padding-block:calc(12 * var(--u)); position:relative; border-radius:calc(10 * var(--u)); flex-shrink:0; width:calc(225 * var(--u)) }
+.s116 { height:calc(50 * var(--u)); position:relative; flex-shrink:0; width:calc(22 * var(--u)) }
+.s117 { font-weight:800; line-height:0; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(128 * var(--u)); letter-spacing:-0.03em; white-space:nowrap }
+.s118 { line-height:0.98 }
+.s119 { background-color:#0a0a0a; display:flex; flex-direction:column; gap:calc(14 * var(--u)); align-items:flex-start; overflow:clip; padding-bottom:calc(18 * var(--u)); padding-top:calc(16 * var(--u)); padding-inline:calc(18 * var(--u)); position:relative; border-radius:calc(8 * var(--u)); flex-shrink:0; width:calc(227 * var(--u)) }
+.s120 { display:flex; gap:calc(8 * var(--u)); align-items:center; line-height:1; overflow:clip; position:relative; flex-shrink:0; font-size:calc(18 * var(--u)); width:100%; white-space:nowrap }
+.s121 { font-weight:800; position:relative; flex-shrink:0; color:white }
+.s122 { font-weight:400; position:relative; flex-shrink:0; color:#feb838 }
+.s123 { display:flex; gap:calc(3 * var(--u)); align-items:center; overflow:clip; position:relative; flex-shrink:0 }
+.s124 { background-color:#feb838; height:calc(6 * var(--u)); position:relative; border-radius:calc(2 * var(--u)); flex-shrink:0; width:calc(4 * var(--u)) }
+.s125 { background-color:#feb838; height:calc(12 * var(--u)); position:relative; border-radius:calc(2 * var(--u)); flex-shrink:0; width:calc(4 * var(--u)) }
+.s126 { background-color:#feb838; height:calc(20 * var(--u)); position:relative; border-radius:calc(2 * var(--u)); flex-shrink:0; width:calc(4 * var(--u)) }
+.s127 { background-color:#feb838; height:calc(10 * var(--u)); position:relative; border-radius:calc(2 * var(--u)); flex-shrink:0; width:calc(4 * var(--u)) }
+.s128 { background-color:#feb838; height:calc(26 * var(--u)); position:relative; border-radius:calc(2 * var(--u)); flex-shrink:0; width:calc(4 * var(--u)) }
+.s129 { background-color:#feb838; height:calc(16 * var(--u)); position:relative; border-radius:calc(2 * var(--u)); flex-shrink:0; width:calc(4 * var(--u)) }
+.s130 { background-color:#feb838; height:calc(8 * var(--u)); position:relative; border-radius:calc(2 * var(--u)); flex-shrink:0; width:calc(4 * var(--u)) }
+.s131 { background-color:#feb838; height:calc(22 * var(--u)); position:relative; border-radius:calc(2 * var(--u)); flex-shrink:0; width:calc(4 * var(--u)) }
+.s132 { background-color:#feb838; height:calc(30 * var(--u)); position:relative; border-radius:calc(2 * var(--u)); flex-shrink:0; width:calc(4 * var(--u)) }
+.s133 { background-color:#feb838; height:calc(14 * var(--u)); position:relative; border-radius:calc(2 * var(--u)); flex-shrink:0; width:calc(4 * var(--u)) }
+.s134 { background-color:#feb838; height:calc(24 * var(--u)); position:relative; border-radius:calc(2 * var(--u)); flex-shrink:0; width:calc(4 * var(--u)) }
+.s135 { background-color:#feb838; height:calc(9 * var(--u)); position:relative; border-radius:calc(2 * var(--u)); flex-shrink:0; width:calc(4 * var(--u)) }
+.s136 { background-color:#feb838; height:calc(18 * var(--u)); position:relative; border-radius:calc(2 * var(--u)); flex-shrink:0; width:calc(4 * var(--u)) }
+.s137 { background-color:#feb838; height:calc(28 * var(--u)); position:relative; border-radius:calc(2 * var(--u)); flex-shrink:0; width:calc(4 * var(--u)) }
+.s138 { font-weight:400; font-style:italic; line-height:1.25; position:relative; flex-shrink:0; font-size:calc(17 * var(--u)); color:white; letter-spacing:-0.01em; width:calc(182 * var(--u)) }
+.s139 { display:flex; flex-direction:column; gap:calc(12 * var(--u)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; color:#0a0a0a; letter-spacing:-0.02em; white-space:nowrap }
+.s140 { font-weight:600; line-height:1; position:relative; flex-shrink:0; font-size:calc(18 * var(--u)) }
+.s141 { display:block; font-weight:800; line-height:0; position:relative; flex-shrink:0; font-size:calc(44 * var(--u)) }
+.s142 { line-height:1 }
+.s143 { border-width:2px; border-color:#0a0a0a; border-style:solid; display:flex; flex:1 0 0; flex-direction:column; gap:calc(36 * var(--u)); align-items:flex-start; min-width:1px; overflow:clip; padding-bottom:calc(24 * var(--u)); padding-top:calc(20 * var(--u)); padding-inline:calc(24 * var(--u)); position:relative; border-radius:calc(16 * var(--u)) }
+.s144 { font-weight:600; line-height:1; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(16 * var(--u)); text-align:left; letter-spacing:-0.02em; white-space:nowrap }
+.s145 { display:flex; flex-direction:column; gap:calc(8 * var(--u)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; text-align:left; letter-spacing:-0.02em; white-space:nowrap }
+.s146 { font-weight:800; line-height:0; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(28 * var(--u)) }
+.s147 { font-weight:500; line-height:1; position:relative; flex-shrink:0; color:#4d380d; font-size:calc(16 * var(--u)) }
+.s148 { background-color:#0a0a0a; display:flex; flex-direction:column; gap:calc(36 * var(--u)); align-items:flex-start; overflow:clip; padding-bottom:calc(32 * var(--u)); padding-top:calc(56 * var(--u)); padding-inline:calc(80 * var(--u)); position:relative; flex-shrink:0; width:100% }
+.s149 { display:flex; align-items:flex-start; justify-content:space-between; overflow:clip; position:relative; flex-shrink:0; letter-spacing:-0.02em; width:100%; white-space:nowrap }
+.s150 { font-weight:800; line-height:0; position:relative; flex-shrink:0; font-size:calc(64 * var(--u)); color:white }
+.s151 { line-height:0.9 }
+.s152 { display:flex; flex-direction:column; font-weight:600; gap:calc(16 * var(--u)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0 }
+.s153 { line-height:1; position:relative; flex-shrink:0; color:#9e9e99; font-size:calc(16 * var(--u)) }
+.s154 { display:block; line-height:0; position:relative; flex-shrink:0; font-size:calc(22 * var(--u)); text-align:left; color:white }
+.s155 { display:block; line-height:0; position:relative; flex-shrink:0; font-size:calc(22 * var(--u)); color:white }
+.s156 { display:flex; font-weight:500; align-items:flex-start; justify-content:space-between; line-height:1; overflow:clip; position:relative; flex-shrink:0; color:#b2b2ad; font-size:calc(16 * var(--u)); letter-spacing:-0.02em; width:100%; white-space:nowrap }
+.s157 { background-color:#feb838; display:flex; flex-direction:column; gap:calc(28 * var(--u)); align-items:flex-start; padding-bottom:calc(40 * var(--u)); padding-top:calc(44 * var(--u)); padding-inline:calc(80 * var(--u)); position:relative; width:100%; height:100% }
+.s158 { display:flex; align-items:center; justify-content:space-between; overflow:clip; position:relative; flex-shrink:0; color:#0a0a0a; width:calc(1280 * var(--u)); white-space:nowrap }
+.s159 { font-weight:800; line-height:1.14; position:relative; flex-shrink:0; font-size:calc(24 * var(--u)) }
+.s160 { display:block; font-weight:700; line-height:0; position:relative; flex-shrink:0; font-size:calc(18 * var(--u)) }
+.s161 { line-height:1.14; white-space:pre }
+.s162 { background-color:#0a0a0a; height:calc(2 * var(--u)); position:relative; flex-shrink:0; width:calc(1280 * var(--u)) }
+.s163 { font-weight:800; line-height:1.14; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(112 * var(--u)); letter-spacing:-0.03em; white-space:nowrap }
+.s164 { display:flex; gap:calc(12 * var(--u)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0 }
+.s165 { background:white; display:flex; flex-direction:column; gap:calc(24 * var(--u)); align-items:flex-start; padding-bottom:calc(88 * var(--u)); padding-top:calc(48 * var(--u)); padding-inline:calc(80 * var(--u)); position:relative; width:100%; height:100% }
+.s166 { background-color:#f1f1f0; display:flex; flex-direction:column; gap:calc(12 * var(--u)); align-items:flex-start; overflow:clip; padding-bottom:calc(20 * var(--u)); padding-top:calc(16 * var(--u)); padding-inline:calc(16 * var(--u)); position:relative; border-radius:calc(20 * var(--u)); flex-shrink:0; width:calc(410.667 * var(--u)) }
+.s167 { height:calc(340 * var(--u)); position:relative; border-radius:calc(16 * var(--u)); flex-shrink:0; width:calc(378.66 * var(--u)) }
+.s168 { position:absolute; inset:0; object-fit:cover; pointer-events:none; border-radius:calc(16 * var(--u)); width:100%; height:100% }
+.s169 { font-weight:500; line-height:1.14; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(28 * var(--u)); text-align:left; letter-spacing:-0.03em; white-space:nowrap }
+.s170 { display:flex; gap:calc(6 * var(--u)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0 }
+.s171 { background-color:#0a0a0a; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(10 * var(--u)); padding-block:calc(5 * var(--u)); position:relative; border-radius:calc(5 * var(--u)); flex-shrink:0 }
+.s172 { font-weight:500; line-height:1.14; position:relative; flex-shrink:0; color:#feb838; font-size:calc(14 * var(--u)); text-align:left; white-space:nowrap }
+.s173 { background-color:#feb838; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(10 * var(--u)); padding-block:calc(5 * var(--u)); position:relative; border-radius:calc(5 * var(--u)); flex-shrink:0 }
+.s174 { font-weight:500; line-height:1.14; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(14 * var(--u)); text-align:left; white-space:nowrap }
+.s175 { position:absolute; background-color:#ffffff00; height:calc(458 * var(--u)); left:0; top:0; width:calc(410.667 * var(--u)) }
+.s176 { position:absolute; height:calc(340 * var(--u)); left:calc(16 * var(--u)); opacity:0; border-radius:calc(16 * var(--u)); top:calc(16 * var(--u)); width:calc(378.66 * var(--u)) }
+.s177 { background-color:#0a0a0a; height:calc(340 * var(--u)); overflow:clip; position:relative; border-radius:calc(12 * var(--u)); flex-shrink:0; width:calc(378.66 * var(--u)) }
+.s178 { position:absolute; display:flex; height:calc(214.165 * var(--u)); align-items:center; justify-content:center; left:calc(-65.22 * var(--u)); top:calc(-50.44 * var(--u)); width:calc(509.098 * var(--u)) }
+.s179 { flex:none; rotate:-21.77deg }
+.s180 { background-color:#feb838; height:calc(13.868 * var(--u)); position:relative; width:calc(542.666 * var(--u)) }
+.s181 { position:absolute; display:flex; height:calc(206.885 * var(--u)); align-items:center; justify-content:center; left:calc(-63.77 * var(--u)); top:calc(-60.06 * var(--u)); width:calc(506.191 * var(--u)) }
+.s182 { background:white; height:calc(6.03 * var(--u)); position:relative; width:calc(542.666 * var(--u)) }
+.s183 { position:absolute; display:flex; height:calc(204.086 * var(--u)); align-items:center; justify-content:center; left:calc(-63.21 * var(--u)); top:calc(-71.93 * var(--u)); width:calc(505.073 * var(--u)) }
+.s184 { background:white; height:calc(3.015 * var(--u)); position:relative; width:calc(542.666 * var(--u)) }
+.s185 { position:absolute; display:flex; height:calc(214.165 * var(--u)); align-items:center; justify-content:center; left:calc(-65.22 * var(--u)); top:calc(176.27 * var(--u)); width:calc(509.098 * var(--u)) }
+.s186 { position:absolute; display:flex; height:calc(206.885 * var(--u)); align-items:center; justify-content:center; left:calc(-63.77 * var(--u)); top:calc(193.18 * var(--u)); width:calc(506.191 * var(--u)) }
+.s187 { position:absolute; display:flex; height:calc(204.086 * var(--u)); align-items:center; justify-content:center; left:calc(-63.21 * var(--u)); top:calc(207.84 * var(--u)); width:calc(505.073 * var(--u)) }
+.s188 { position:absolute; height:calc(25.324 * var(--u)); left:calc(16 * var(--u)); overflow:clip; top:calc(298.68 * var(--u)); width:calc(75.973 * var(--u)) }
+.s189 { position:absolute; background:white; left:0; width:calc(8.441 * var(--u)); height:calc(8.441 * var(--u)); top:0 }
+.s190 { position:absolute; background:white; left:calc(16.88 * var(--u)); width:calc(8.441 * var(--u)); height:calc(8.441 * var(--u)); top:0 }
+.s191 { position:absolute; background:white; left:calc(33.77 * var(--u)); width:calc(8.441 * var(--u)); height:calc(8.441 * var(--u)); top:0 }
+.s192 { position:absolute; background:white; left:calc(50.65 * var(--u)); width:calc(8.441 * var(--u)); height:calc(8.441 * var(--u)); top:0 }
+.s193 { position:absolute; background:white; left:calc(67.53 * var(--u)); width:calc(8.441 * var(--u)); height:calc(8.441 * var(--u)); top:0 }
+.s194 { position:absolute; background:white; left:calc(8.44 * var(--u)); width:calc(8.441 * var(--u)); height:calc(8.441 * var(--u)); top:calc(8.44 * var(--u)) }
+.s195 { position:absolute; background:white; left:calc(25.32 * var(--u)); width:calc(8.441 * var(--u)); height:calc(8.441 * var(--u)); top:calc(8.44 * var(--u)) }
+.s196 { position:absolute; background:white; left:calc(42.21 * var(--u)); width:calc(8.441 * var(--u)); height:calc(8.441 * var(--u)); top:calc(8.44 * var(--u)) }
+.s197 { position:absolute; background:white; left:calc(59.09 * var(--u)); width:calc(8.441 * var(--u)); height:calc(8.441 * var(--u)); top:calc(8.44 * var(--u)) }
+.s198 { position:absolute; background:white; left:0; width:calc(8.441 * var(--u)); height:calc(8.441 * var(--u)); top:calc(16.88 * var(--u)) }
+.s199 { position:absolute; background:white; left:calc(16.88 * var(--u)); width:calc(8.441 * var(--u)); height:calc(8.441 * var(--u)); top:calc(16.88 * var(--u)) }
+.s200 { position:absolute; background:white; left:calc(33.77 * var(--u)); width:calc(8.441 * var(--u)); height:calc(8.441 * var(--u)); top:calc(16.88 * var(--u)) }
+.s201 { position:absolute; background:white; left:calc(50.65 * var(--u)); width:calc(8.441 * var(--u)); height:calc(8.441 * var(--u)); top:calc(16.88 * var(--u)) }
+.s202 { position:absolute; background:white; left:calc(67.53 * var(--u)); width:calc(8.441 * var(--u)); height:calc(8.441 * var(--u)); top:calc(16.88 * var(--u)) }
+.s203 { position:absolute; height:calc(25.324 * var(--u)); left:calc(286.69 * var(--u)); overflow:clip; top:calc(16 * var(--u)); width:calc(75.973 * var(--u)) }
+.s204 { position:absolute; display:flex; height:calc(213.984 * var(--u)); align-items:center; justify-content:center; left:calc(-26.28 * var(--u)); top:calc(43.71 * var(--u)); width:calc(185.214 * var(--u)) }
+.s205 { flex:none; rotate:-12.03deg }
+.s206 { border-color:calc(1.809 * var(--u)); border-style:solid; border-color:white; height:calc(186.918 * var(--u)); position:relative; box-shadow:calc(2.412 * var(--u)) calc(7.236 * var(--u)) calc(15.677 * var(--u)) calc(0 * var(--u)) #000000b8; width:calc(149.535 * var(--u)) }
+.s207 { position:absolute; inset:0; object-fit:contain; pointer-events:none; width:100%; height:100% }
+.s208 { position:absolute; display:flex; height:calc(211.795 * var(--u)); align-items:center; justify-content:center; left:calc(221.26 * var(--u)); top:calc(87.01 * var(--u)); width:calc(182.145 * var(--u)) }
+.s209 { flex:none; rotate:10.89deg }
+.s210 { position:absolute; display:flex; height:calc(233.447 * var(--u)); align-items:center; justify-content:center; left:calc(92.79 * var(--u)); top:calc(53.28 * var(--u)); width:calc(193.089 * var(--u)) }
+.s211 { flex:none; rotate:-4.58deg }
+.s212 { border-color:calc(1.809 * var(--u)); border-style:solid; border-color:white; height:calc(220.081 * var(--u)); position:relative; box-shadow:calc(2.412 * var(--u)) calc(7.236 * var(--u)) calc(15.677 * var(--u)) calc(0 * var(--u)) #000000b8; width:calc(176.065 * var(--u)) }
+.s213 { position:absolute; height:calc(458 * var(--u)); left:0; top:0; width:calc(410.667 * var(--u)) }
+.s214 { position:absolute; background-color:#0a0a0a; height:calc(340 * var(--u)); left:calc(16 * var(--u)); opacity:0; overflow:clip; border-radius:calc(12 * var(--u)); top:calc(16 * var(--u)); width:calc(378.66 * var(--u)) }
+.s215 { background-color:#141417; height:calc(340 * var(--u)); overflow:clip; position:relative; border-radius:calc(12 * var(--u)); flex-shrink:0; width:calc(378.66 * var(--u)) }
+.s216 { position:absolute; height:calc(340 * var(--u)); left:0; opacity:0.08; overflow:clip; top:0; width:calc(378.66 * var(--u)) }
+.s217 { position:absolute; background:white; height:calc(343.688 * var(--u)); left:calc(8.44 * var(--u)); top:0; width:calc(0.603 * var(--u)) }
+.s218 { position:absolute; background:white; height:calc(343.688 * var(--u)); left:calc(38.59 * var(--u)); top:0; width:calc(0.603 * var(--u)) }
+.s219 { position:absolute; background:white; height:calc(343.688 * var(--u)); left:calc(68.74 * var(--u)); top:0; width:calc(0.603 * var(--u)) }
+.s220 { position:absolute; background:white; height:calc(343.688 * var(--u)); left:calc(98.89 * var(--u)); top:0; width:calc(0.603 * var(--u)) }
+.s221 { position:absolute; background:white; height:calc(343.688 * var(--u)); left:calc(129.03 * var(--u)); top:0; width:calc(0.603 * var(--u)) }
+.s222 { position:absolute; background:white; height:calc(343.688 * var(--u)); left:calc(159.18 * var(--u)); top:0; width:calc(0.603 * var(--u)) }
+.s223 { position:absolute; background:white; height:calc(343.688 * var(--u)); left:calc(189.33 * var(--u)); top:0; width:calc(0.603 * var(--u)) }
+.s224 { position:absolute; background:white; height:calc(343.688 * var(--u)); left:calc(219.48 * var(--u)); top:0; width:calc(0.603 * var(--u)) }
+.s225 { position:absolute; background:white; height:calc(343.688 * var(--u)); left:calc(249.63 * var(--u)); top:0; width:calc(0.603 * var(--u)) }
+.s226 { position:absolute; background:white; height:calc(343.688 * var(--u)); left:calc(279.77 * var(--u)); top:0; width:calc(0.603 * var(--u)) }
+.s227 { position:absolute; background:white; height:calc(343.688 * var(--u)); left:calc(309.92 * var(--u)); top:0; width:calc(0.603 * var(--u)) }
+.s228 { position:absolute; background:white; height:calc(343.688 * var(--u)); left:calc(340.07 * var(--u)); top:0; width:calc(0.603 * var(--u)) }
+.s229 { position:absolute; background:white; height:calc(343.688 * var(--u)); left:calc(370.22 * var(--u)); top:0; width:calc(0.603 * var(--u)) }
+.s230 { position:absolute; background:white; height:calc(0.603 * var(--u)); left:0; top:calc(14.47 * var(--u)); width:calc(378.66 * var(--u)) }
+.s231 { position:absolute; background:white; height:calc(0.603 * var(--u)); left:0; top:calc(44.62 * var(--u)); width:calc(378.66 * var(--u)) }
+.s232 { position:absolute; background:white; height:calc(0.603 * var(--u)); left:0; top:calc(74.77 * var(--u)); width:calc(378.66 * var(--u)) }
+.s233 { position:absolute; background:white; height:calc(0.603 * var(--u)); left:0; top:calc(104.92 * var(--u)); width:calc(378.66 * var(--u)) }
+.s234 { position:absolute; background:white; height:calc(0.603 * var(--u)); left:0; top:calc(135.06 * var(--u)); width:calc(378.66 * var(--u)) }
+.s235 { position:absolute; background:white; height:calc(0.603 * var(--u)); left:0; top:calc(165.21 * var(--u)); width:calc(378.66 * var(--u)) }
+.s236 { position:absolute; background:white; height:calc(0.603 * var(--u)); left:0; top:calc(195.36 * var(--u)); width:calc(378.66 * var(--u)) }
+.s237 { position:absolute; background:white; height:calc(0.603 * var(--u)); left:0; top:calc(225.51 * var(--u)); width:calc(378.66 * var(--u)) }
+.s238 { position:absolute; background:white; height:calc(0.603 * var(--u)); left:0; top:calc(255.66 * var(--u)); width:calc(378.66 * var(--u)) }
+.s239 { position:absolute; background:white; height:calc(0.603 * var(--u)); left:0; top:calc(285.8 * var(--u)); width:calc(378.66 * var(--u)) }
+.s240 { position:absolute; background:white; height:calc(0.603 * var(--u)); left:0; top:calc(315.95 * var(--u)); width:calc(378.66 * var(--u)) }
+.s241 { position:absolute; background:white; height:calc(0.603 * var(--u)); left:0; top:calc(346.1 * var(--u)); width:calc(378.66 * var(--u)) }
+.s242 { position:absolute; display:flex; height:calc(276.909 * var(--u)); align-items:center; justify-content:center; left:calc(-64.06 * var(--u)); top:calc(29.13 * var(--u)); width:calc(506.776 * var(--u)) }
+.s243 { rotate:-26deg; flex:none }
+.s244 { background-color:#0a0a0a; height:calc(43.413 * var(--u)); overflow:clip; position:relative; width:calc(542.666 * var(--u)) }
+.s245 { position:absolute; background:white; left:0; width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:0 }
+.s246 { position:absolute; background:white; left:calc(28.94 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:0 }
+.s247 { position:absolute; background:white; left:calc(57.88 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:0 }
+.s248 { position:absolute; background:white; left:calc(86.83 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:0 }
+.s249 { position:absolute; background:white; left:calc(115.77 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:0 }
+.s250 { position:absolute; background:white; left:calc(144.71 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:0 }
+.s251 { position:absolute; background:white; left:calc(173.65 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:0 }
+.s252 { position:absolute; background:white; left:calc(202.6 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:0 }
+.s253 { position:absolute; background:white; left:calc(231.54 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:0 }
+.s254 { position:absolute; background:white; left:calc(260.48 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:0 }
+.s255 { position:absolute; background:white; left:calc(289.42 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:0 }
+.s256 { position:absolute; background:white; left:calc(318.36 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:0 }
+.s257 { position:absolute; background:white; left:calc(347.31 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:0 }
+.s258 { position:absolute; background:white; left:calc(376.25 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:0 }
+.s259 { position:absolute; background:white; left:calc(405.19 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:0 }
+.s260 { position:absolute; background:white; left:calc(434.13 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:0 }
+.s261 { position:absolute; background:white; left:calc(463.07 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:0 }
+.s262 { position:absolute; background:white; left:calc(492.02 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:0 }
+.s263 { position:absolute; background:white; left:calc(520.96 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:0 }
+.s264 { position:absolute; background:white; left:calc(14.47 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(14.47 * var(--u)) }
+.s265 { position:absolute; background:white; left:calc(43.41 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(14.47 * var(--u)) }
+.s266 { position:absolute; background:white; left:calc(72.36 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(14.47 * var(--u)) }
+.s267 { position:absolute; background:white; left:calc(101.3 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(14.47 * var(--u)) }
+.s268 { position:absolute; background:white; left:calc(130.24 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(14.47 * var(--u)) }
+.s269 { position:absolute; background:white; left:calc(159.18 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(14.47 * var(--u)) }
+.s270 { position:absolute; background:white; left:calc(188.12 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(14.47 * var(--u)) }
+.s271 { position:absolute; background:white; left:calc(217.07 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(14.47 * var(--u)) }
+.s272 { position:absolute; background:white; left:calc(246.01 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(14.47 * var(--u)) }
+.s273 { position:absolute; background:white; left:calc(274.95 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(14.47 * var(--u)) }
+.s274 { position:absolute; background:white; left:calc(303.89 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(14.47 * var(--u)) }
+.s275 { position:absolute; background:white; left:calc(332.83 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(14.47 * var(--u)) }
+.s276 { position:absolute; background:white; left:calc(361.78 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(14.47 * var(--u)) }
+.s277 { position:absolute; background:white; left:calc(390.72 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(14.47 * var(--u)) }
+.s278 { position:absolute; background:white; left:calc(419.66 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(14.47 * var(--u)) }
+.s279 { position:absolute; background:white; left:calc(448.6 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(14.47 * var(--u)) }
+.s280 { position:absolute; background:white; left:calc(477.55 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(14.47 * var(--u)) }
+.s281 { position:absolute; background:white; left:calc(506.49 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(14.47 * var(--u)) }
+.s282 { position:absolute; background:white; left:0; width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(28.94 * var(--u)) }
+.s283 { position:absolute; background:white; left:calc(28.94 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(28.94 * var(--u)) }
+.s284 { position:absolute; background:white; left:calc(57.88 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(28.94 * var(--u)) }
+.s285 { position:absolute; background:white; left:calc(86.83 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(28.94 * var(--u)) }
+.s286 { position:absolute; background:white; left:calc(115.77 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(28.94 * var(--u)) }
+.s287 { position:absolute; background:white; left:calc(144.71 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(28.94 * var(--u)) }
+.s288 { position:absolute; background:white; left:calc(173.65 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(28.94 * var(--u)) }
+.s289 { position:absolute; background:white; left:calc(202.6 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(28.94 * var(--u)) }
+.s290 { position:absolute; background:white; left:calc(231.54 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(28.94 * var(--u)) }
+.s291 { position:absolute; background:white; left:calc(260.48 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(28.94 * var(--u)) }
+.s292 { position:absolute; background:white; left:calc(289.42 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(28.94 * var(--u)) }
+.s293 { position:absolute; background:white; left:calc(318.36 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(28.94 * var(--u)) }
+.s294 { position:absolute; background:white; left:calc(347.31 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(28.94 * var(--u)) }
+.s295 { position:absolute; background:white; left:calc(376.25 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(28.94 * var(--u)) }
+.s296 { position:absolute; background:white; left:calc(405.19 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(28.94 * var(--u)) }
+.s297 { position:absolute; background:white; left:calc(434.13 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(28.94 * var(--u)) }
+.s298 { position:absolute; background:white; left:calc(463.07 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(28.94 * var(--u)) }
+.s299 { position:absolute; background:white; left:calc(492.02 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(28.94 * var(--u)) }
+.s300 { position:absolute; background:white; left:calc(520.96 * var(--u)); width:calc(14.471 * var(--u)); height:calc(14.471 * var(--u)); top:calc(28.94 * var(--u)) }
+.s301 { position:absolute; display:flex; align-items:center; justify-content:center; left:calc(13.67 * var(--u)); width:calc(134.245 * var(--u)); height:calc(134.245 * var(--u)); top:calc(16.65 * var(--u)) }
+.s302 { rotate:-16deg; flex:none }
+.s303 { background-color:#ce1126; border-color:calc(3.618 * var(--u)); border-style:solid; border-color:white; overflow:clip; position:relative; border-radius:calc(54.267 * var(--u)); box-shadow:calc(0.603 * var(--u)) calc(4.824 * var(--u)) calc(7.236 * var(--u)) calc(0 * var(--u)) #0000008c; width:calc(108.533 * var(--u)); height:calc(108.533 * var(--u)) }
+.s304 { position:absolute; height:calc(52.267 * var(--u)); left:calc(15.19 * var(--u)); top:calc(28.13 * var(--u)); width:calc(78.144 * var(--u)) }
+.s305 { position:absolute; display:flex; height:calc(100.878 * var(--u)); align-items:center; justify-content:center; left:calc(136.46 * var(--u)); top:calc(26.7 * var(--u)); width:calc(193.763 * var(--u)) }
+.s306 { rotate:-12deg; flex:none }
+.s307 { border-color:calc(3.618 * var(--u)); border-style:solid; border-color:white; height:calc(63.914 * var(--u)); overflow:clip; position:relative; border-radius:calc(8.441 * var(--u)); box-shadow:calc(0.603 * var(--u)) calc(4.824 * var(--u)) calc(7.236 * var(--u)) calc(0 * var(--u)) #0000008c; width:calc(184.506 * var(--u)) }
+.s308 { position:absolute; inset:0; pointer-events:none; border-radius:calc(8.441 * var(--u)) }
+.s309 { position:absolute; object-fit:cover; border-radius:calc(8.441 * var(--u)); width:100%; height:100% }
+.s310 { position:absolute; background-color:#6ff7e8; inset:0; border-radius:calc(8.441 * var(--u)) }
+.s311 { position:absolute; height:calc(29.767 * var(--u)); left:calc(16.61 * var(--u)); top:calc(17.07 * var(--u)); width:calc(151.295 * var(--u)) }
+.s312 { position:absolute; display:contents; inset:0 }
+.s313 { position:absolute; inset:1.6% 77.95% 1.65% 0 }
+.s314 { position:absolute; inset:0 0 0 29.49% }
+.s315 { position:absolute; display:flex; align-items:center; justify-content:center; left:calc(233.03 * var(--u)); width:calc(134.489 * var(--u)); height:calc(134.489 * var(--u)); top:calc(182.35 * var(--u)) }
+.s316 { flex:none; rotate:14deg }
+.s317 { background-color:#371413; border-color:calc(3.618 * var(--u)); border-style:solid; border-color:white; overflow:clip; position:relative; border-radius:calc(55.472 * var(--u)); box-shadow:calc(0.603 * var(--u)) calc(4.824 * var(--u)) calc(7.236 * var(--u)) calc(0 * var(--u)) #0000008c; width:calc(110.945 * var(--u)); height:calc(110.945 * var(--u)) }
+.s318 { position:absolute; height:calc(71.054 * var(--u)); left:calc(19.97 * var(--u)); top:calc(19.95 * var(--u)); width:calc(71.005 * var(--u)) }
+.s319 { position:absolute; display:flex; height:calc(103.966 * var(--u)); align-items:center; justify-content:center; left:calc(34.16 * var(--u)); top:calc(210.87 * var(--u)); width:calc(198.194 * var(--u)) }
+.s320 { flex:none; rotate:9deg }
+.s321 { background-color:#253678; border-color:calc(3.618 * var(--u)); border-style:solid; border-color:white; height:calc(75.37 * var(--u)); overflow:clip; position:relative; border-radius:calc(36.178 * var(--u)); box-shadow:calc(0.603 * var(--u)) calc(4.824 * var(--u)) calc(7.236 * var(--u)) calc(0 * var(--u)) #0000008c; width:calc(188.727 * var(--u)) }
+.s322 { position:absolute; height:calc(46.378 * var(--u)); left:calc(20.76 * var(--u)); top:calc(14.5 * var(--u)); width:calc(147.207 * var(--u)) }
+.s323 { position:absolute; inset:84.33% 0.18% 0.97% 29.35% }
+.s324 { position:absolute; display:flex; height:calc(121.701 * var(--u)); align-items:center; justify-content:center; left:calc(64.18 * var(--u)); top:calc(106.74 * var(--u)); width:calc(251.515 * var(--u)) }
+.s325 { rotate:-9deg; flex:none }
+.s326 { background:black; border-color:calc(3.618 * var(--u)); border-style:solid; border-color:white; height:calc(85.018 * var(--u)); overflow:clip; position:relative; border-radius:calc(10.853 * var(--u)); box-shadow:calc(0.603 * var(--u)) calc(4.824 * var(--u)) calc(7.236 * var(--u)) calc(0 * var(--u)) #0000008c; width:calc(241.185 * var(--u)) }
+.s327 { position:absolute; height:calc(53.55 * var(--u)); left:calc(13.27 * var(--u)); top:calc(15.73 * var(--u)); width:calc(214.654 * var(--u)) }
+.s328 { position:absolute; left:calc(338.86 * var(--u)); overflow:clip; width:calc(18.089 * var(--u)); height:calc(18.089 * var(--u)); top:calc(32.52 * var(--u)) }
+.s329 { position:absolute; background-color:#feb838; height:calc(18.089 * var(--u)); left:calc(7.84 * var(--u)); top:0; width:calc(2.412 * var(--u)) }
+.s330 { position:absolute; background-color:#feb838; height:calc(2.412 * var(--u)); left:0; top:calc(7.84 * var(--u)); width:calc(18.089 * var(--u)) }
+.s331 { position:absolute; left:calc(23.52 * var(--u)); overflow:clip; width:calc(18.089 * var(--u)); height:calc(18.089 * var(--u)); top:calc(290.59 * var(--u)) }
+.s332 { position:absolute; background-color:#141417; height:calc(340 * var(--u)); left:calc(16 * var(--u)); opacity:0; overflow:clip; border-radius:calc(12 * var(--u)); top:calc(16 * var(--u)); width:calc(378.66 * var(--u)) }
+.s333 { position:absolute; inset:84.32% 0.18% 0.97% 29.35% }
+.s334 { background:white; display:flex; flex-direction:column; gap:calc(16 * var(--u)); align-items:flex-start; line-height:1.14; padding-inline:calc(80 * var(--u)); padding-block:calc(104 * var(--u)); position:relative; width:100%; height:100%; white-space:nowrap }
+.s335 { font-weight:700; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(34 * var(--u)); letter-spacing:-0.03em }
+.s336 { font-weight:500; position:relative; flex-shrink:0; color:#545454; font-size:calc(20 * var(--u)) }
+.s337 { background-color:#feb838; height:calc(24 * var(--u)); overflow:clip; position:relative; flex-shrink:0; width:100% }
+.s338 { background-color:#feb838; height:calc(798 * var(--u)); overflow:clip; position:relative; flex-shrink:0; width:100% }
+.s339 { position:absolute; display:flex; align-items:center; justify-content:space-between; left:calc(80 * var(--u)); overflow:clip; color:#0a0a0a; top:calc(72 * var(--u)); letter-spacing:-0.02em; width:calc(1280 * var(--u)); white-space:nowrap }
+.s340 { font-weight:700; line-height:1; position:relative; flex-shrink:0; font-size:calc(22 * var(--u)) }
+.s341 { display:flex; font-weight:600; gap:calc(40 * var(--u)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; font-size:calc(19 * var(--u)) }
+.s342 { line-height:1; position:relative; flex-shrink:0 }
+.s343 { display:block; line-height:0; position:relative; flex-shrink:0 }
+.s344 { position:absolute; background-color:#0a0a0a; height:calc(3 * var(--u)); left:calc(80 * var(--u)); top:calc(134 * var(--u)); width:calc(1280 * var(--u)) }
+.s345 { position:absolute; display:flex; gap:calc(48 * var(--u)); align-items:center; left:calc(80 * var(--u)); top:calc(177 * var(--u)) }
+.s346 { display:flex; flex-direction:column; gap:calc(30 * var(--u)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; width:calc(604 * var(--u)) }
+.s347 { font-weight:700; line-height:1; min-width:100%; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(30 * var(--u)); letter-spacing:-0.02em; width:100% }
+.s348 { background-color:#0a0a0a; display:flex; gap:calc(24 * var(--u)); align-items:center; overflow:clip; padding-left:calc(20 * var(--u)); padding-right:calc(36 * var(--u)); padding-block:calc(18 * var(--u)); position:relative; border-radius:calc(12 * var(--u)); flex-shrink:0 }
+.s349 { display:flex; align-items:center; align-self:stretch }
+.s350 { background-color:#d75220; height:100%; position:relative; border-radius:calc(2 * var(--u)); flex-shrink:0; width:calc(16 * var(--u)) }
+.s351 { font-weight:800; line-height:1; position:relative; flex-shrink:0; font-size:calc(60 * var(--u)); color:white; letter-spacing:-0.05em; white-space:nowrap }
+.s352 { background-color:#0a0a0a; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(18 * var(--u)); padding-block:calc(9 * var(--u)); position:relative; border-radius:calc(12 * var(--u)); flex-shrink:0 }
+.s353 { font-weight:600; line-height:1; position:relative; flex-shrink:0; color:#feb838; font-size:calc(17 * var(--u)); letter-spacing:-0.02em; white-space:nowrap }
+.s354 { font-weight:500; line-height:1.4; min-width:100%; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(19 * var(--u)); letter-spacing:-0.01em; width:100% }
+.s355 { border-width:2px; border-color:#0a0a0a; border-style:solid; display:flex; align-items:center; overflow:clip; padding-inline:calc(20 * var(--u)); padding-block:calc(10 * var(--u)); position:relative; border-radius:calc(100 * var(--u)); flex-shrink:0 }
+.s356 { font-weight:600; line-height:1; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(15 * var(--u)); text-align:left; white-space:nowrap }
+.s357 { height:calc(549 * var(--u)); position:relative; border-radius:calc(24 * var(--u)); flex-shrink:0; width:calc(628 * var(--u)) }
+.s358 { position:absolute; inset:0; object-fit:cover; pointer-events:none; border-radius:calc(24 * var(--u)); width:100%; height:100% }
+.s359 { background:white; display:flex; flex-direction:column; gap:calc(41 * var(--u)); align-items:flex-start; overflow:clip; padding-inline:calc(80 * var(--u)); padding-block:calc(120 * var(--u)); position:relative; flex-shrink:0; width:100% }
+.s360 { display:flex; align-items:flex-end; overflow:clip; position:relative; flex-shrink:0; width:100% }
+.s361 { display:flex; flex:1 0 0; flex-direction:column; gap:calc(20 * var(--u)); align-items:flex-start; min-width:1px; overflow:clip; position:relative }
+.s362 { background-color:#0a0a0a; display:flex; align-items:center; overflow:clip; padding-inline:calc(14 * var(--u)); padding-block:calc(8 * var(--u)); position:relative; border-radius:calc(8 * var(--u)); flex-shrink:0 }
+.s363 { font-weight:800; font-style:italic; line-height:normal; position:relative; flex-shrink:0; color:#feb838; font-size:calc(14 * var(--u)); letter-spacing:0.02em; white-space:nowrap }
+.s364 { display:flex; gap:calc(48 * var(--u)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; width:100% }
+.s365 { position:relative; border-radius:calc(24 * var(--u)); align-self:stretch; flex-shrink:0; width:calc(628 * var(--u)) }
+.s366 { position:absolute; inset:0; overflow:hidden; pointer-events:none; border-radius:calc(24 * var(--u)) }
+.s367 { position:absolute; height:100%; left:-76.02%; top:-0.01%; width:267.63% }
+.s368 { display:flex; flex:1 0 0; flex-direction:column; gap:calc(40 * var(--u)); align-items:flex-start; min-width:1px; overflow:clip; position:relative }
+.s369 { font-weight:800; line-height:1.03; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(56 * var(--u)); letter-spacing:-0.02em; width:100% }
+.s370 { font-weight:400; line-height:1.45; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(20 * var(--u)); letter-spacing:-0.02em; width:100% }
+.s371 { background-color:#0a0a0a; display:flex; flex-direction:column; gap:calc(16 * var(--u)); align-items:flex-start; overflow:clip; padding-top:calc(22 * var(--u)); padding-inline:calc(24 * var(--u)); position:relative; border-radius:calc(16 * var(--u)); flex-shrink:0; width:100% }
+.s372 { display:flex; gap:calc(12 * var(--u)); align-items:center; overflow:clip; position:relative; flex-shrink:0; width:100% }
+.s373 { font-weight:800; font-style:italic; line-height:normal; position:relative; flex-shrink:0; font-size:calc(14 * var(--u)); color:white; letter-spacing:0.04em; white-space:nowrap }
+.s374 { flex:1 0 0; font-weight:700; line-height:normal; min-width:1px; position:relative; color:#d75220; font-size:calc(13 * var(--u)); letter-spacing:0.04em }
+.s375 { background-color:#d75220; height:calc(6 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s376 { background-color:#d75220; height:calc(12 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s377 { background-color:#d75220; height:calc(18 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s378 { background-color:#d75220; height:calc(9 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s379 { background-color:#d75220; height:calc(22 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s380 { background-color:#d75220; height:calc(14 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s381 { background-color:#d75220; height:calc(8 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s382 { background-color:#d75220; height:calc(16 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s383 { background-color:#d75220; height:calc(20 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s384 { background-color:#d75220; height:calc(10 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s385 { background-color:#d75220; height:calc(13 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s386 { background-color:#d75220; height:calc(5 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s387 { font-weight:800; line-height:normal; position:relative; flex-shrink:0; font-size:calc(28 * var(--u)); color:white; letter-spacing:-0.02em; white-space:nowrap }
+.s388 { font-weight:500; line-height:1.45; min-width:100%; position:relative; flex-shrink:0; font-size:calc(20 * var(--u)); color:white; letter-spacing:-0.02em; width:100% }
+.s389 { background-color:#d75220; height:calc(6 * var(--u)); position:relative; flex-shrink:0; width:100% }
+.s390 { display:flex; flex-direction:column; align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; width:100% }
+.s391 { font-weight:800; font-style:italic; line-height:normal; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(14 * var(--u)); letter-spacing:0.04em; white-space:nowrap }
+.s392 { display:flex; gap:calc(16 * var(--u)); align-items:center; overflow:clip; padding-block:calc(14 * var(--u)); position:relative; flex-shrink:0; width:100% }
+.s393 { background-color:#0a0a0a; display:flex; align-items:center; justify-content:center; overflow:clip; position:relative; border-radius:calc(6 * var(--u)); flex-shrink:0; width:calc(36 * var(--u)); height:calc(36 * var(--u)) }
+.s394 { font-weight:800; line-height:normal; position:relative; flex-shrink:0; color:#feb838; font-size:calc(14 * var(--u)); letter-spacing:-0.02em; white-space:nowrap }
+.s395 { font-weight:600; line-height:normal; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(20 * var(--u)); letter-spacing:-0.02em; white-space:nowrap }
+.s396 { background-color:#0a0a0a; display:flex; flex-direction:column; gap:calc(56 * var(--u)); align-items:flex-start; overflow:clip; padding-inline:calc(80 * var(--u)); padding-block:calc(120 * var(--u)); position:relative; flex-shrink:0; width:100% }
+.s397 { background-color:#feb838; display:flex; align-items:center; overflow:clip; padding-inline:calc(14 * var(--u)); padding-block:calc(8 * var(--u)); position:relative; border-radius:calc(8 * var(--u)); flex-shrink:0 }
+.s398 { font-weight:800; font-style:italic; line-height:normal; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(14 * var(--u)); letter-spacing:0.02em; white-space:nowrap }
+.s399 { font-weight:800; line-height:0.95; position:relative; flex-shrink:0; font-size:calc(72 * var(--u)); color:white; letter-spacing:-0.02em; white-space:nowrap }
+.s400 { background:white; height:calc(3 * var(--u)); position:relative; flex-shrink:0; width:100% }
+.s401 { display:flex; flex:1 0 0; flex-direction:column; gap:calc(32 * var(--u)); align-items:flex-start; min-width:1px; overflow:clip; position:relative; letter-spacing:-0.02em }
+.s402 { font-weight:800; line-height:1.03; position:relative; flex-shrink:0; font-size:calc(56 * var(--u)); color:white; width:100% }
+.s403 { font-weight:400; line-height:1.45; position:relative; flex-shrink:0; font-size:calc(20 * var(--u)); color:white; width:100% }
+.s404 { font-weight:400; line-height:0; position:relative; flex-shrink:0; color:#a8a8a8; font-size:calc(20 * var(--u)); width:100%; white-space:pre-wrap }
+.s405 { line-height:1.45 }
+.s406 { height:calc(760 * var(--u)); position:relative; border-radius:calc(24 * var(--u)); flex-shrink:0; width:calc(628 * var(--u)) }
+.s407 { display:flex; flex-direction:column; gap:calc(32 * var(--u)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; width:100% }
+.s408 { display:flex; gap:calc(24 * var(--u)); align-items:center; overflow:clip; position:relative; flex-shrink:0; width:100% }
+.s409 { font-weight:800; font-style:italic; line-height:normal; position:relative; flex-shrink:0; color:#feb838; font-size:calc(14 * var(--u)); letter-spacing:0.04em; white-space:nowrap }
+.s410 { background-color:#ffffff33; flex:1 0 0; height:calc(2 * var(--u)); min-width:1px; position:relative }
+.s411 { display:flex; align-items:flex-start; justify-content:space-between; overflow:clip; position:relative; flex-shrink:0; width:100% }
+.s412 { display:flex; flex-direction:column; gap:calc(20 * var(--u)); align-items:center; overflow:clip; position:relative; flex-shrink:0 }
+.s413 { position:relative; flex-shrink:0; width:calc(232 * var(--u)); height:calc(232 * var(--u)) }
+.s414 { background:white; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(8 * var(--u)); padding-block:calc(3 * var(--u)); position:relative; border-radius:calc(5 * var(--u)); flex-shrink:0 }
+.s415 { font-weight:800; line-height:normal; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(13 * var(--u)); letter-spacing:-0.02em; white-space:nowrap }
+.s416 { font-weight:700; line-height:normal; position:relative; flex-shrink:0; font-size:calc(18 * var(--u)); color:white; letter-spacing:-0.02em; white-space:nowrap }
+.s417 { font-weight:400; line-height:normal; position:relative; flex-shrink:0; color:#a8a8a8; font-size:calc(14 * var(--u)); letter-spacing:0.04em; white-space:nowrap }
+.s418 { background-color:#ffffff40; height:calc(2 * var(--u)); position:relative; flex-shrink:0; width:100% }
+.s419 { display:flex; align-items:center; overflow:clip; position:relative; flex-shrink:0; width:100% }
+.s420 { flex:1 0 0; font-weight:700; line-height:normal; min-width:1px; position:relative; font-size:calc(32 * var(--u)); color:white; letter-spacing:-0.02em }
+.s421 { background-color:#171717; display:flex; flex:1 0 0; flex-direction:column; gap:calc(20 * var(--u)); align-items:flex-start; min-width:1px; overflow:clip; padding:calc(32 * var(--u)); position:relative; border-radius:calc(24 * var(--u)); align-self:stretch }
+.s422 { background-color:#feb838; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(12 * var(--u)); padding-block:calc(6 * var(--u)); position:relative; border-radius:calc(6 * var(--u)); flex-shrink:0 }
+.s423 { font-weight:800; line-height:normal; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(16 * var(--u)); letter-spacing:-0.02em; white-space:nowrap }
+.s424 { font-weight:700; line-height:1.1; position:relative; flex-shrink:0; font-size:calc(28 * var(--u)); color:white; letter-spacing:-0.02em; width:100% }
+.s425 { font-weight:400; line-height:1.45; position:relative; flex-shrink:0; color:#a8a8a8; font-size:calc(18 * var(--u)); letter-spacing:-0.02em; width:100% }
+.s426 { background:white; display:flex; flex-direction:column; gap:calc(56 * var(--u)); align-items:flex-start; overflow:clip; padding-inline:calc(80 * var(--u)); padding-block:calc(120 * var(--u)); position:relative; flex-shrink:0; width:100% }
+.s427 { font-weight:500; line-height:1.35; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(24 * var(--u)); letter-spacing:-0.02em; width:calc(845 * var(--u)) }
+.s428 { display:flex; flex-direction:column; gap:calc(104 * var(--u)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; width:100% }
+.s429 { display:flex; align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; width:100% }
+.s430 { display:flex; flex-direction:column; gap:calc(20 * var(--u)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; width:calc(1280 * var(--u)) }
+.s431 { border-width:1px; border-color:#0a0a0a14; border-style:solid; height:calc(620 * var(--u)); position:relative; border-radius:calc(24 * var(--u)); flex-shrink:0; width:calc(1280 * var(--u)) }
+.s432 { display:flex; gap:calc(16 * var(--u)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; width:100% }
+.s433 { background-color:#0a0a0a; display:flex; align-items:center; justify-content:center; overflow:clip; position:relative; border-radius:calc(8 * var(--u)); flex-shrink:0; width:calc(40 * var(--u)); height:calc(40 * var(--u)) }
+.s434 { font-weight:800; line-height:normal; position:relative; flex-shrink:0; color:#feb838; font-size:calc(15 * var(--u)); letter-spacing:-0.02em; white-space:nowrap }
+.s435 { display:flex; flex:1 0 0; flex-direction:column; gap:calc(6 * var(--u)); align-items:flex-start; min-width:1px; overflow:clip; position:relative; letter-spacing:-0.02em }
+.s436 { font-weight:700; line-height:normal; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(22 * var(--u)); width:100% }
+.s437 { font-weight:400; line-height:0; position:relative; flex-shrink:0; color:#5c5c5c; font-size:calc(17 * var(--u)); width:100% }
+.s438 { line-height:1.4 }
+.s439 { font-style:italic; line-height:1.4 }
+.s440 { display:flex; gap:calc(40 * var(--u)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; width:100% }
+.s441 { display:flex; flex-direction:column; gap:calc(20 * var(--u)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; width:calc(834.24 * var(--u)) }
+.s442 { height:calc(660 * var(--u)); position:relative; border-radius:calc(24 * var(--u)); flex-shrink:0; width:calc(834.24 * var(--u)) }
+.s443 { font-weight:400; line-height:1.4; position:relative; flex-shrink:0; color:#5c5c5c; font-size:calc(17 * var(--u)); width:100% }
+.s444 { background-color:#feb838; display:flex; flex-direction:column; height:calc(660 * var(--u)); align-items:flex-start; justify-content:space-between; overflow:clip; padding:calc(36 * var(--u)); position:relative; border-radius:calc(24 * var(--u)); flex-shrink:0; width:calc(405.76 * var(--u)) }
+.s445 { display:flex; font-weight:800; gap:calc(12 * var(--u)); align-items:center; line-height:normal; overflow:clip; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(14 * var(--u)); width:100% }
+.s446 { flex:1 0 0; font-style:italic; min-width:1px; position:relative; letter-spacing:0.04em }
+.s447 { position:relative; flex-shrink:0; letter-spacing:-0.02em; white-space:nowrap }
+.s448 { font-weight:700; line-height:1.15; min-width:100%; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(32 * var(--u)); letter-spacing:-0.02em; width:100% }
+.s449 { height:calc(24 * var(--u)); overflow:clip; position:relative; flex-shrink:0; width:calc(333.76 * var(--u)) }
+.s450 { position:absolute; inset:0 0.88% 0 0 }
+.s451 { display:flex; flex-direction:column; gap:calc(20 * var(--u)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; width:calc(405.76 * var(--u)) }
+.s452 { height:calc(600 * var(--u)); position:relative; border-radius:calc(24 * var(--u)); flex-shrink:0; width:calc(405.76 * var(--u)) }
+.s453 { height:calc(600 * var(--u)); position:relative; border-radius:calc(24 * var(--u)); flex-shrink:0; width:calc(834.24 * var(--u)) }
+.s454 { display:flex; flex-direction:column; gap:calc(20 * var(--u)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; width:calc(620 * var(--u)) }
+.s455 { height:calc(560 * var(--u)); position:relative; border-radius:calc(24 * var(--u)); flex-shrink:0; width:calc(620 * var(--u)) }
+.s456 { height:calc(352 * var(--u)); position:relative; border-radius:calc(24 * var(--u)); flex-shrink:0; width:calc(620 * var(--u)) }
+.s457 { height:calc(520 * var(--u)); position:relative; border-radius:calc(24 * var(--u)); flex-shrink:0; width:calc(405.76 * var(--u)) }
+.s458 { height:calc(520 * var(--u)); position:relative; border-radius:calc(24 * var(--u)); flex-shrink:0; width:calc(834.24 * var(--u)) }
+.s459 { display:flex; flex-direction:column; gap:calc(32 * var(--u)); height:calc(860 * var(--u)); align-items:flex-start; justify-content:flex-end; overflow:clip; padding-bottom:calc(120 * var(--u)); padding-top:calc(200 * var(--u)); padding-inline:calc(80 * var(--u)); position:relative; flex-shrink:0; width:100% }
+.s460 { position:absolute; inset:0; pointer-events:none }
+.s461 { position:absolute; object-fit:cover; width:100%; height:100% }
+.s462 { position:absolute; inset:0; background-image:linear-gradient(180deg, rgba(10, 10, 10, 0.92) 0%, rgba(10, 10, 10, 0) 75%), linear-gradient(90deg, rgba(10, 10, 10, 0.45) 0%, rgba(10, 10, 10, 0.45) 100%) }
+.s463 { background-color:#feb838; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(14 * var(--u)); padding-block:calc(8 * var(--u)); position:relative; border-radius:calc(8 * var(--u)); flex-shrink:0 }
+.s464 { font-weight:800; line-height:0; position:relative; flex-shrink:0; font-size:calc(80 * var(--u)); color:white; letter-spacing:-0.02em; width:calc(1180 * var(--u)) }
+.s465 { line-height:1.02 }
+.s466 { font-weight:400; line-height:1.5; position:relative; flex-shrink:0; font-size:calc(20 * var(--u)); color:white; letter-spacing:-0.02em; width:calc(736 * var(--u)) }
+.s467 { background-color:#0a0a0a; display:flex; flex-direction:column; align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; width:calc(1440 * var(--u)) }
+.s468 { background-color:#feb838; display:flex; flex-direction:column; gap:calc(28 * var(--u)); align-items:flex-start; overflow:clip; padding-bottom:calc(44 * var(--u)); padding-top:calc(32 * var(--u)); padding-inline:calc(80 * var(--u)); position:relative; flex-shrink:0; width:calc(1440 * var(--u)) }
+.s469 { display:flex; align-items:center; justify-content:space-between; overflow:clip; position:relative; flex-shrink:0; width:calc(1280 * var(--u)) }
+.s470 { background-color:#0a0a0a; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(12 * var(--u)); padding-block:calc(7 * var(--u)); position:relative; border-radius:calc(5 * var(--u)); flex-shrink:0 }
+.s471 { font-weight:700; font-style:italic; line-height:1.18; position:relative; flex-shrink:0; color:#feb838; font-size:calc(15 * var(--u)); white-space:nowrap }
+.s472 { background-color:#feb838; border-width:2px; border-color:#0a0a0a; border-style:solid; display:flex; height:calc(48 * var(--u)); align-items:center; overflow:clip; padding-inline:calc(24 * var(--u)); position:relative; border-radius:calc(100 * var(--u)); flex-shrink:0 }
+.s473 { font-weight:700; line-height:1.18; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(16 * var(--u)); text-align:left; white-space:pre }
+.s474 { display:flex; flex-direction:column; gap:calc(18 * var(--u)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; color:#0a0a0a; white-space:nowrap }
+.s475 { font-weight:800; line-height:0; position:relative; flex-shrink:0; font-size:calc(88 * var(--u)); letter-spacing:-0.04em }
+.s476 { line-height:0.97 }
+.s477 { font-weight:500; line-height:1.18; position:relative; flex-shrink:0; font-size:calc(22 * var(--u)) }
+.s478 { background-color:#0a0a0a; display:flex; flex-direction:column; gap:calc(20 * var(--u)); align-items:flex-start; overflow:clip; padding-inline:calc(32 * var(--u)); padding-block:calc(28 * var(--u)); position:relative; border-radius:calc(20 * var(--u)); flex-shrink:0; width:calc(448 * var(--u)) }
+.s479 { display:flex; align-items:center; justify-content:space-between; overflow:clip; position:relative; flex-shrink:0; width:calc(384 * var(--u)) }
+.s480 { display:flex; gap:calc(3 * var(--u)); height:calc(18 * var(--u)); align-items:center; overflow:clip; position:relative; flex-shrink:0; width:calc(116 * var(--u)) }
+.s481 { background-color:#484846; height:1px; position:relative; flex-shrink:0; width:calc(384 * var(--u)) }
+.s482 { background-color:#feb838; border-width:2px; border-color:#feb838; border-style:solid; display:flex; height:calc(48 * var(--u)); align-items:center; overflow:clip; padding-inline:calc(24 * var(--u)); position:relative; border-radius:calc(100 * var(--u)); flex-shrink:0 }
+.s483 { background-color:#0a0a0a; border-width:2px; border-color:#feb838; border-style:solid; display:flex; height:calc(48 * var(--u)); align-items:center; justify-content:center; overflow:clip; position:relative; border-radius:calc(100 * var(--u)); flex-shrink:0; width:calc(274 * var(--u)) }
+.s484 { font-weight:500; line-height:normal; position:relative; flex-shrink:0; color:#feb838; font-size:calc(16 * var(--u)); text-align:left; white-space:nowrap }
+.s485 { background-color:#0a0a0a; display:flex; align-items:center; justify-content:space-between; overflow:clip; padding-inline:calc(80 * var(--u)); padding-block:calc(26 * var(--u)); position:relative; flex-shrink:0; font-size:calc(16 * var(--u)); width:calc(1440 * var(--u)); white-space:nowrap }
+.s486 { font-weight:600; line-height:1.18; position:relative; flex-shrink:0; color:white }
+.s487 { font-weight:500; line-height:1.18; position:relative; flex-shrink:0; color:#b2b2ad }
+.s488 { display:flex; font-weight:700; gap:calc(28 * var(--u)); align-items:center; line-height:0; overflow:clip; position:relative; flex-shrink:0; color:white }
+.s489 { display:block; position:relative; flex-shrink:0 }
+.s490 { line-height:1.18; white-space:pre }
+.s491 { background-color:#bc3029; height:100%; position:relative; border-radius:calc(2 * var(--u)); flex-shrink:0; width:calc(16 * var(--u)) }
+.s492 { font-weight:800; line-height:0; position:relative; flex-shrink:0; font-size:calc(60 * var(--u)); color:white; letter-spacing:-0.05em; white-space:nowrap }
+.s493 { font-weight:500; line-height:1.4; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(19 * var(--u)); letter-spacing:-0.01em; width:calc(496 * var(--u)) }
+.s494 { position:absolute; height:100%; left:-116.96%; top:0.03%; width:250.51% }
+.s495 { flex:1 0 0; font-weight:700; line-height:normal; min-width:1px; position:relative; color:#bc3029; font-size:calc(13 * var(--u)); letter-spacing:0.04em }
+.s496 { background-color:#bc3029; height:calc(6 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s497 { background-color:#bc3029; height:calc(12 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s498 { background-color:#bc3029; height:calc(18 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s499 { background-color:#bc3029; height:calc(9 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s500 { background-color:#bc3029; height:calc(22 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s501 { background-color:#bc3029; height:calc(14 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s502 { background-color:#bc3029; height:calc(8 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s503 { background-color:#bc3029; height:calc(16 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s504 { background-color:#bc3029; height:calc(20 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s505 { background-color:#bc3029; height:calc(10 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s506 { background-color:#bc3029; height:calc(13 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s507 { background-color:#bc3029; height:calc(5 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s508 { background-color:#bc3029; height:calc(6 * var(--u)); position:relative; flex-shrink:0; width:100% }
+.s509 { display:flex; gap:calc(120 * var(--u)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; width:100% }
+.s510 { position:absolute; inset:0; pointer-events:none; border-radius:calc(24 * var(--u)) }
+.s511 { position:absolute; object-fit:cover; border-radius:calc(24 * var(--u)); width:100%; height:100% }
+.s512 { position:absolute; object-fit:contain; border-radius:calc(24 * var(--u)); width:100%; height:100% }
+.s513 { font-weight:700; line-height:1.15; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(32 * var(--u)); letter-spacing:-0.02em; width:calc(289 * var(--u)) }
+.s514 { font-weight:800; line-height:1.02; position:relative; flex-shrink:0; font-size:calc(80 * var(--u)); color:white; letter-spacing:-0.02em; width:calc(1180 * var(--u)) }
+.s515 { background-color:#3877f2; height:100%; position:relative; border-radius:calc(2 * var(--u)); flex-shrink:0; width:calc(16 * var(--u)) }
+.s516 { flex:1 0 0; font-weight:700; line-height:normal; min-width:1px; position:relative; color:#3877f2; font-size:calc(13 * var(--u)); letter-spacing:0.04em }
+.s517 { background-color:#3877f2; height:calc(6 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s518 { background-color:#3877f2; height:calc(12 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s519 { background-color:#3877f2; height:calc(18 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s520 { background-color:#3877f2; height:calc(9 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s521 { background-color:#3877f2; height:calc(22 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s522 { background-color:#3877f2; height:calc(14 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s523 { background-color:#3877f2; height:calc(8 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s524 { background-color:#3877f2; height:calc(16 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s525 { background-color:#3877f2; height:calc(20 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s526 { background-color:#3877f2; height:calc(10 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s527 { background-color:#3877f2; height:calc(13 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s528 { background-color:#3877f2; height:calc(5 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s529 { background-color:#3877f2; height:calc(6 * var(--u)); position:relative; flex-shrink:0; width:100% }
+.s530 { font-weight:600; line-height:normal; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(20 * var(--u)); letter-spacing:-0.02em; width:calc(432 * var(--u)) }
+.s531 { position:absolute; height:115.61%; left:0.01%; top:-1.06%; width:100% }
+.s532 { position:absolute; background-color:#f1f2f5; inset:0; border-radius:calc(24 * var(--u)) }
+.s533 { position:absolute; inset:0; overflow:hidden }
+.s534 { position:absolute; height:187.53%; left:0; top:-9.45%; width:100% }
+.s535 { background-color:#6ff7e8; height:100%; position:relative; border-radius:calc(2 * var(--u)); flex-shrink:0; width:calc(16 * var(--u)) }
+.s536 { position:absolute; height:100%; left:-71.05%; top:0.01%; width:242.27% }
+.s537 { flex:1 0 0; font-weight:700; line-height:normal; min-width:1px; position:relative; color:#6ff7e8; font-size:calc(13 * var(--u)); letter-spacing:0.04em }
+.s538 { background-color:#6ff7e8; height:calc(6 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s539 { background-color:#6ff7e8; height:calc(12 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s540 { background-color:#6ff7e8; height:calc(18 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s541 { background-color:#6ff7e8; height:calc(9 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s542 { background-color:#6ff7e8; height:calc(22 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s543 { background-color:#6ff7e8; height:calc(14 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s544 { background-color:#6ff7e8; height:calc(8 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s545 { background-color:#6ff7e8; height:calc(16 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s546 { background-color:#6ff7e8; height:calc(20 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s547 { background-color:#6ff7e8; height:calc(10 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s548 { background-color:#6ff7e8; height:calc(13 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s549 { background-color:#6ff7e8; height:calc(5 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s550 { background-color:#6ff7e8; height:calc(6 * var(--u)); position:relative; flex-shrink:0; width:100% }
+.s551 { font-weight:400; line-height:1.45; position:relative; flex-shrink:0; color:#a8a8a8; font-size:calc(20 * var(--u)); width:100% }
+.s552 { position:absolute; background:white; inset:0; border-radius:calc(24 * var(--u)) }
+.s553 { position:absolute; inset:0; overflow:hidden; border-radius:calc(24 * var(--u)) }
+.s554 { position:absolute; height:59.23%; left:-14%; top:20.38%; width:128% }
+.s555 { position:absolute; background:black; inset:0; border-radius:calc(24 * var(--u)) }
+.s556 { position:absolute; height:82.46%; left:-16.46%; top:8.8%; width:133% }
+.s557 { position:absolute; background-color:#ececec; inset:0; border-radius:calc(24 * var(--u)) }
+.s558 { height:calc(600 * var(--u)); position:relative; border-radius:calc(24 * var(--u)); flex-shrink:0; width:100% }
+.s559 { position:absolute; height:119.47%; left:0; top:-12.83%; width:100% }
+.s560 { height:calc(520 * var(--u)); position:relative; border-radius:calc(24 * var(--u)); flex-shrink:0; width:100% }
+.s561 { position:absolute; height:113.68%; left:-30.01%; top:0; width:160% }
+.s562 { background-color:#904521; height:100%; position:relative; border-radius:calc(2 * var(--u)); flex-shrink:0; width:calc(16 * var(--u)) }
+.s563 { position:absolute; background-color:#f1ede1; inset:0; border-radius:calc(24 * var(--u)) }
+.s564 { flex:1 0 0; font-weight:700; line-height:normal; min-width:1px; position:relative; color:#f1ede1; font-size:calc(13 * var(--u)); letter-spacing:0.04em }
+.s565 { background-color:#f1ede1; height:calc(6 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s566 { background-color:#f1ede1; height:calc(12 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s567 { background-color:#f1ede1; height:calc(18 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s568 { background-color:#f1ede1; height:calc(9 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s569 { background-color:#f1ede1; height:calc(22 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s570 { background-color:#f1ede1; height:calc(14 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s571 { background-color:#f1ede1; height:calc(8 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s572 { background-color:#f1ede1; height:calc(16 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s573 { background-color:#f1ede1; height:calc(20 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s574 { background-color:#f1ede1; height:calc(10 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s575 { background-color:#f1ede1; height:calc(13 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s576 { background-color:#f1ede1; height:calc(5 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s577 { background-color:#f1ede1; height:calc(6 * var(--u)); position:relative; flex-shrink:0; width:100% }
+.s578 { position:absolute; height:117.54%; left:-74.74%; top:-8.8%; width:254% }
+.s579 { font-weight:500; line-height:1.35; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(24 * var(--u)); letter-spacing:-0.02em; width:calc(732 * var(--u)) }
+.s580 { height:calc(695 * var(--u)); position:relative; border-radius:calc(24 * var(--u)); flex-shrink:0; width:100% }
+.s581 { position:absolute; height:104.76%; left:-24%; top:-2.38%; width:148% }
+.s582 { position:absolute; height:100%; left:-35.63%; top:0; width:264.05% }
+.s583 { position:absolute; background-color:#f2ebe7; inset:0; border-radius:calc(24 * var(--u)) }
+.s584 { background-color:#253678; height:100%; position:relative; border-radius:calc(2 * var(--u)); flex-shrink:0; width:calc(16 * var(--u)) }
+.s585 { position:absolute; height:113.54%; left:-17%; top:-6.77%; width:134% }
+.s586 { font-weight:400; line-height:1.45; position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(20 * var(--u)); letter-spacing:-0.02em; width:100%; white-space:pre-wrap }
+.s587 { flex:1 0 0; font-weight:700; line-height:normal; min-width:1px; position:relative; color:#5887ff; font-size:calc(13 * var(--u)); letter-spacing:0.04em }
+.s588 { background-color:#5887ff; height:calc(6 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s589 { background-color:#5887ff; height:calc(12 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s590 { background-color:#5887ff; height:calc(18 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s591 { background-color:#5887ff; height:calc(9 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s592 { background-color:#5887ff; height:calc(22 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s593 { background-color:#5887ff; height:calc(14 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s594 { background-color:#5887ff; height:calc(8 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s595 { background-color:#5887ff; height:calc(16 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s596 { background-color:#5887ff; height:calc(20 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s597 { background-color:#5887ff; height:calc(10 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s598 { background-color:#5887ff; height:calc(13 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s599 { background-color:#5887ff; height:calc(5 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s600 { background-color:#5887ff; height:calc(6 * var(--u)); position:relative; flex-shrink:0; width:100% }
+.s601 { position:absolute; height:100%; left:-79.5%; top:0.03%; width:216.11% }
+.s602 { position:absolute; background-color:#f5f5f7; inset:0; border-radius:calc(24 * var(--u)) }
+.s603 { background-color:#f0222d; height:100%; position:relative; border-radius:calc(2 * var(--u)); flex-shrink:0; width:calc(16 * var(--u)) }
+.s604 { flex:1 0 0; font-weight:700; line-height:normal; min-width:1px; position:relative; color:#ed1c24; font-size:calc(13 * var(--u)); letter-spacing:0.04em }
+.s605 { background-color:#ed1c24; height:calc(6 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s606 { background-color:#ed1c24; height:calc(12 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s607 { background-color:#ed1c24; height:calc(18 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s608 { background-color:#ed1c24; height:calc(9 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s609 { background-color:#ed1c24; height:calc(22 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s610 { background-color:#ed1c24; height:calc(14 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s611 { background-color:#ed1c24; height:calc(8 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s612 { background-color:#ed1c24; height:calc(16 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s613 { background-color:#ed1c24; height:calc(20 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s614 { background-color:#ed1c24; height:calc(10 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s615 { background-color:#ed1c24; height:calc(13 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s616 { background-color:#ed1c24; height:calc(5 * var(--u)); position:relative; border-radius:calc(1.5 * var(--u)); flex-shrink:0; width:calc(3 * var(--u)) }
+.s617 { background-color:#ed1c24; height:calc(6 * var(--u)); position:relative; flex-shrink:0; width:100% }
+.s618 { position:absolute; background-color:#ed1c24; inset:0; border-radius:calc(24 * var(--u)) }
+.s619 { position:absolute; background-color:#171717; inset:0; border-radius:calc(24 * var(--u)) }
+.s620 { position:absolute; background-color:#0a0a0a; inset:0; border-radius:calc(24 * var(--u)) }
+.s621 { position:absolute; height:62.11%; left:-32%; top:18.95%; width:164% }
+.s622 { font-weight:800; line-height:1; position:relative; flex-shrink:0; font-size:calc(49 * var(--u)); color:white; letter-spacing:-0.05em; white-space:nowrap }
+.s623 { background-color:#0a0a0a; height:calc(549 * var(--u)); overflow:clip; position:relative; border-radius:calc(24 * var(--u)); flex-shrink:0; width:calc(628 * var(--u)) }
+.s624 { position:absolute; display:flex; height:calc(355.188 * var(--u)); align-items:center; justify-content:center; left:calc(-108.16 * var(--u)); top:calc(-91.09 * var(--u)); width:calc(844.329 * var(--u)) }
+.s625 { background-color:#feb838; height:calc(23 * var(--u)); position:relative; width:calc(900 * var(--u)) }
+.s626 { position:absolute; display:flex; height:calc(343.115 * var(--u)); align-items:center; justify-content:center; left:calc(-105.75 * var(--u)); top:calc(-107.06 * var(--u)); width:calc(839.507 * var(--u)) }
+.s627 { background:white; height:calc(10 * var(--u)); position:relative; width:calc(900 * var(--u)) }
+.s628 { position:absolute; display:flex; height:calc(338.472 * var(--u)); align-items:center; justify-content:center; left:calc(-104.83 * var(--u)); top:calc(-126.74 * var(--u)); width:calc(837.653 * var(--u)) }
+.s629 { background:white; height:calc(5 * var(--u)); position:relative; width:calc(900 * var(--u)) }
+.s630 { position:absolute; display:flex; height:calc(355.188 * var(--u)); align-items:center; justify-content:center; left:calc(-108.16 * var(--u)); top:calc(284.91 * var(--u)); width:calc(844.329 * var(--u)) }
+.s631 { position:absolute; display:flex; height:calc(343.115 * var(--u)); align-items:center; justify-content:center; left:calc(-105.75 * var(--u)); top:calc(312.94 * var(--u)); width:calc(839.507 * var(--u)) }
+.s632 { position:absolute; display:flex; height:calc(338.472 * var(--u)); align-items:center; justify-content:center; left:calc(-104.83 * var(--u)); top:calc(337.26 * var(--u)); width:calc(837.653 * var(--u)) }
+.s633 { position:absolute; height:calc(42 * var(--u)); left:calc(27 * var(--u)); overflow:clip; top:calc(481.5 * var(--u)); width:calc(126 * var(--u)) }
+.s634 { position:absolute; background:white; left:0; width:calc(14 * var(--u)); height:calc(14 * var(--u)); top:0 }
+.s635 { position:absolute; background:white; left:calc(28 * var(--u)); width:calc(14 * var(--u)); height:calc(14 * var(--u)); top:0 }
+.s636 { position:absolute; background:white; left:calc(56 * var(--u)); width:calc(14 * var(--u)); height:calc(14 * var(--u)); top:0 }
+.s637 { position:absolute; background:white; left:calc(84 * var(--u)); width:calc(14 * var(--u)); height:calc(14 * var(--u)); top:0 }
+.s638 { position:absolute; background:white; left:calc(112 * var(--u)); width:calc(14 * var(--u)); height:calc(14 * var(--u)); top:0 }
+.s639 { position:absolute; background:white; left:calc(14 * var(--u)); width:calc(14 * var(--u)); height:calc(14 * var(--u)); top:calc(14 * var(--u)) }
+.s640 { position:absolute; background:white; left:calc(42 * var(--u)); width:calc(14 * var(--u)); height:calc(14 * var(--u)); top:calc(14 * var(--u)) }
+.s641 { position:absolute; background:white; left:calc(70 * var(--u)); width:calc(14 * var(--u)); height:calc(14 * var(--u)); top:calc(14 * var(--u)) }
+.s642 { position:absolute; background:white; left:calc(98 * var(--u)); width:calc(14 * var(--u)); height:calc(14 * var(--u)); top:calc(14 * var(--u)) }
+.s643 { position:absolute; background:white; left:0; width:calc(14 * var(--u)); height:calc(14 * var(--u)); top:calc(28 * var(--u)) }
+.s644 { position:absolute; background:white; left:calc(28 * var(--u)); width:calc(14 * var(--u)); height:calc(14 * var(--u)); top:calc(28 * var(--u)) }
+.s645 { position:absolute; background:white; left:calc(56 * var(--u)); width:calc(14 * var(--u)); height:calc(14 * var(--u)); top:calc(28 * var(--u)) }
+.s646 { position:absolute; background:white; left:calc(84 * var(--u)); width:calc(14 * var(--u)); height:calc(14 * var(--u)); top:calc(28 * var(--u)) }
+.s647 { position:absolute; background:white; left:calc(112 * var(--u)); width:calc(14 * var(--u)); height:calc(14 * var(--u)); top:calc(28 * var(--u)) }
+.s648 { position:absolute; height:calc(42 * var(--u)); left:calc(475 * var(--u)); overflow:clip; top:calc(25.5 * var(--u)); width:calc(126 * var(--u)) }
+.s649 { position:absolute; display:flex; height:calc(354.888 * var(--u)); align-items:center; justify-content:center; left:calc(-43.59 * var(--u)); top:calc(65.06 * var(--u)); width:calc(307.174 * var(--u)) }
+.s650 { border-width:3px; border-style:solid; border-color:white; height:calc(310 * var(--u)); position:relative; box-shadow:calc(4 * var(--u)) calc(12 * var(--u)) calc(26 * var(--u)) calc(0 * var(--u)) #000000b8; width:calc(248 * var(--u)) }
+.s651 { position:absolute; display:flex; height:calc(351.258 * var(--u)); align-items:center; justify-content:center; left:calc(366.96 * var(--u)); top:calc(136.87 * var(--u)); width:calc(302.083 * var(--u)) }
+.s652 { position:absolute; display:flex; height:calc(387.168 * var(--u)); align-items:center; justify-content:center; left:calc(153.88 * var(--u)); top:calc(80.92 * var(--u)); width:calc(320.235 * var(--u)) }
+.s653 { border-width:3px; border-style:solid; border-color:white; height:calc(365 * var(--u)); position:relative; box-shadow:calc(4 * var(--u)) calc(12 * var(--u)) calc(26 * var(--u)) calc(0 * var(--u)) #000000b8; width:calc(292 * var(--u)) }
+.s654 { background:white; display:flex; flex-direction:column; gap:calc(40 * var(--u)); align-items:flex-start; overflow:clip; padding:calc(80 * var(--u)); position:relative; flex-shrink:0; width:calc(1440 * var(--u)) }
+.s655 { display:flex; height:calc(56 * var(--u)); align-items:center; justify-content:space-between; overflow:clip; position:relative; flex-shrink:0; color:#0a0a0a; letter-spacing:-0.03em; width:calc(1280 * var(--u)); white-space:nowrap }
+.s656 { font-weight:800; line-height:calc(52 * var(--u)); position:relative; flex-shrink:0; font-size:calc(44 * var(--u)) }
+.s657 { font-weight:500; line-height:calc(24 * var(--u)); position:relative; flex-shrink:0; font-size:calc(18 * var(--u)) }
+.s658 { display:flex; gap:calc(24 * var(--u)); height:calc(581.333 * var(--u)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0 }
+.s659 { display:flex; flex-direction:column; gap:calc(16 * var(--u)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; width:calc(410.667 * var(--u)) }
+.s660 { display:block; height:calc(513.333 * var(--u)); position:relative; flex-shrink:0; width:calc(410.667 * var(--u)) }
+.s661 { display:flex; gap:calc(16 * var(--u)); height:calc(52 * var(--u)); align-items:flex-start; min-height:calc(48 * var(--u)); overflow:clip; position:relative; flex-shrink:0; width:calc(410.667 * var(--u)) }
+.s662 { background-color:#0a0a0a; display:flex; height:calc(34 * var(--u)); align-items:center; justify-content:center; overflow:clip; position:relative; border-radius:calc(6 * var(--u)); flex-shrink:0; width:calc(100 * var(--u)) }
+.s663 { font-weight:700; line-height:calc(22 * var(--u)); position:relative; flex-shrink:0; color:#feb838; font-size:calc(17 * var(--u)); letter-spacing:-0.03em; white-space:nowrap }
+.s664 { flex:1 0 0; font-weight:500; line-height:calc(24 * var(--u)); min-width:1px; position:relative; color:#0a0a0a; font-size:calc(17 * var(--u)); letter-spacing:-0.03em }
+.s665 { display:flex; flex-direction:column; gap:calc(40 * var(--u)); align-items:flex-start; overflow:clip; padding:calc(80 * var(--u)); position:relative; flex-shrink:0; width:calc(1440 * var(--u)) }
+.s666 { display:flex; gap:calc(24 * var(--u)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0 }
+.s667 { display:flex; flex-direction:column; gap:calc(12 * var(--u)); align-items:flex-start; min-height:calc(615.3333129882812 * var(--u)); overflow:clip; position:relative; flex-shrink:0; width:calc(410.667 * var(--u)) }
+.s668 { display:flex; gap:calc(12 * var(--u)); height:calc(34 * var(--u)); align-items:center; overflow:clip; position:relative; flex-shrink:0; width:calc(410.667 * var(--u)) }
+.s669 { background-color:#0a0a0a; display:flex; height:calc(34 * var(--u)); align-items:center; justify-content:center; overflow:clip; position:relative; border-radius:calc(6 * var(--u)); flex-shrink:0; width:calc(48 * var(--u)) }
+.s670 { font-weight:700; line-height:calc(22 * var(--u)); position:relative; flex-shrink:0; color:#feb838; font-size:calc(18 * var(--u)); letter-spacing:-0.03em; white-space:nowrap }
+.s671 { height:calc(24 * var(--u)); position:relative; flex-shrink:0; width:calc(36 * var(--u)) }
+.s672 { font-weight:700; line-height:calc(28 * var(--u)); position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(22 * var(--u)); letter-spacing:-0.03em; white-space:nowrap }
+.s673 { font-weight:500; line-height:calc(22 * var(--u)); min-width:100%; position:relative; flex-shrink:0; color:#555; font-size:calc(16 * var(--u)); letter-spacing:-0.03em; width:100% }
+.s674 { border-width:1px; border-color:#0a0a0a24; border-style:solid; height:calc(24 * var(--u)); overflow:clip; position:relative; flex-shrink:0; width:calc(36 * var(--u)) }
+.s675 { position:absolute; inset:calc(-1 * var(--u)) calc(-1 * var(--u)) calc(0.2%calc(-1 * var(--u))) calc(-1 * var(--u)) }
+.s676 { position:absolute; inset:calc(-1 * var(--u)) calc(0%calc(-1 * var(--u))) calc(0.18%calc(-1 * var(--u))) calc(-1 * var(--u)) }
+.s677 { background-color:#feb838; position:relative; width:100%; height:100% }
+.s678 { background-color:#141417; height:calc(549 * var(--u)); overflow:clip; position:relative; border-radius:calc(24 * var(--u)); flex-shrink:0; width:calc(628 * var(--u)) }
+.s679 { position:absolute; height:calc(549 * var(--u)); left:0; opacity:0.08; overflow:clip; top:0; width:calc(628 * var(--u)) }
+.s680 { position:absolute; background:white; height:calc(570 * var(--u)); left:calc(14 * var(--u)); top:0; width:1px }
+.s681 { position:absolute; background:white; height:calc(570 * var(--u)); left:calc(64 * var(--u)); top:0; width:1px }
+.s682 { position:absolute; background:white; height:calc(570 * var(--u)); left:calc(114 * var(--u)); top:0; width:1px }
+.s683 { position:absolute; background:white; height:calc(570 * var(--u)); left:calc(164 * var(--u)); top:0; width:1px }
+.s684 { position:absolute; background:white; height:calc(570 * var(--u)); left:calc(214 * var(--u)); top:0; width:1px }
+.s685 { position:absolute; background:white; height:calc(570 * var(--u)); left:calc(264 * var(--u)); top:0; width:1px }
+.s686 { position:absolute; background:white; height:calc(570 * var(--u)); left:calc(314 * var(--u)); top:0; width:1px }
+.s687 { position:absolute; background:white; height:calc(570 * var(--u)); left:calc(364 * var(--u)); top:0; width:1px }
+.s688 { position:absolute; background:white; height:calc(570 * var(--u)); left:calc(414 * var(--u)); top:0; width:1px }
+.s689 { position:absolute; background:white; height:calc(570 * var(--u)); left:calc(464 * var(--u)); top:0; width:1px }
+.s690 { position:absolute; background:white; height:calc(570 * var(--u)); left:calc(514 * var(--u)); top:0; width:1px }
+.s691 { position:absolute; background:white; height:calc(570 * var(--u)); left:calc(564 * var(--u)); top:0; width:1px }
+.s692 { position:absolute; background:white; height:calc(570 * var(--u)); left:calc(614 * var(--u)); top:0; width:1px }
+.s693 { position:absolute; background:white; height:1px; left:0; top:calc(24 * var(--u)); width:calc(628 * var(--u)) }
+.s694 { position:absolute; background:white; height:1px; left:0; top:calc(74 * var(--u)); width:calc(628 * var(--u)) }
+.s695 { position:absolute; background:white; height:1px; left:0; top:calc(124 * var(--u)); width:calc(628 * var(--u)) }
+.s696 { position:absolute; background:white; height:1px; left:0; top:calc(174 * var(--u)); width:calc(628 * var(--u)) }
+.s697 { position:absolute; background:white; height:1px; left:0; top:calc(224 * var(--u)); width:calc(628 * var(--u)) }
+.s698 { position:absolute; background:white; height:1px; left:0; top:calc(274 * var(--u)); width:calc(628 * var(--u)) }
+.s699 { position:absolute; background:white; height:1px; left:0; top:calc(324 * var(--u)); width:calc(628 * var(--u)) }
+.s700 { position:absolute; background:white; height:1px; left:0; top:calc(374 * var(--u)); width:calc(628 * var(--u)) }
+.s701 { position:absolute; background:white; height:1px; left:0; top:calc(424 * var(--u)); width:calc(628 * var(--u)) }
+.s702 { position:absolute; background:white; height:1px; left:0; top:calc(474 * var(--u)); width:calc(628 * var(--u)) }
+.s703 { position:absolute; background:white; height:1px; left:0; top:calc(524 * var(--u)); width:calc(628 * var(--u)) }
+.s704 { position:absolute; background:white; height:1px; left:0; top:calc(574 * var(--u)); width:calc(628 * var(--u)) }
+.s705 { position:absolute; display:flex; height:calc(459.247 * var(--u)); align-items:center; justify-content:center; left:calc(-106.24 * var(--u)); top:calc(40.88 * var(--u)); width:calc(840.477 * var(--u)) }
+.s706 { background-color:#0a0a0a; height:calc(72 * var(--u)); overflow:clip; position:relative; width:calc(900 * var(--u)) }
+.s707 { position:absolute; background:white; left:0; width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:0 }
+.s708 { position:absolute; background:white; left:calc(48 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:0 }
+.s709 { position:absolute; background:white; left:calc(96 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:0 }
+.s710 { position:absolute; background:white; left:calc(144 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:0 }
+.s711 { position:absolute; background:white; left:calc(192 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:0 }
+.s712 { position:absolute; background:white; left:calc(240 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:0 }
+.s713 { position:absolute; background:white; left:calc(288 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:0 }
+.s714 { position:absolute; background:white; left:calc(336 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:0 }
+.s715 { position:absolute; background:white; left:calc(384 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:0 }
+.s716 { position:absolute; background:white; left:calc(432 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:0 }
+.s717 { position:absolute; background:white; left:calc(480 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:0 }
+.s718 { position:absolute; background:white; left:calc(528 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:0 }
+.s719 { position:absolute; background:white; left:calc(576 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:0 }
+.s720 { position:absolute; background:white; left:calc(624 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:0 }
+.s721 { position:absolute; background:white; left:calc(672 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:0 }
+.s722 { position:absolute; background:white; left:calc(720 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:0 }
+.s723 { position:absolute; background:white; left:calc(768 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:0 }
+.s724 { position:absolute; background:white; left:calc(816 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:0 }
+.s725 { position:absolute; background:white; left:calc(864 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:0 }
+.s726 { position:absolute; background:white; left:calc(24 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(24 * var(--u)) }
+.s727 { position:absolute; background:white; left:calc(72 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(24 * var(--u)) }
+.s728 { position:absolute; background:white; left:calc(120 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(24 * var(--u)) }
+.s729 { position:absolute; background:white; left:calc(168 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(24 * var(--u)) }
+.s730 { position:absolute; background:white; left:calc(216 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(24 * var(--u)) }
+.s731 { position:absolute; background:white; left:calc(264 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(24 * var(--u)) }
+.s732 { position:absolute; background:white; left:calc(312 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(24 * var(--u)) }
+.s733 { position:absolute; background:white; left:calc(360 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(24 * var(--u)) }
+.s734 { position:absolute; background:white; left:calc(408 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(24 * var(--u)) }
+.s735 { position:absolute; background:white; left:calc(456 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(24 * var(--u)) }
+.s736 { position:absolute; background:white; left:calc(504 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(24 * var(--u)) }
+.s737 { position:absolute; background:white; left:calc(552 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(24 * var(--u)) }
+.s738 { position:absolute; background:white; left:calc(600 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(24 * var(--u)) }
+.s739 { position:absolute; background:white; left:calc(648 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(24 * var(--u)) }
+.s740 { position:absolute; background:white; left:calc(696 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(24 * var(--u)) }
+.s741 { position:absolute; background:white; left:calc(744 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(24 * var(--u)) }
+.s742 { position:absolute; background:white; left:calc(792 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(24 * var(--u)) }
+.s743 { position:absolute; background:white; left:calc(840 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(24 * var(--u)) }
+.s744 { position:absolute; background:white; left:0; width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(48 * var(--u)) }
+.s745 { position:absolute; background:white; left:calc(48 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(48 * var(--u)) }
+.s746 { position:absolute; background:white; left:calc(96 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(48 * var(--u)) }
+.s747 { position:absolute; background:white; left:calc(144 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(48 * var(--u)) }
+.s748 { position:absolute; background:white; left:calc(192 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(48 * var(--u)) }
+.s749 { position:absolute; background:white; left:calc(240 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(48 * var(--u)) }
+.s750 { position:absolute; background:white; left:calc(288 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(48 * var(--u)) }
+.s751 { position:absolute; background:white; left:calc(336 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(48 * var(--u)) }
+.s752 { position:absolute; background:white; left:calc(384 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(48 * var(--u)) }
+.s753 { position:absolute; background:white; left:calc(432 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(48 * var(--u)) }
+.s754 { position:absolute; background:white; left:calc(480 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(48 * var(--u)) }
+.s755 { position:absolute; background:white; left:calc(528 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(48 * var(--u)) }
+.s756 { position:absolute; background:white; left:calc(576 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(48 * var(--u)) }
+.s757 { position:absolute; background:white; left:calc(624 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(48 * var(--u)) }
+.s758 { position:absolute; background:white; left:calc(672 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(48 * var(--u)) }
+.s759 { position:absolute; background:white; left:calc(720 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(48 * var(--u)) }
+.s760 { position:absolute; background:white; left:calc(768 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(48 * var(--u)) }
+.s761 { position:absolute; background:white; left:calc(816 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(48 * var(--u)) }
+.s762 { position:absolute; background:white; left:calc(864 * var(--u)); width:calc(24 * var(--u)); height:calc(24 * var(--u)); top:calc(48 * var(--u)) }
+.s763 { position:absolute; display:flex; align-items:center; justify-content:center; left:calc(22.68 * var(--u)); width:calc(222.642 * var(--u)); height:calc(222.642 * var(--u)); top:calc(20.18 * var(--u)) }
+.s764 { background-color:#ce1126; border-width:6px; border-style:solid; border-color:white; overflow:clip; position:relative; border-radius:calc(90 * var(--u)); box-shadow:calc(1 * var(--u)) calc(8 * var(--u)) calc(12 * var(--u)) calc(0 * var(--u)) #0000008c; width:calc(180 * var(--u)); height:calc(180 * var(--u)) }
+.s765 { position:absolute; height:calc(86.684 * var(--u)); left:calc(23.29 * var(--u)); top:calc(31.55 * var(--u)); width:calc(129.6 * var(--u)) }
+.s766 { position:absolute; display:flex; height:calc(167.305 * var(--u)); align-items:center; justify-content:center; left:calc(226.32 * var(--u)); top:calc(36.85 * var(--u)); width:calc(321.352 * var(--u)) }
+.s767 { border-width:6px; border-style:solid; border-color:white; height:calc(106 * var(--u)); overflow:clip; position:relative; border-radius:calc(14 * var(--u)); box-shadow:calc(1 * var(--u)) calc(8 * var(--u)) calc(12 * var(--u)) calc(0 * var(--u)) #0000008c; width:calc(306 * var(--u)) }
+.s768 { position:absolute; inset:0; pointer-events:none; border-radius:calc(14 * var(--u)) }
+.s769 { position:absolute; object-fit:cover; border-radius:calc(14 * var(--u)); width:100%; height:100% }
+.s770 { position:absolute; background-color:#6ff7e8; inset:0; border-radius:calc(14 * var(--u)) }
+.s771 { position:absolute; height:calc(49.367 * var(--u)); left:calc(27.54 * var(--u)); top:calc(28.32 * var(--u)); width:calc(250.92 * var(--u)) }
+.s772 { position:absolute; display:flex; align-items:center; justify-content:center; left:calc(386.48 * var(--u)); width:calc(223.048 * var(--u)); height:calc(223.048 * var(--u)); top:calc(294.98 * var(--u)) }
+.s773 { background-color:#371413; border-width:6px; border-style:solid; border-color:white; overflow:clip; position:relative; border-radius:calc(92 * var(--u)); box-shadow:calc(1 * var(--u)) calc(8 * var(--u)) calc(12 * var(--u)) calc(0 * var(--u)) #0000008c; width:calc(184 * var(--u)); height:calc(184 * var(--u)) }
+.s774 { position:absolute; height:calc(117.841 * var(--u)); left:calc(33.12 * var(--u)); top:calc(33.08 * var(--u)); width:calc(117.76 * var(--u)) }
+.s775 { position:absolute; display:flex; height:calc(172.425 * var(--u)); align-items:center; justify-content:center; left:calc(56.65 * var(--u)); top:calc(342.29 * var(--u)); width:calc(328.701 * var(--u)) }
+.s776 { background-color:#253678; border-width:6px; border-style:solid; border-color:white; height:calc(125 * var(--u)); overflow:clip; position:relative; border-radius:calc(60 * var(--u)); box-shadow:calc(1 * var(--u)) calc(8 * var(--u)) calc(12 * var(--u)) calc(0 * var(--u)) #0000008c; width:calc(313 * var(--u)) }
+.s777 { position:absolute; height:calc(76.917 * var(--u)); left:calc(33.49 * var(--u)); top:calc(18.12 * var(--u)); width:calc(244.14 * var(--u)) }
+.s778 { position:absolute; display:flex; height:calc(201.838 * var(--u)); align-items:center; justify-content:center; left:calc(106.43 * var(--u)); top:calc(169.58 * var(--u)); width:calc(417.133 * var(--u)) }
+.s779 { background:black; border-width:6px; border-style:solid; border-color:white; height:calc(141 * var(--u)); overflow:clip; position:relative; border-radius:calc(18 * var(--u)); box-shadow:calc(1 * var(--u)) calc(8 * var(--u)) calc(12 * var(--u)) calc(0 * var(--u)) #0000008c; width:calc(400 * var(--u)) }
+.s780 { position:absolute; height:calc(88.812 * var(--u)); left:calc(22 * var(--u)); top:calc(26.09 * var(--u)); width:calc(356 * var(--u)) }
+.s781 { position:absolute; left:calc(562 * var(--u)); overflow:clip; width:calc(30 * var(--u)); height:calc(30 * var(--u)); top:calc(46.5 * var(--u)) }
+.s782 { position:absolute; background-color:#feb838; height:calc(30 * var(--u)); left:calc(13 * var(--u)); top:0; width:calc(4 * var(--u)) }
+.s783 { position:absolute; background-color:#feb838; height:calc(4 * var(--u)); left:0; top:calc(13 * var(--u)); width:calc(30 * var(--u)) }
+.s784 { position:absolute; left:calc(39 * var(--u)); overflow:clip; width:calc(30 * var(--u)); height:calc(30 * var(--u)); top:calc(474.5 * var(--u)) }
+.s785 { display:flex; gap:calc(18 * var(--u)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; width:calc(628 * var(--u)) }
+.s786 { background-color:#0a0a0a; display:flex; align-items:center; justify-content:center; overflow:clip; position:relative; border-radius:calc(10 * var(--u)); flex-shrink:0; width:calc(48 * var(--u)); height:calc(48 * var(--u)) }
+.s787 { font-weight:700; line-height:calc(24 * var(--u)); position:relative; flex-shrink:0; color:#feb838; font-size:calc(19 * var(--u)); letter-spacing:-0.03em; white-space:nowrap }
+.s788 { display:flex; flex-direction:column; gap:calc(6 * var(--u)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; width:calc(562 * var(--u)) }
+.s789 { font-weight:700; line-height:calc(30 * var(--u)); position:relative; flex-shrink:0; color:#0a0a0a; font-size:calc(26 * var(--u)); letter-spacing:-0.03em; white-space:nowrap }
+.s790 { font-weight:500; line-height:calc(25 * var(--u)); min-width:100%; position:relative; flex-shrink:0; color:#555; font-size:calc(18 * var(--u)); letter-spacing:-0.01em; width:100% }
+.s791 { display:flex; gap:calc(18 * var(--u)); align-items:flex-start; position:relative; width:100%; height:100% }
+.s792 { background-color:#0a0a0a; display:flex; flex-direction:column; align-items:flex-start; position:relative; width:100%; height:100% }

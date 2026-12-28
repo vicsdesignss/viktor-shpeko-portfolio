@@ -1,62 +1,156 @@
-@font-face{font-family:Inter;src:url(assets/inter.ttf) format("truetype");font-weight:100 900;font-display:swap}
-*{box-sizing:border-box}
-html{--u:calc(100vw / 1440);font-family:Inter,Arial,sans-serif;color:#0a0a0a}
-body,p{margin:0}
-body{background:#fff}
-section{height:calc(var(--height) * var(--u));position:relative;overflow:clip}
-section>div{height:100%}
-a,button{color:inherit;text-decoration:none}
-button{background:none;font:inherit;border:0;padding:0}
-a:focus-visible{outline:3px solid #2872c7;outline-offset:3px}
-.hover-preview{position:absolute;inset:0;opacity:0;transition:opacity .2s}
-@media(hover:hover){[data-name^="Проект /"]:hover .hover-preview{opacity:1}}
-[data-name^="Проект /"]:focus-visible .hover-preview{opacity:1}
-[data-name^="Tower / Row"]{animation:appear .24s both}
-[data-name$="Row 2"]{animation-delay:30ms}[data-name$="Row 3"]{animation-delay:60ms}[data-name$="Row 4"]{animation-delay:90ms}[data-name$="Row 5"]{animation-delay:120ms}
-@keyframes appear{from{opacity:0;transform:translateY(3px)}}
-@media(max-width:700px){
-html{--u:.8px}
-section{height:auto}
-section>div{width:100%;height:auto}
-section:has([data-name^="Pattern / Chequered ("]),section:has([data-name="Ticker Row"]){--u:calc(100vw / 1440);height:calc(var(--height)*var(--u))}
-section>div.flex-col{padding:42px 18px;gap:22px}
-section :is(div,p,a){max-width:100%}
-section p,section a{white-space:normal;overflow-wrap:anywhere}
-section .stack{display:flex;flex-direction:column;align-items:stretch;width:100%;gap:18px;height:auto}
-.stack>.flex,.stack>p,.stack>a{flex:auto;min-width:0;width:100%}
-section .mobile-type{font-size:clamp(28px,8.5vw,47px);line-height:1;letter-spacing:-.04em}
-section .mobile-body{font-size:18px;line-height:1.22}
-[data-name="Header"]{width:100%;flex-direction:column;align-items:flex-start;gap:12px}
-[data-name="Nav"]{display:flex;width:100%;justify-content:space-between;gap:4px}
-[data-name="Nav"] a{font-size:14px;width:auto;text-align:left}
-[data-name^="Первый экран"]{height:680px;overflow:hidden}
-[data-name^="Первый экран"]>[data-name="Header"]{left:18px;right:18px;width:auto;top:24px}
-[data-name^="Первый экран"]>[data-name^="Divider"]{top:109px;left:18px;width:calc(100% - 36px)}
-[data-name="Type / BRAND"]{left:14px;top:127px;--u:calc(100vw / 1050)}
-[data-name="Type / & GRAPHIC DESIGNER"]{left:18px;top:calc(132px + 22vw);--u:calc(100vw / 1800)}
-[data-name="Image / Portrait (cutout)"]{left:4%;top:calc(144px + 20vw);width:100%;height:300px;object-fit:cover;object-position:center top}
-[data-name="F1 / Timing tower"]{--u:.52px;left:auto;right:12px;top:400px}
-[data-name="F1 / Driver plate"]{--u:.54px;left:12px;top:462px}
-[data-name="Intro / Description block"]{left:18px;top:524px;width:90%}
-[data-name="Button / Написать"]{left:18px;top:615px}
-[data-name="Scheme / Стратегия — Функциональность — Эстетика"]{--u:calc((100vw - 36px) / 1280)}
-[data-name="Case / Hero"]{padding:24px 18px 38px;display:grid;gap:22px}
-[data-name="Case / Hero"]>.absolute{position:relative;inset:auto;width:100%}
-[data-name^="Image /"]:not([data-name*="Portrait"]):not(.hover-preview){max-width:100%}
-[data-name="Case / Финиш"]{min-height:320px}
-[data-name="Services / List"],[data-name^="Mockup /"],[data-name^="Service /"]{height:auto}
-[data-name="About / Principles"],[data-name="Contact / Top row"]{flex-wrap:wrap}
-[data-name="Next / Card — Altai Vogue Camp"]{flex-direction:column}
-a[data-name^="Проект /"] [data-name="Image / Main"]::after{content:"↗";position:absolute;right:12px;bottom:12px;background:#feb838;border-radius:50%;padding:8px 12px}
+@font-face { font-family:Inter; src:url(assets/inter.ttf); font-weight:100 900; font-display:swap }
+* { box-sizing:border-box }
+html { --u:calc(100vw / 1440); font-family:Inter,Arial,sans-serif; color:#0a0a0a }
+body,p,h2 { margin:0 }
+[hidden] { display:none!important }
+a,button { text-decoration:none; color:inherit; cursor:pointer }
+button { padding:0; border:0; font:inherit; background:none }
+:focus-visible { outline:3px solid #3374ec; outline-offset:-3px }
+main { overflow:clip }
+.section { width:100%; flex:none }
+[data-name="Карточки проектов"] { display:grid; grid-template-columns:repeat(3,1fr); gap:calc(24 * var(--u)) }
+[data-filter] { height:calc(48 * var(--u)); border:2px solid; border-radius:99px; padding:0 calc(28 * var(--u)); font-size:calc(16 * var(--u)); font-weight:700 }
+[data-filter][aria-pressed=true] { background:#0a0a0a; color:#feb838; border-color:#0a0a0a }
+[data-name="Смена обложки"]>* { transition:opacity .24s }
+a:is(:hover,:focus-visible,:active)>[data-name="Смена обложки"]>* { opacity:1 }
+[data-name^="Проект /"] img { transition:scale .3s }
+[data-name^="Проект /"]:is(:hover,:focus-visible,:active) img { scale:1.04 }
+[data-name^="Tower / Row"] { animation:arrive .24s both }
+[data-name="Tower / Row 2"] { animation-delay:40ms }
+[data-name="Tower / Row 3"] { animation-delay:80ms }
+[data-name="Tower / Row 4"] { animation-delay:120ms }
+[data-name="Tower / Row 5"] { animation-delay:160ms }
+@keyframes arrive { from { opacity:0; transform:translateY(4px) } }
+[data-name="logos"] { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); padding:calc(80 * var(--u)); gap:calc(40 * var(--u)) calc(24 * var(--u)) }
+[data-name="logo-settings"] { grid-column:1/-1; display:flex; align-items:center; justify-content:space-between; min-height:calc(84 * var(--u)) }
+h2 { font-size:calc(46 * var(--u)); letter-spacing:-.03em; font-weight:800 }
+[data-name="switch"] { width:calc(654 * var(--u)); display:grid; grid-template-columns:repeat(3,1fr); font-size:calc(18 * var(--u)); letter-spacing:-.03em }
+[data-mode][aria-pressed=true] { font-weight:700 }
+input[type=range] { appearance:none; grid-column:1/-1; width:78%; justify-self:center; height:6px; background:#0a0a0a; border-radius:9px; margin:20px auto 24px; cursor:pointer }
+input::-webkit-slider-thumb { appearance:none; width:calc(72 * var(--u)); height:calc(40 * var(--u)); background:#feb838; border:2px solid; border-radius:24px }
+[data-name="logo"] { display:grid; place-items:center; aspect-ratio:628/360; overflow:hidden; border-radius:calc(18 * var(--u)); margin-bottom:calc(18 * var(--u)); box-shadow:inset 0 0 0 1px #0002 }
+[data-name="logo"] img { width:100%; display:block }
+[data-color="1"] { background:black }
+[data-color="1"] img,[data-color="2"] img { width:64%; max-height:100%; object-fit:contain; filter:brightness(0) }
+[data-color="1"] img { filter:brightness(0) invert(1) }
+dialog { background:none; padding:0; border:0; overflow:visible }
+dialog::backdrop { background:#0a0a0afa }
+html:has(dialog[open]) { overflow:hidden }
+dialog img { display:block; max-width:90vw; max-height:80dvh }
+dialog button { position:absolute; top:-48px; right:0; color:#feb838; border:2px solid; border-radius:50%; font-size:28px; width:42px; height:42px }
+@media(min-width:901px) {
+  [data-name="Карточки проектов"]>a { width:100% }
 }
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-@media(max-width:700px){
-section p[class],section a[class]{white-space:normal;overflow-wrap:anywhere;min-width:0}
-[data-name^="Первый экран"]>[data-name="Header"]>p{font-size:clamp(28px,10.5vw,42px)}
-[data-name^="Brief / Row"]{height:auto;min-height:44px}
-[data-name^="Brief / Row"]>p{flex:1}
-[data-name^="Scheme /"] .mobile-body{font-size:calc(24 * var(--u));white-space:nowrap;line-height:1}
-[data-name="Services / Title + Button"]>a{align-self:flex-start;width:auto}
-section:has([data-name="Ticker Row"]){--u:.65px;height:36px}
-[data-name^="Mockup /"]>div:first-child{width:100%;height:auto;aspect-ratio:1.55}
+@media(max-width:900px) {
+  html { --g:clamp(16px,5vw,40px); --inner:calc(100vw - 2 * var(--g)); --u:clamp(.8px,.13vw,1px) }
+  .section { width:100%; height:auto; max-width:100%; padding:38px var(--g); gap:24px }
+  .section :is(div,p,a,button) { max-width:100%; min-width:0 }
+  .section :is(p,a,span) { white-space:normal; overflow-wrap:anywhere }
+  .section .large { font-size:clamp(26px,8.35vw,54px); letter-spacing:-.04em; line-height:1 }
+  .section .body-text { font-size:clamp(16px,4.35vw,22px); line-height:1.23 }
+  .section:is([data-name^="Pattern /"],:has(>[data-name="Ticker Row"])) { height:16px; padding:0; overflow:hidden }
+  .section:has(>[data-name="Ticker Row"]) { height:44px }
+  .section [data-name="Ticker Row"] { max-width:none; left:0 }
+  [data-name="Ticker Row"] p { white-space:nowrap }
+  .section:is([data-name="Услуги"],[data-name="Case / Hero"]),.section :is([data-name="Header"],[data-name="Main Block"],[data-name="Work Cards"],[data-name="About / Statement"],[data-name="About / Details"],[data-name="Contact / Headline row"],[data-name="Contact / Email + Button"],[data-name="Contact / Links"],[data-name="Footer / Main"],[data-name="Footer / Bottom"],[data-name="Task / Content"],[data-name="Idea / Content"],[data-name="Principles / Cards"],[data-name^="Row /"],[data-name="Призыв к действию"],[data-name="Подвал"],[data-name="Section Head"],[data-name="Tyres / Row"]) { display:flex; flex-direction:column; width:100%; align-items:flex-start; height:auto; gap:20px }
+  .section :is([data-name="Nav"],[data-name="Шапка"],[data-name="Навигация после кейса"]) { width:100%; gap:6px; justify-content:space-between; align-items:center }
+  .section [data-name="Nav"] a { font-size:clamp(13px,3.55vw,18px); width:auto }
+  .section[data-name^="Первый экран"] { padding:0; height:calc(350px + 94vw); --photo:calc(122px + 94vw) }
+  [data-name^="Первый экран"]>[data-name="Header"] { inset:22px var(--g) auto; gap:10px; width:var(--inner) }
+  [data-name="Header"]>a:first-child { font-size:clamp(26px,8vw,40px); line-height:1 }
+  [data-name^="Первый экран"]>[data-name^="Divider"] { top:105px; left:var(--g); width:var(--inner) }
+  [data-name="Type / BRAND"] { --u:calc(var(--inner) / 1002); top:124px; left:calc(var(--g) - 1vw) }
+  [data-name^="Type / &"] { --u:calc(var(--inner) / 1640); top:calc(127px + 21vw); left:var(--g) }
+  .section [data-name^="Type /"] p { font-size:calc(104 * var(--u)); line-height:.88; white-space:nowrap; letter-spacing:-.02em }
+  .section [data-name="Type / BRAND"] p { font-size:calc(288 * var(--u)); line-height:.8 }
+  [data-name="Image / Portrait (cutout)"] { top:calc(122px + 19vw); left:0; width:100%; height:75vw }
+  [data-name="F1 / Timing tower"] { --u:calc(100vw / 740); left:auto; right:var(--g); top:calc(var(--photo) - 36vw) }
+  [data-name="F1 / Driver plate"] { --u:calc(100vw / 740); left:var(--g); top:calc(var(--photo) - 12vw) }
+  [data-name="Intro / Description block"] { left:var(--g); top:calc(var(--photo) + 22px); width:var(--inner) }
+  .section [data-name="Intro / Description block"] p { width:auto; font-size:17px; line-height:1.3 }
+  [data-name="Button / Написать"] { left:var(--g); top:auto; bottom:32px; height:46px }
+  .section :is([data-name^="Проект /"],[data-name="Link / РЕЗЮМЕ"],[data-name="Contact / Links"]>a,[data-name="About / Details Content"],[data-name="About / Statement Text"],[data-name="Services / List"],[data-name^="Principle / P"],[data-name="Task / Text column"],[data-name="Idea / Text column"],[data-name="Head / Left"]) { flex:auto; width:100%; height:auto }
+  .section :is([data-name^="Scheme /"],[data-name^="Scheme /"] *) { --u:calc(var(--inner) / 1280); max-width:none }
+  .section [data-name^="Scheme /"] p { font-size:calc(24 * var(--u)); white-space:nowrap }
+  .section :is([data-name="About / Principles"],[data-name="Tags / Sphere"],[data-name="Категории проектов"],[data-name="Tyres / Head"],[data-name="Principles / Head"],[data-name^="Service /"]) { flex-wrap:wrap; height:auto; gap:10px }
+  .section [data-name^="Service /"] { flex-direction:column; width:100% }
+  .section [data-name^="Service /"] p { flex:auto; width:100% }
+  [data-name="Case / Hero"]>div { position:relative; inset:auto; width:100% }
+  .section [data-name="Main Block"]>div:last-child { --u:calc(var(--inner) / 628); width:var(--inner); height:calc(549 * var(--u)) }
+  .section [data-name="Hero / Text column"] { width:100%; gap:18px }
+  .section [data-name="Hero / Text column"]>p { width:100% }
+  .section [data-name^="Brief / Row"] { height:auto; min-height:46px }
+  .section [data-name^="Brief / Row"]>p { flex:1 }
+  .section [data-name^="Mockup /"] { width:100%; height:auto; flex:auto }
+  .section [data-name^="Mockup /"]>div:first-child { width:100%; height:auto; aspect-ratio:var(--ratio,1.5) }
+  .section [data-name="Mockups / Grid"] { gap:28px }
+  .section[data-name$="Финиш"] { min-height:64vw; justify-content:flex-end }
+  .section[data-name^="Подвал кейса"] { padding:0; gap:0 }
+  .section :is([data-name="Финиш и контакты"],[data-name="Подвал"]) { width:100%; padding:28px var(--g) }
+  .section [data-name="Контакты / Team Radio"] { width:100%; padding:16px }
+  [data-name="Категории проектов"] button { font-size:13px; padding:0 12px; height:40px }
+  [data-name="Карточки проектов"] { grid-template-columns:1fr; gap:20px }
+  [data-name="Карточки проектов"]>a { --u:calc(var(--inner) / 410.667); width:100% }
+  [data-name="logos"] { grid-template-columns:1fr; gap:32px }
+  [data-name="logo-settings"] { flex-direction:column; align-items:start; gap:18px }
+  [data-name="switch"] { width:100%; font-size:13px }
+  [data-name="switch"] button { min-height:38px }
+  .section :is([data-name^="Ряд /"],[data-name^="Этапы /"]) { width:100%; height:auto; flex-direction:column; gap:32px }
+  .section :is([data-name^="Ряд /"],[data-name^="Этапы /"])>div { width:100%; min-height:0 }
+  .section button[data-name^="Постер /"] { width:100%; height:auto; aspect-ratio:4/5 }
+  .section [data-name="Подпись"] { height:auto; width:100% }
+}
+@media(prefers-reduced-motion:reduce) { *,*::before,*::after { animation:none!important; transition:none!important } }
+[data-page="logofolio"] .section[data-name="Case / Hero"] { height:calc(798 * var(--u)) }
+[data-name^="Подпись /"] { height:auto }
+[data-name="Название и описание"] { flex:1; min-width:0 }
+[data-name="logo"] img[src$="mark-24.png"] { width:72%; position:absolute }
+[data-name="logo"] { position:relative }
+@media(max-width:900px) {
+  [data-page="logofolio"] .section[data-name="Case / Hero"] { height:auto }
+  .section :is([data-name="Старт серии"],[data-name="Старт коллекции"],[data-name="Services / Title + Button"]) { flex-direction:column; gap:16px; height:auto; align-items:start }
+  .section [data-name="F1 / Pit note"] { height:auto; min-height:240px; width:100%; gap:28px }
+  .section [data-name="Contact / Email block"] a,.section [data-name="Contact / Email block"] p { font-size:6.5vw; line-height:1.15 }
+  .section [data-name="Type / & GRAPHIC DESIGNER"] { --u:calc(var(--inner) / 1840) }
+  [data-name="Image / Portrait (cutout)"] { left:10%; top:calc(122px + 22vw); height:72vw }
+  .section [data-name="Tyres / Row"] { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px }
+  .section [data-name^="Tyre /"]:not([data-name="Tyre / Label"]) { --u:calc((var(--inner) - 20px) / 600); max-width:100% }
+  .section [data-name="switch"] button { font-size:clamp(11px,3vw,16px); white-space:normal }
+  .section [data-name="Название и описание"] p { white-space:normal }
+  .section [data-name="Название и описание"] p:last-child { font-size:16px; line-height:1.36 }
+  .section [data-name="Caption / Text"] { flex:1; width:auto }
+  .section [data-name="Caption"] { height:auto }
+  .section:has(>[data-name="F1 / Pit board"]) { min-height:80vw }
+  .section [data-name="Смена обложки"] { height:100% }
+  .section [data-name="Contact / Email + Button"] { gap:16px }
+  .section [data-name="Footer / Contacts"] a { font-size:clamp(14px,4.7vw,20px) }
+  .section [data-name="Service / Фирменный стиль"],.section [data-name^="Service /"] { flex-direction:row; flex-wrap:nowrap; align-items:center; justify-content:space-between }
+  .section [data-name^="Service /"] p { width:auto; flex:0 1 auto }
+}
+@media(max-width:900px) {
+  [data-name="logos"] { grid-template-columns:minmax(0,1fr) }
+  [data-name="logos"] article, [data-name="logo-settings"] { min-width:0; width:100% }
+  [data-name="logo"] img { min-width:0 }
+  .section [data-name="Contact / Email block"] :is(a,p) { font-size:clamp(16px,5.75vw,39px) }
+  .section [data-name^="Scheme /"] { height:auto; display:flex; flex-direction:column; padding-top:calc(515 * var(--u)); gap:20px; overflow:visible }
+  .section [data-name^="Scheme /"] [data-name^="Callout"] { position:relative; inset:auto; width:100%; gap:6px; height:auto }
+  .section [data-name^="Scheme /"] [data-name^="Callout"] p { white-space:normal; font-size:15px; line-height:1.25; max-width:100%; letter-spacing:normal }
+  .section [data-name^="Scheme /"] [data-name="Chip"] { width:32px; height:22px; padding:2px 6px }
+  .section [data-name^="Scheme /"]>p { position:static; white-space:normal; font-size:13px; width:100%; line-height:1.25 }
+  .section [data-name^="Scheme /"] [data-name="Connector"] { display:none }
+  .section [data-name="Main Block"]>div:first-child>div:has(>[data-name="Team colour bar"]) { gap:12px; padding:12px 14px }
+}
+@media(max-width:900px) {
+  .section [data-name^="Scheme /"] [data-name^="Callout"]>p { width:100% }
+  .section [data-name^="Scheme /"] [data-name^="Marker"] p { font-size:calc(18 * var(--u)) }
+}
+@media(max-width:900px) {
+  .section [data-name^="Scheme /"]>p { translate:none; height:auto; text-align:center }
+  .section [data-name^="Scheme /"]>p:first-of-type { position:absolute; top:calc(432 * var(--u)); left:0; font-size:11px }
+  .section [data-name="Hero / Text column"] .large { font-size:clamp(23px,7vw,52px) }
+  .section [data-name="Contact / Email block"] :is(a,p) { font-size:5.6vw }
+}
+@media(min-width:601px) and (max-width:900px) {
+  [data-name="Карточки проектов"] { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  [data-name="Карточки проектов"]>a { --u:calc((var(--inner) - 20px) / 821.334) }
 }
