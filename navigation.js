@@ -29,7 +29,7 @@ if (slider) {
     modes.forEach((button, index) => button.setAttribute('aria-pressed', index === mode));
     logos.forEach((image, index) => {
       image.parentElement.dataset.color = mode;
-      image.src = 'media/' + (mode ? 'mark-' : 'logo-') + index * 3 + '.png';
+      image.src = 'media/' + (mode ? (index === 8 ? 'mark-' : 'mono-') : 'logo-') + index * 3 + '.png';
     });
   }
   modes.forEach((button, index) => button.onclick = () => {

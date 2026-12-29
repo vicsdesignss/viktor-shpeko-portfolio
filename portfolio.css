@@ -11,10 +11,8 @@ main { overflow:clip }
 [data-name="Карточки проектов"] { display:grid; grid-template-columns:repeat(3,1fr); gap:calc(24 * var(--u)) }
 [data-filter] { height:calc(48 * var(--u)); border:2px solid; border-radius:99px; padding:0 calc(28 * var(--u)); font-size:calc(16 * var(--u)); font-weight:700 }
 [data-filter][aria-pressed=true] { background:#0a0a0a; color:#feb838; border-color:#0a0a0a }
-[data-name="Смена обложки"]>* { transition:opacity .24s }
+[data-name="Смена обложки"]>* { transition:opacity .25s ease-out }
 a:is(:hover,:focus-visible,:active)>[data-name="Смена обложки"]>* { opacity:1 }
-[data-name^="Проект /"] img { transition:scale .3s }
-[data-name^="Проект /"]:is(:hover,:focus-visible,:active) img { scale:1.04 }
 [data-name^="Tower / Row"] { animation:arrive .24s both }
 [data-name="Tower / Row 2"] { animation-delay:40ms }
 [data-name="Tower / Row 3"] { animation-delay:80ms }
@@ -55,20 +53,32 @@ dialog button { position:absolute; top:-48px; right:0; color:#feb838; border:2px
   .section:is([data-name="Услуги"],[data-name="Case / Hero"]),.section :is([data-name="Header"],[data-name="Main Block"],[data-name="Work Cards"],[data-name="About / Statement"],[data-name="About / Details"],[data-name="Contact / Headline row"],[data-name="Contact / Email + Button"],[data-name="Contact / Links"],[data-name="Footer / Main"],[data-name="Footer / Bottom"],[data-name="Task / Content"],[data-name="Idea / Content"],[data-name="Principles / Cards"],[data-name^="Row /"],[data-name="Призыв к действию"],[data-name="Подвал"],[data-name="Section Head"],[data-name="Tyres / Row"]) { display:flex; flex-direction:column; width:100%; align-items:flex-start; height:auto; gap:20px }
   .section :is([data-name="Nav"],[data-name="Шапка"],[data-name="Навигация после кейса"]) { width:100%; gap:6px; justify-content:space-between; align-items:center }
   .section [data-name="Nav"] a { font-size:clamp(13px,3.55vw,18px); width:auto }
-  .section[data-name^="Первый экран"] { padding:0; height:calc(350px + 94vw); --photo:calc(122px + 94vw) }
+  .section[data-name^="Первый экран"] {
+    --photo: min(calc(122px + 94vw), 100svh - 212px);
+    --face: calc(var(--photo) - 122px - 22vw);
+    padding:0;
+    height:calc(var(--photo) + 196px);
+  }
   [data-name^="Первый экран"]>[data-name="Header"] { inset:22px var(--g) auto; gap:10px; width:var(--inner) }
   [data-name="Header"]>a:first-child { font-size:clamp(26px,8vw,40px); line-height:1 }
   [data-name^="Первый экран"]>[data-name^="Divider"] { top:105px; left:var(--g); width:var(--inner) }
   [data-name="Type / BRAND"] { --u:calc(var(--inner) / 1002); top:124px; left:calc(var(--g) - 1vw) }
-  [data-name^="Type / &"] { --u:calc(var(--inner) / 1640); top:calc(127px + 21vw); left:var(--g) }
+  [data-name^="Type / &"] { --u:calc(var(--inner) / 1840); top:calc(127px + 21vw); left:var(--g) }
   .section [data-name^="Type /"] p { font-size:calc(104 * var(--u)); line-height:.88; white-space:nowrap; letter-spacing:-.02em }
   .section [data-name="Type / BRAND"] p { font-size:calc(288 * var(--u)); line-height:.8 }
-  [data-name="Image / Portrait (cutout)"] { top:calc(122px + 19vw); left:0; width:100%; height:75vw }
-  [data-name="F1 / Timing tower"] { --u:calc(100vw / 740); left:auto; right:var(--g); top:calc(var(--photo) - 36vw) }
+  [data-name="Image / Portrait (cutout)"] {
+    top:calc(122px + 22vw);
+    left:56%;
+    translate:-50% 0;
+    width:calc(var(--face) * 1.334);
+    height:var(--face);
+  }
+  [data-name="F1 / Timing tower"] { --u:min(100vw / 795, var(--face) / 545); left:auto; right:var(--g); top:auto; bottom:206px }
+  [data-name="F1 / Driver plate"] .body-text { font-size:calc(20 * var(--u)); line-height:1 }
   [data-name="F1 / Driver plate"] { --u:calc(100vw / 740); left:var(--g); top:calc(var(--photo) - 12vw) }
-  [data-name="Intro / Description block"] { left:var(--g); top:calc(var(--photo) + 22px); width:var(--inner) }
+  [data-name="Intro / Description block"] { left:var(--g); top:calc(var(--photo) + 18px); width:var(--inner) }
   .section [data-name="Intro / Description block"] p { width:auto; font-size:17px; line-height:1.3 }
-  [data-name="Button / Написать"] { left:var(--g); top:auto; bottom:32px; height:46px }
+  [data-name="Button / Написать"] { left:var(--g); top:auto; bottom:22px; height:46px }
   .section :is([data-name^="Проект /"],[data-name="Link / РЕЗЮМЕ"],[data-name="Contact / Links"]>a,[data-name="About / Details Content"],[data-name="About / Statement Text"],[data-name="Services / List"],[data-name^="Principle / P"],[data-name="Task / Text column"],[data-name="Idea / Text column"],[data-name="Head / Left"]) { flex:auto; width:100%; height:auto }
   .section :is([data-name^="Scheme /"],[data-name^="Scheme /"] *) { --u:calc(var(--inner) / 1280); max-width:none }
   .section [data-name^="Scheme /"] p { font-size:calc(24 * var(--u)); white-space:nowrap }
@@ -111,8 +121,6 @@ dialog button { position:absolute; top:-48px; right:0; color:#feb838; border:2px
   .section :is([data-name="Старт серии"],[data-name="Старт коллекции"],[data-name="Services / Title + Button"]) { flex-direction:column; gap:16px; height:auto; align-items:start }
   .section [data-name="F1 / Pit note"] { height:auto; min-height:240px; width:100%; gap:28px }
   .section [data-name="Contact / Email block"] a,.section [data-name="Contact / Email block"] p { font-size:6.5vw; line-height:1.15 }
-  .section [data-name="Type / & GRAPHIC DESIGNER"] { --u:calc(var(--inner) / 1840) }
-  [data-name="Image / Portrait (cutout)"] { left:10%; top:calc(122px + 22vw); height:72vw }
   .section [data-name="Tyres / Row"] { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px }
   .section [data-name^="Tyre /"]:not([data-name="Tyre / Label"]) { --u:calc((var(--inner) - 20px) / 600); max-width:100% }
   .section [data-name="switch"] button { font-size:clamp(11px,3vw,16px); white-space:normal }
@@ -153,4 +161,72 @@ dialog button { position:absolute; top:-48px; right:0; color:#feb838; border:2px
 @media(min-width:601px) and (max-width:900px) {
   [data-name="Карточки проектов"] { grid-template-columns:repeat(2,minmax(0,1fr)) }
   [data-name="Карточки проектов"]>a { --u:calc((var(--inner) - 20px) / 821.334) }
+}
+
+/* Scale the composition to the usable height below the chequered strip. */
+@media (min-width:901px), (orientation:landscape) and (max-height:900px) {
+  .section[data-name^="Первый экран"] {
+    --strip:calc(100vw / 60);
+    --u:min(100vw / 1440, (100svh - var(--strip)) / 798);
+    --edge:5.55556vw;
+    height:calc(798 * var(--u));
+    padding:0;
+  }
+  [data-name^="Первый экран"]>[data-name="Header"] {
+    inset:calc(38 * var(--u)) var(--edge) auto;
+    width:auto;
+    flex-direction:row;
+    align-items:center;
+  }
+  [data-name^="Первый экран"] [data-name="Header"]>a { font-size:calc(43 * var(--u)); line-height:1 }
+  [data-name^="Первый экран"] [data-name="Nav"] { width:auto; gap:calc(40 * var(--u)) }
+  [data-name^="Первый экран"] [data-name="Nav"] a { font-size:calc(22 * var(--u)); width:auto }
+  [data-name^="Первый экран"]>[data-name^="Divider"] { inset:calc(101 * var(--u)) var(--edge) auto; width:auto }
+  [data-name^="Первый экран"] [data-name^="Type /"] { --u:inherit }
+  [data-name="Type / BRAND"] { top:calc(132 * var(--u)); left:calc(var(--edge) - 13 * var(--u)) }
+  .section [data-name="Type / BRAND"] p { font-size:calc(240 * var(--u)) }
+  [data-name^="Type / &"] { left:calc(var(--edge) - 4 * var(--u)); top:calc(337 * var(--u)) }
+  .section [data-name^="Type / &"] p { font-size:calc(82 * var(--u)); line-height:.88 }
+  [data-name="Image / Portrait (cutout)"] {
+    top:auto;
+    bottom:0;
+    left:61%;
+    translate:-50% 0;
+    height:calc(605 * var(--u));
+    width:calc(807 * var(--u));
+  }
+  [data-name^="Первый экран"] [data-name^="F1 /"] { --u:inherit; left:auto; right:var(--edge); top:auto }
+  [data-name="F1 / Timing tower"] { bottom:calc(193 * var(--u)) }
+  [data-name="F1 / Driver plate"] { bottom:calc(40 * var(--u)) }
+  [data-name="Intro / Description block"] { top:auto; left:var(--edge); bottom:calc(116 * var(--u)); width:calc(380 * var(--u)) }
+  .section [data-name="Intro / Description block"] p { font-size:calc(22 * var(--u)); line-height:1.27 }
+  [data-name="Button / Написать"] { top:auto; bottom:calc(40 * var(--u)); left:var(--edge); height:calc(52 * var(--u)) }
+}
+@media (max-width:900px) and (orientation:landscape) {
+  .section[data-name^="Первый экран"] { --strip:16px }
+  .section[data-name^="Первый экран"] .body-text { font-size:calc(20 * var(--u)) }
+}
+
+[data-name="Ticker Row"] {
+  width:max-content;
+  height:100%;
+  padding:0;
+  padding-right:calc(32 * var(--u));
+  animation:services-scroll 14s linear infinite;
+}
+@keyframes services-scroll { to { transform:translateX(calc(-100% / 3)) } }
+.section [data-name="Ticker Row"] p { white-space:nowrap }
+[data-name^="Проект /"] .alternate { opacity:0; transition:opacity .25s ease-out }
+[data-name^="Проект /"]:is(:hover,:focus-visible,:active) .alternate { opacity:1 }
+:is([data-page="30-days"],[data-page="formula-1"],[data-page="logofolio"]) [data-name="Team colour bar"] { background:#feb838 }
+[data-color="2"] { background:white }
+.s215,.s332 { background:center/cover no-repeat url(media/stickers0.webp) }
+.s332 { background-image:url(media/stickers1.webp) }
+:is(.s215,.s332)>* { display:none }
+.s214 .s205 { rotate:-8.02deg }
+.s214 .s209 { rotate:9.74deg }
+.s214 .s211 { rotate:3.72deg }
+.s206,.s212 { border-width:calc(1.81 * var(--u)) }
+@media(max-width:400px) {
+  .section [data-name="Nav"] a { font-size:3.35vw; white-space:nowrap }
 }
